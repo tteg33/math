@@ -12,7 +12,7 @@ rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
 
 [[require]]
 name = "HaagerupSchultz"
-path = "path = "../HaagerupSchultz"
+path = "../HaagerupSchultz"
 
 [[require]]
 name = "OpenAIModel"
