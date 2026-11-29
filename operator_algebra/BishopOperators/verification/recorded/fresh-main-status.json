@@ -1,0 +1,6 @@
+{
+  "command": "lake env leanchecker --fresh --verbose BishopOperators.IrrationalInterval",
+  "exit_code": 0,
+  "elapsed_seconds": 681.17,
+  "peak_child_rss_kib": 3879996
+}

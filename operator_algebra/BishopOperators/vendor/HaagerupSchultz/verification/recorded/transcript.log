@@ -1,0 +1,368 @@
+Recorded 60 input digests in verification/run/inputs.sha256.
++ lake env lean --version
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
++ lake exe cache get Mathlib.Algebra.BigOperators.Group.Finset.Piecewise Mathlib.Algebra.Polynomial.AlgebraMap Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Integral Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap Mathlib.Analysis.Calculus.FDeriv.Mul Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Calculus.ParametricIntegral Mathlib.Analysis.Complex.Polynomial.Basic Mathlib.Analysis.InnerProductSpace.Basic Mathlib.Analysis.InnerProductSpace.Continuous Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.InnerProductSpace.Positive Mathlib.Analysis.InnerProductSpace.StarOrder Mathlib.Analysis.InnerProductSpace.l2Space Mathlib.Analysis.Normed.Group.Continuity Mathlib.Analysis.Normed.Module.Dual Mathlib.Analysis.Normed.Operator.Asymptotics Mathlib.Analysis.Normed.Operator.Basic Mathlib.Analysis.Normed.Operator.Completeness Mathlib.Analysis.Real.Cardinality Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic Mathlib.Analysis.SpecialFunctions.Exp Mathlib.Analysis.SpecialFunctions.Exponential Mathlib.Analysis.SpecialFunctions.Integrals.Basic Mathlib.Analysis.SpecialFunctions.Integrals.PosLogEqCircleAverage Mathlib.Analysis.SpecialFunctions.Log.Deriv Mathlib.Analysis.SpecialFunctions.Pow.Real Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds Mathlib.Analysis.SpecificLimits.Basic Mathlib.Analysis.SpecificLimits.Normed Mathlib.Analysis.Subadditive Mathlib.Analysis.VonNeumannAlgebra.Basic Mathlib.Basic.ENNReal.BigOperators Mathlib.Dynamics.Ergodic.MeasurePreserving Mathlib.MeasureTheory.Constructions.BorelSpace.Complex Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace Mathlib.MeasureTheory.Function.LocallyIntegrable Mathlib.MeasureTheory.Function.SpecialFunctions.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Integral.Bochner.Set Mathlib.MeasureTheory.Integral.DominatedConvergence Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus Mathlib.MeasureTheory.Integral.Lebesgue.Markov Mathlib.MeasureTheory.Integral.Prod Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real Mathlib.MeasureTheory.Measure.Continuity Mathlib.MeasureTheory.Measure.Dirac.Basic Mathlib.MeasureTheory.Measure.Support Mathlib.MeasureTheory.Measure.Typeclasses.Probability Mathlib.RingTheory.RootsOfUnity.Complex Mathlib.Tactic.FieldSimp Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM Mathlib.Topology.MetricSpace.Cauchy Mathlib.Topology.Sequences Mathlib.Topology.UniformSpace.UniformApproximation
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 3171 file(s)
++ lake build
+✔ [2111/2152] Built HaagerupSchultz.BrownMeasure (1.9s)
+✔ [2516/2520] Built HaagerupSchultz.Projection (2.4s)
+✔ [2518/2639] Built HaagerupSchultz.Examples (2.0s)
+✔ [2630/2639] Built HaagerupSchultz.UpperGeometry (1.0s)
+✔ [2634/2639] Built HaagerupSchultz.Radial (2.0s)
+✔ [2636/2639] Built HaagerupSchultz.RadialCut (2.1s)
+✔ [2637/2639] Built HaagerupSchultz.LogPotential (2.6s)
+✔ [2638/2661] Built HaagerupSchultz.Gauge (1.8s)
+✔ [3035/3042] Built HaagerupSchultz.UpperHalfPlane (2.1s)
+✔ [3039/3042] Built HaagerupSchultz.ContinuityDisk (1.9s)
+✔ [3040/3043] Built OAI.Analysis.IrrationalRotation.Model.Spectral (2.4s)
+✔ [3041/3095] Built HaagerupSchultz.SpectralTrace (2.4s)
+✔ [3089/3096] Built HaagerupSchultz.NormalizedLogPower (5.2s)
+✔ [3091/3102] Built HaagerupSchultz.DiskDimensionCutoff (5.8s)
+✔ [3094/3102] Built HaagerupSchultz.DiskDimensionThreshold (5.0s)
+✔ [3099/3104] Built HaagerupSchultz.HilbertDrift (4.1s)
+✔ [3101/3105] Built HaagerupSchultz.DiskDimension (3.8s)
+✔ [3102/3108] Built OAI.Analysis.IrrationalRotation.Analysis.StrongFieldContinuity (1.9s)
+✔ [3103/3108] Built HaagerupSchultz.DiskDimensionTrace (4.1s)
+✔ [3107/3115] Built OAI.Analysis.IrrationalRotation.Operators.StrongOperatorConvergence (2.4s)
+✔ [3108/3115] Built OAI.Analysis.IrrationalRotation.Model.OperatorProperties (2.7s)
+✔ [3110/3115] Built HaagerupSchultz.DiskDimensionMetric (3.9s)
+✔ [3111/3123] Built OAI.Analysis.IrrationalRotation.Operators.TracialVectorSeparating (2.3s)
+✔ [3112/3123] Built OAI.Analysis.IrrationalRotation.Analysis.SeparatingVectorStrongConvergence (2.3s)
+✔ [3114/3123] Built HaagerupSchultz.VacuumStrongLimit (2.1s)
+✔ [3116/3126] Built HaagerupSchultz.LogPowerLimit (4.5s)
+✔ [3119/3126] Built HaagerupSchultz.LogResolvent (2.9s)
+✔ [3121/3126] Built HaagerupSchultz.LogResolventDerivative (3.1s)
+✔ [3122/3128] Built HaagerupSchultz.DiskDimensionGeodesic (5.1s)
+✔ [3124/3131] Built HaagerupSchultz.DiskDimensionDisplacement (5.8s)
+✔ [3126/3133] Built HaagerupSchultz.LogPowerConvergence (2.2s)
+✔ [3135/3138] Built HaagerupSchultz.ShiftedRoots (2.6s)
+✔ [3136/3153] Built HaagerupSchultz.PolynomialGain (2.3s)
+✔ [3149/3155] Built HaagerupSchultz.PotentialUniquenessBalls (2.3s)
+✔ [3151/3199] Built HaagerupSchultz.PotentialUniquenessLimit (2.6s)
+✔ [3208/3218] Built HaagerupSchultz.LogPowerSupport (2.7s)
+✔ [3211/3218] Built HaagerupSchultz.NormalLogPower (2.9s)
+✔ [3213/3221] Built HaagerupSchultz.NormalRadialBound (5.4s)
+✔ [3216/3222] Built HaagerupSchultz.NormalHalfPlane (3.2s)
+✔ [3220/3239] Built HaagerupSchultz.PotentialUniqueness (2.7s)
+✔ [3226/3239] Built HaagerupSchultz.RadialSpectralLimit (4.4s)
+✔ [3227/3239] Built HaagerupSchultz.RadialScaling (2.6s)
+✔ [3228/3239] Built HaagerupSchultz.SimilarityDrift (4.3s)
+✔ [3230/3239] Built HaagerupSchultz.StopLossRigidity (3.7s)
+✔ [3231/3239] Built HaagerupSchultz.RadialInverseCut (4.3s)
+✔ [3232/3239] Built HaagerupSchultz.RadialCutoffBounds (3.0s)
+✔ [3234/3239] Built HaagerupSchultz.StopLossDistribution (2.1s)
+✔ [3235/3239] Built HaagerupSchultz.VacuumSpectralMeasure (5.9s)
+✔ [3236/3239] Built HaagerupSchultz.VacuumSpectralCut (2.4s)
+✔ [3237/3239] Built HaagerupSchultz.RadialCutConvergence (3.5s)
+✔ [3238/3239] Built HaagerupSchultz (1.7s)
+Build completed successfully (3239 jobs).
++ lake env lean -DwarningAsError=true Audit.lean
+HaagerupSchultz.hyperinvariant_range_iff.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  {T P : H →L[ℂ] H} (hP : IsIdempotentElem P) :
+  HaagerupSchultz.Hyperinvariant T (↑P).range ↔ ∀ (A : H →L[ℂ] H), Commute A T → (1 - P) * A * P = 0
+'HaagerupSchultz.hyperinvariant_range_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.projection_mem_of_hyperinvariant.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {T P : H →L[ℂ] H} {M : VonNeumannAlgebra H} (hT : T ∈ M) (hP : IsStarProjection P)
+  (hK : HaagerupSchultz.Hyperinvariant T (↑P).range) : P ∈ M
+'HaagerupSchultz.projection_mem_of_hyperinvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.mem_radialVectors_iff.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  {T : H →L[ℂ] H} {r : NNReal} {x : H} :
+  x ∈ HaagerupSchultz.radialVectors T r ↔
+    ∃ u,
+      Filter.Tendsto u Filter.atTop (nhds x) ∧
+        Filter.limsup (fun n => ENNReal.ofReal (‖(T ^ n) (u n)‖ ^ (↑n)⁻¹)) Filter.atTop ≤ ↑r
+'HaagerupSchultz.mem_radialVectors_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.radialVectors_isClosed.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  (T : H →L[ℂ] H) (r : NNReal) : IsClosed (HaagerupSchultz.radialVectors T r)
+'HaagerupSchultz.radialVectors_isClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.radialVectors_eq_iInter.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  (T : H →L[ℂ] H) (r : NNReal) :
+  HaagerupSchultz.radialVectors T r = ⋂ s, ⋂ (_ : r < s), HaagerupSchultz.radialVectors T s
+'HaagerupSchultz.radialVectors_eq_iInter' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.diskSubspace_hyperinvariant.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  (T : H →L[ℂ] H) (U : Set ℂ) : HaagerupSchultz.Hyperinvariant T (HaagerupSchultz.diskSubspace T U)
+'HaagerupSchultz.diskSubspace_hyperinvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.spectralCut_of_diskProjection_trace.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} {T : H →L[ℂ] H} (hT : T ∈ M) {U : Set ℂ} {μ : MeasureTheory.Measure ℂ}
+  {τ : ↥M → ENNReal} (htrace : τ (HaagerupSchultz.diskProjection hT U) = μ U) : HaagerupSchultz.HasSpectralCut M T μ τ U
+'HaagerupSchultz.spectralCut_of_diskProjection_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.spectralCut_of_radialProjection_trace.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] {M : VonNeumannAlgebra H} {T : H →L[ℂ] H} (hT : T ∈ M) {z : ℂ} {r : NNReal}
+  {μ : MeasureTheory.Measure ℂ} {τ : ↥M → ENNReal}
+  (htrace : τ (HaagerupSchultz.radialProjection hT z r) = μ (Metric.closedBall z ↑r)) :
+  HaagerupSchultz.HasSpectralCut M T μ τ (Metric.closedBall z ↑r)
+'HaagerupSchultz.spectralCut_of_radialProjection_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.upperHalfPlane_mass (μ : MeasureTheory.Measure ℂ) [MeasureTheory.IsProbabilityMeasure μ]
+  (hrot : HaagerupSchultz.RotationInvariant μ) (hzero : μ {0} = 0) : μ HaagerupSchultz.upperHalfPlane = 1 / 2
+'HaagerupSchultz.upperHalfPlane_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.upperHalfPlane_mass_of_positivePotential (μ : MeasureTheory.Measure ℂ)
+  [MeasureTheory.IsProbabilityMeasure μ] (hc : IsCompact μ.support) (hrot : HaagerupSchultz.RotationInvariant μ)
+  (hpos : 0 < HaagerupSchultz.potentialAtZero μ) : μ HaagerupSchultz.upperHalfPlane = 1 / 2
+'HaagerupSchultz.upperHalfPlane_mass_of_positivePotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.rotationInvariant_of_radialPotential (μ : MeasureTheory.Measure ℂ)
+  [MeasureTheory.IsProbabilityMeasure μ] (hs : IsCompact μ.support) (hu : HaagerupSchultz.DeterminedByPotential μ)
+  (hrad : ∀ (c : ℂ), ‖c‖ = 1 → ∀ (z : ℂ), HaagerupSchultz.potentialAt μ (c * z) = HaagerupSchultz.potentialAt μ z) :
+  HaagerupSchultz.RotationInvariant μ
+'HaagerupSchultz.rotationInvariant_of_radialPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.radial_projection_of_brown_trace.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} (τ : OAI.Invariant233.TracialState ↥M) (T : ↥M)
+  (μ : MeasureTheory.Measure ℂ) (hμ : OAI.Invariant233.IsBrownMeasure τ T μ)
+  (hrot : HaagerupSchultz.RotationInvariant μ) (hdet : 0 < OAI.Invariant233.fugledeKadisonDeterminant τ T)
+  (htrace :
+    HaagerupSchultz.projectionTrace τ (HaagerupSchultz.diskProjection ⋯ HaagerupSchultz.upperHalfPlane) =
+      μ HaagerupSchultz.upperHalfPlane) :
+  ∃ P,
+    IsStarProjection ↑P ∧
+      HaagerupSchultz.projectionTrace τ P = 1 / 2 ∧
+        ↑P ≠ 0 ∧
+          ↑P ≠ 1 ∧
+            IsClosed ↑(↑↑P).range ∧ (↑↑P).range ≠ ⊥ ∧ (↑↑P).range ≠ ⊤ ∧ HaagerupSchultz.Hyperinvariant (↑T) (↑↑P).range
+'HaagerupSchultz.radial_projection_of_brown_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.TwoDimensional.hasSpectralCut (s : Set ℂ) :
+  HaagerupSchultz.HasSpectralCut HaagerupSchultz.TwoDimensional.Algebra HaagerupSchultz.TwoDimensional.diagonal
+    HaagerupSchultz.TwoDimensional.eigenvalueMeasure HaagerupSchultz.TwoDimensional.projectionTrace s
+'HaagerupSchultz.TwoDimensional.hasSpectralCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.TwoDimensional.exists_nontrivial_hyperinvariant :
+  ∃ K, IsClosed ↑K ∧ K ≠ ⊥ ∧ K ≠ ⊤ ∧ HaagerupSchultz.Hyperinvariant HaagerupSchultz.TwoDimensional.diagonal K
+'HaagerupSchultz.TwoDimensional.exists_nontrivial_hyperinvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaagerupSchultz.halfTrace_projection_of_cut.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} {T : H →L[ℂ] H} (μ : MeasureTheory.Measure ℂ)
+  [MeasureTheory.IsProbabilityMeasure μ] (τ : ↥M → ENNReal) (hrot : HaagerupSchultz.RotationInvariant μ)
+  (hlog : ∫⁻ (z : ℂ), HaagerupSchultz.negativeLogRadius z ∂μ ≠ ⊤)
+  (hcut : HaagerupSchultz.HasSpectralCut M T μ τ HaagerupSchultz.upperHalfPlane) (hzero : τ 0 = 0) (hone : τ 1 = 1) :
+  ∃ P,
+    IsStarProjection ↑P ∧
+      τ P = 1 / 2 ∧
+        ↑P ≠ 0 ∧
+          ↑P ≠ 1 ∧
+            IsClosed ↑(↑↑P).range ∧ (↑↑P).range ≠ ⊥ ∧ (↑↑P).range ≠ ⊤ ∧ HaagerupSchultz.Hyperinvariant T (↑↑P).range
+'HaagerupSchultz.halfTrace_projection_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.exists_disk_of_half_mass (μ : MeasureTheory.Measure ℂ) [MeasureTheory.IsProbabilityMeasure μ]
+  (h : μ HaagerupSchultz.upperHalfPlane = 1 / 2) :
+  ∃ z r,
+    0 < r ∧
+      Metric.closedBall z ↑r ⊆ HaagerupSchultz.upperHalfPlane ∧
+        0 < μ (Metric.closedBall z ↑r) ∧ μ (Metric.closedBall z ↑r) < 1
+'HaagerupSchultz.exists_disk_of_half_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+def HaagerupSchultz.HasRadialTraceOnUpperDisks.{u_1} : {H : Type u_1} →
+  [inst : NormedAddCommGroup H] →
+    [inst_1 : InnerProductSpace ℂ H] →
+      [inst_2 : CompleteSpace H] →
+        {M : VonNeumannAlgebra H} → {T : H →L[ℂ] H} → T ∈ M → MeasureTheory.Measure ℂ → (↥M → ENNReal) → Prop :=
+fun {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {M} {T} hT μ τ =>
+  ∀ (z : ℂ) (r : NNReal),
+    0 < r →
+      Metric.closedBall z ↑r ⊆ HaagerupSchultz.upperHalfPlane →
+        0 < μ (Metric.closedBall z ↑r) → τ (HaagerupSchultz.radialProjection hT z r) = μ (Metric.closedBall z ↑r)
+HaagerupSchultz.exists_nontrivial_radial_projection.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} {T : H →L[ℂ] H} (hT : T ∈ M) (μ : MeasureTheory.Measure ℂ)
+  [MeasureTheory.IsProbabilityMeasure μ] (τ : ↥M → ENNReal) (hmass : μ HaagerupSchultz.upperHalfPlane = 1 / 2)
+  (hdisk : HaagerupSchultz.HasRadialTraceOnUpperDisks hT μ τ) (hzero : τ 0 = 0) (hone : τ 1 = 1) :
+  ∃ P,
+    IsStarProjection ↑P ∧
+      ↑P ≠ 0 ∧
+        ↑P ≠ 1 ∧
+          HaagerupSchultz.Hyperinvariant T (↑↑P).range ∧
+            ∃ z r,
+              0 < r ∧
+                Metric.closedBall z ↑r ⊆ HaagerupSchultz.upperHalfPlane ∧
+                  P = HaagerupSchultz.radialProjection hT z r ∧ τ P = μ (Metric.closedBall z ↑r)
+'HaagerupSchultz.exists_nontrivial_radial_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.mass_upperHalfPlane_eq_iSup_disks (μ : MeasureTheory.Measure ℂ) :
+  μ HaagerupSchultz.upperHalfPlane =
+    ⨆ n, μ (Metric.closedBall (HaagerupSchultz.exhaustionCenter n) ↑(HaagerupSchultz.exhaustionRadius n))
+'HaagerupSchultz.mass_upperHalfPlane_eq_iSup_disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.isBrownMeasure_unique.{u_1} {A : Type u_1} [CStarAlgebra A] (τ : OAI.Invariant233.TracialState A)
+  (T : A) {μ ν : MeasureTheory.Measure ℂ} (hμ : OAI.Invariant233.IsBrownMeasure τ T μ)
+  (hν : OAI.Invariant233.IsBrownMeasure τ T ν) : μ = ν
+'HaagerupSchultz.isBrownMeasure_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.exists_continuity_disk (μ : MeasureTheory.Measure ℂ) [MeasureTheory.IsProbabilityMeasure μ]
+  (hs : μ.support.Nontrivial) :
+  ∃ z r, 0 < r ∧ 0 < μ (Metric.closedBall z ↑r) ∧ μ (Metric.closedBall z ↑r) < 1 ∧ μ (Metric.sphere z ↑r) = 0
+'HaagerupSchultz.exists_continuity_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.mem_radialVectors_iff_powerFilter_tendsto.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] (S : H →L[ℂ] H) (r : NNReal) (x : H) :
+  x ∈ HaagerupSchultz.radialVectors S r ↔
+    ∀ (s : NNReal), r < s → Filter.Tendsto (fun n => (HaagerupSchultz.powerFilter S s n) x) Filter.atTop (nhds x)
+'HaagerupSchultz.mem_radialVectors_iff_powerFilter_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.radialProjection_trace_le_of_powerFilter_tendsto.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] {M : VonNeumannAlgebra H} (τ : OAI.Invariant233.TracialState ↥M) (Ω : H)
+  (hτ : ∀ (a : ↥M), τ.toContinuousLinearMap a = inner ℂ Ω (↑a Ω)) {T : H →L[ℂ] H} (hT : T ∈ M) (z : ℂ) {r s : NNReal}
+  (hrs : r < s) {m : ℝ}
+  (hm :
+    Filter.Tendsto (fun n => (τ.toContinuousLinearMap (HaagerupSchultz.powerFilterIn ⋯ s n)).re) Filter.atTop
+      (nhds m)) :
+  (τ.toContinuousLinearMap (HaagerupSchultz.radialProjection hT z r)).re ≤ m
+'HaagerupSchultz.radialProjection_trace_le_of_powerFilter_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaagerupSchultz.LogResolvent.hasDerivAt_log_of_path.{u_1} {A : Type u_1} [CStarAlgebra A] [PartialOrder A]
+  [StarOrderedRing A] (H D : ℝ → A) (hH : ∀ (y : ℝ), HasDerivAt H (D y) y) (hD : Continuous D)
+  (hp : ∀ (y : ℝ), IsStrictlyPositive (H y)) (x : ℝ) :
+  HasDerivAt (fun y => CFC.log (H y))
+    (∫ (t : ℝ) in 0..1,
+      HaagerupSchultz.LogResolvent.resolvent (H x) t * D x * HaagerupSchultz.LogResolvent.resolvent (H x) t)
+    x
+'HaagerupSchultz.LogResolvent.hasDerivAt_log_of_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.norm_logGram_pow_add_sub_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} (τ : OAI.Invariant233.TracialState ↥M) (Ω : H)
+  (hτ : ∀ (a : ↥M), τ.toContinuousLinearMap a = inner ℂ Ω (↑a Ω)) {S : H →L[ℂ] H} (hS : S ∈ M) (hU : IsUnit S)
+  (n m : ℕ) :
+  ‖(CFC.log (star (S ^ (n + m)) * S ^ (n + m))) Ω - (CFC.log (star (S ^ n) * S ^ n)) Ω‖ ≤
+    ‖(CFC.log (star (S ^ m) * S ^ m)) Ω‖
+'HaagerupSchultz.norm_logGram_pow_add_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.normalized_displacement_tendsto.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [CompleteSpace E] (x : ℕ → E) (hinc : ∀ (n k : ℕ), ‖x (n + k) - x n‖ ≤ ‖x k‖) :
+  ∃ v, Filter.Tendsto (fun n => (↑n)⁻¹ • x n) Filter.atTop (nhds v)
+'HaagerupSchultz.normalized_displacement_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.normalizedLogPower_strong_convergence.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [Nontrivial H] {M : VonNeumannAlgebra H} {B : H →L[ℂ] H} (hBM : B ∈ M)
+  (hB : IsUnit B) (Ω : H) (hΩ : OAI.Invariant233.IsFaithfulTracialVector M Ω) (τ : OAI.Invariant233.TracialState ↥M)
+  (hτ : ∀ (a : ↥M), τ.toContinuousLinearMap a = inner ℂ Ω (↑a Ω)) :
+  ∃ L ∈ M,
+    IsSelfAdjoint L ∧
+      (∀ (x : H), Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower B n) x) Filter.atTop (nhds (L x))) ∧
+        ∃ C, ∀ (n : ℕ), ‖HaagerupSchultz.normalizedLogPower B n‖ ≤ C
+'HaagerupSchultz.normalizedLogPower_strong_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.exists_nontrivial_radialSubmodule_of_normalizedLogPower.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] (S : H →L[ℂ] H) (hS : IsUnit S) (L : H →L[ℂ] H) (hL : IsSelfAdjoint L)
+  (hnonscalar : ∀ (c : ℝ), L ≠ (algebraMap ℝ (H →L[ℂ] H)) c)
+  (hconv : ∀ (x : H), Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower S n) x) Filter.atTop (nhds (L x)))
+  {C : ℝ} (hC : ∀ (n : ℕ), ‖HaagerupSchultz.normalizedLogPower S n‖ ≤ C) :
+  ∃ r, 0 < r ∧ HaagerupSchultz.radialSubmodule S r ≠ ⊥ ∧ HaagerupSchultz.radialSubmodule S r ≠ ⊤
+'HaagerupSchultz.exists_nontrivial_radialSubmodule_of_normalizedLogPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaagerupSchultz.polynomial_determinant_exponential_gain.{u_1} {A : Type u_1} [Ring A] [Algebra ℂ A] (d : A → ENNReal)
+  (h1 : 1 ≤ d 1) (hmul : ∀ (x y : A), d x * d y ≤ d (x * y)) (x : A) {R : ℝ} (hR : 0 < R)
+  (hlower : ∀ (z : ℂ), ENNReal.ofReal (max R ‖1 - z‖) ≤ d (x - (algebraMap ℂ A) z)) :
+  ∃ p, 0 < p ∧ ∀ (m : ℕ), 0 < m → ENNReal.ofReal (2 ^ m * 2) ≤ d (x ^ (p * m) + 1)
+'HaagerupSchultz.polynomial_determinant_exponential_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.radialProjection_trace_eq_vacuumSpectralMeasure.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [Nontrivial H] {M : VonNeumannAlgebra H}
+  (τ : OAI.Invariant233.TracialState ↥M) (Ω : H)
+  (hτ : ∀ (A : ↥M), τ.toContinuousLinearMap A = OAI.Invariant233.vectorTrace Ω ↑A) {T : H →L[ℂ] H} (hT : T ∈ M) (z : ℂ)
+  (a : ℝ) (L : H →L[ℂ] H) (hS : IsUnit (T - (algebraMap ℂ (H →L[ℂ] H)) z)) (hL : IsSelfAdjoint L)
+  (hconv :
+    ∀ (x : H),
+      Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower (T - (algebraMap ℂ (H →L[ℂ] H)) z) n) x) Filter.atTop
+        (nhds (L x)))
+  {C : ℝ} (hC : ∀ (n : ℕ), ‖HaagerupSchultz.normalizedLogPower (T - (algebraMap ℂ (H →L[ℂ] H)) z) n‖ ≤ C)
+  (hno : (HaagerupSchultz.vacuumSpectralMeasure Ω L hL) {a} = 0) :
+  HaagerupSchultz.projectionTrace τ (HaagerupSchultz.radialProjection hT z ⟨Real.exp a, ⋯⟩) =
+    (HaagerupSchultz.vacuumSpectralMeasure Ω L hL) (Set.Iic a)
+'HaagerupSchultz.radialProjection_trace_eq_vacuumSpectralMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaagerupSchultz.stopLoss_eq_of_moments.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [MeasurableSpace X] [MeasurableSpace Y]
+  {μ : MeasureTheory.Measure X} {ν : MeasureTheory.Measure Y} [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] {f : X → ℝ} {g : Y → ℝ} (hf : Measurable f) (hg : Measurable g) {K : ℝ}
+  (hb : ∀ᵐ (x : X) ∂μ, |f x| ≤ K) (hc : ∀ᵐ (y : Y) ∂ν, |g y| ≤ K)
+  (horder : ∀ (t : ℝ), HaagerupSchultz.stopLoss μ f t ≤ HaagerupSchultz.stopLoss ν g t)
+  (hmean : ∫ (x : X), f x ∂μ = ∫ (y : Y), g y ∂ν) (henergy : ∫ (y : Y), g y ^ 2 ∂ν ≤ ∫ (x : X), f x ^ 2 ∂μ) (t : ℝ) :
+  HaagerupSchultz.stopLoss μ f t = HaagerupSchultz.stopLoss ν g t
+'HaagerupSchultz.stopLoss_eq_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.map_eq_of_stopLoss_eq.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [MeasurableSpace X] [MeasurableSpace Y]
+  {μ : MeasureTheory.Measure X} {ν : MeasureTheory.Measure Y} [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] {f : X → ℝ} {g : Y → ℝ} (hf : Measurable f) (hg : Measurable g)
+  (hfi : MeasureTheory.Integrable f μ) (hgi : MeasureTheory.Integrable g ν)
+  (h : ∀ (t : ℝ), HaagerupSchultz.stopLoss μ f t = HaagerupSchultz.stopLoss ν g t) :
+  MeasureTheory.Measure.map f μ = MeasureTheory.Measure.map g ν
+'HaagerupSchultz.map_eq_of_stopLoss_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.norm_drift_similar_eq.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} (τ : OAI.Invariant233.TracialState ↥M) (Ω : H)
+  (hτ : ∀ (a : ↥M), τ.toContinuousLinearMap a = inner ℂ Ω (↑a Ω)) {B C D : H →L[ℂ] H} (hB : B ∈ M) (hU : IsUnit B)
+  (hC : C ∈ M) (hD : D ∈ M) (hCD : C * D = 1) (hDC : D * C = 1) {v w : H}
+  (hv : Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower B n) Ω) Filter.atTop (nhds v))
+  (hw : Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower (C * B * D) n) Ω) Filter.atTop (nhds w)) :
+  ‖w‖ = ‖v‖
+'HaagerupSchultz.norm_drift_similar_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.normalizedLogPower_one_dist_sq_le.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} {S : H →L[ℂ] H} (hS : S ∈ M) (hU : IsUnit S) (Ω : H)
+  (τ : OAI.Invariant233.TracialState ↥M) (hτ : ∀ (a : ↥M), τ.toContinuousLinearMap a = inner ℂ Ω (↑a Ω)) {v : H}
+  (hv : Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower S n) Ω) Filter.atTop (nhds v)) :
+  ‖(HaagerupSchultz.normalizedLogPower S 1) Ω - v‖ ^ 2 ≤ ‖(HaagerupSchultz.normalizedLogPower S 1) Ω‖ ^ 2 - ‖v‖ ^ 2
+'HaagerupSchultz.normalizedLogPower_one_dist_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.radialAtLog_projection_tendsto_strong.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [Nontrivial H] {M : VonNeumannAlgebra H} (S L : ℕ → H →L[ℂ] H)
+  {T B : H →L[ℂ] H} (hSM : ∀ (j : ℕ), S j ∈ M) (hTM : T ∈ M) (hS : ∀ (j : ℕ), IsUnit (S j))
+  (hL : ∀ (j : ℕ), IsSelfAdjoint (L j))
+  (hseq :
+    ∀ (j : ℕ) (x : H),
+      Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower (S j) n) x) Filter.atTop (nhds ((L j) x)))
+  (hC : ∀ (j : ℕ), ∃ C, ∀ (n : ℕ), ‖HaagerupSchultz.normalizedLogPower (S j) n‖ ≤ C) (hT : IsUnit T)
+  (hB : IsSelfAdjoint B)
+  (hlim : ∀ (x : H), Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower T n) x) Filter.atTop (nhds (B x)))
+  {D : ℝ} (hD : ∀ (n : ℕ), ‖HaagerupSchultz.normalizedLogPower T n‖ ≤ D)
+  (hs : ∀ (x : H), Filter.Tendsto (fun j => (L j) x) Filter.atTop (nhds (B x))) {U : ℝ} (hU : ∀ (j : ℕ), ‖L j‖ ≤ U)
+  (Ω : H) (hΩ : OAI.Invariant233.IsFaithfulTracialVector M Ω) (a : ℝ)
+  (hno : (HaagerupSchultz.vacuumSpectralMeasure Ω B hB) {a} = 0) (x : H) :
+  Filter.Tendsto (fun j => (HaagerupSchultz.radialAtLog (S j) a).starProjection x) Filter.atTop
+    (nhds ((HaagerupSchultz.radialAtLog T a).starProjection x))
+'HaagerupSchultz.radialAtLog_projection_tendsto_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaagerupSchultz.normal_lower_padded_expansive.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {N : H →L[ℂ] H} (hn : Commute (star N) N) (R : ℝ) (hR : ∀ (x : H), ‖N x‖ = R * ‖x‖) (a c : ℂ)
+  {d : ℝ} (hd : 0 ≤ d) (ha : d ≤ a.im) (hc : d ≤ ‖c‖) (x : H) :
+  have p := (HaagerupSchultz.normalHalfSpace N R).starProjection;
+  have q := 1 - p;
+  d * ‖x‖ ≤ ‖(q * (N - (algebraMap ℂ (H →L[ℂ] H)) a) * q + c • p) x‖
+'HaagerupSchultz.normal_lower_padded_expansive' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lake env leanchecker --verbose HaagerupSchultz OAI
+replaying OAI.Analysis.IrrationalRotation.Operators.StrongOperatorConvergence
+replaying OAI.Analysis.IrrationalRotation.Operators.TracialVectorSeparating
+replaying OAI.Analysis.IrrationalRotation.Analysis.SeparatingVectorStrongConvergence
+replaying OAI.Analysis.IrrationalRotation.Analysis.StrongFieldContinuity
+replaying OAI.Analysis.IrrationalRotation.Model.OperatorProperties
+replaying OAI.Analysis.IrrationalRotation.Model.Spectral
+replaying HaagerupSchultz.NormalRadialBound
+replaying HaagerupSchultz.Radial
+replaying HaagerupSchultz.VacuumSpectralCut
+replaying HaagerupSchultz.StopLossRigidity
+replaying HaagerupSchultz.NormalizedLogPower
+replaying HaagerupSchultz.PotentialUniquenessLimit
+replaying HaagerupSchultz.LogPotential
+replaying HaagerupSchultz.PolynomialGain
+replaying HaagerupSchultz.RadialScaling
+replaying HaagerupSchultz.VacuumStrongLimit
+replaying HaagerupSchultz.UpperGeometry
+replaying HaagerupSchultz.VacuumSpectralMeasure
+replaying HaagerupSchultz.DiskDimensionMetric
+replaying HaagerupSchultz.ShiftedRoots
+replaying HaagerupSchultz.PotentialUniqueness
+replaying HaagerupSchultz.BrownMeasure
+replaying HaagerupSchultz.SpectralTrace
+replaying HaagerupSchultz.DiskDimensionTrace
+replaying HaagerupSchultz.LogPowerSupport
+replaying HaagerupSchultz.HilbertDrift
+replaying HaagerupSchultz.DiskDimensionCutoff
+replaying HaagerupSchultz.PotentialUniquenessBalls
+replaying HaagerupSchultz.NormalLogPower
+replaying HaagerupSchultz.LogResolventDerivative
+replaying HaagerupSchultz.SimilarityDrift
+replaying HaagerupSchultz.LogPowerConvergence
+replaying HaagerupSchultz.Examples
+replaying HaagerupSchultz.DiskDimension
+replaying HaagerupSchultz.RadialCutoffBounds
+replaying HaagerupSchultz.NormalHalfPlane
+replaying HaagerupSchultz.UpperHalfPlane
+replaying HaagerupSchultz.LogPowerLimit
+replaying HaagerupSchultz.RadialInverseCut
+replaying HaagerupSchultz.RadialCut
+replaying HaagerupSchultz.DiskDimensionDisplacement
+replaying HaagerupSchultz.DiskDimensionThreshold
+replaying HaagerupSchultz.Projection
+replaying HaagerupSchultz.ContinuityDisk
+replaying HaagerupSchultz.DiskDimensionGeodesic
+replaying HaagerupSchultz.RadialSpectralLimit
+replaying HaagerupSchultz.StopLossDistribution
+replaying HaagerupSchultz.RadialCutConvergence
+replaying HaagerupSchultz.Gauge
+replaying HaagerupSchultz.LogResolvent
+replaying HaagerupSchultz
+Confirmed kernel replay for all 51 shipped library modules.
+Verified HaagerupSchultz.

@@ -1,0 +1,948 @@
+Recorded 250 input digests in verification/run/inputs.sha256.
++ lake env lean --version
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
++ lake exe cache get Mathlib.Algebra.BigOperators.Group.Finset.Piecewise Mathlib.Algebra.ContinuedFractions.Computation.ApproximationCorollaries Mathlib.Algebra.ContinuedFractions.Computation.TerminatesIffRat Mathlib.Algebra.ContinuedFractions.ContinuantsRecurrence Mathlib.Algebra.Field.GeomSum Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset Mathlib.Algebra.Order.Floor.Ring Mathlib.Algebra.Polynomial.AlgebraMap Mathlib.Algebra.Ring.Periodic Mathlib.Algebra.Star.UnitaryStarAlgAut Mathlib.Analysis.Asymptotics.Defs Mathlib.Analysis.CStarAlgebra.Classes Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Integral Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap Mathlib.Analysis.CStarAlgebra.ContinuousMap Mathlib.Analysis.CStarAlgebra.Hom Mathlib.Analysis.CStarAlgebra.Projection Mathlib.Analysis.Calculus.Deriv.MeanValue Mathlib.Analysis.Calculus.Deriv.Star Mathlib.Analysis.Calculus.FDeriv.Mul Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Calculus.ParametricIntegral Mathlib.Analysis.Calculus.SmoothSeries Mathlib.Analysis.Complex.Basic Mathlib.Analysis.Complex.Polynomial.Basic Mathlib.Analysis.Complex.RealDeriv Mathlib.Analysis.Convex.SpecificFunctions.Basic Mathlib.Analysis.Fourier.AddCircle Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Basic Mathlib.Analysis.InnerProductSpace.Continuous Mathlib.Analysis.InnerProductSpace.LinearPMap Mathlib.Analysis.InnerProductSpace.MeanErgodic Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.InnerProductSpace.Positive Mathlib.Analysis.InnerProductSpace.Projection.Basic Mathlib.Analysis.InnerProductSpace.Projection.Submodule Mathlib.Analysis.InnerProductSpace.StarOrder Mathlib.Analysis.InnerProductSpace.l2Space Mathlib.Analysis.Normed.Algebra.GelfandFormula Mathlib.Analysis.Normed.Group.Continuity Mathlib.Analysis.Normed.Lp.lpHolder Mathlib.Analysis.Normed.Module.Dual Mathlib.Analysis.Normed.Operator.Asymptotics Mathlib.Analysis.Normed.Operator.Banach Mathlib.Analysis.Normed.Operator.Basic Mathlib.Analysis.Normed.Operator.Completeness Mathlib.Analysis.Normed.Operator.Extend Mathlib.Analysis.Normed.Operator.Mul Mathlib.Analysis.Real.Cardinality Mathlib.Analysis.SpecialFunctions.Complex.Circle Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Order Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic Mathlib.Analysis.SpecialFunctions.Exp Mathlib.Analysis.SpecialFunctions.ExpDeriv Mathlib.Analysis.SpecialFunctions.Exponential Mathlib.Analysis.SpecialFunctions.Integrals.Basic Mathlib.Analysis.SpecialFunctions.Integrals.PosLogEqCircleAverage Mathlib.Analysis.SpecialFunctions.Log.Basic Mathlib.Analysis.SpecialFunctions.Log.Deriv Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp Mathlib.Analysis.SpecialFunctions.Pow.Real Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Analysis.SpecificLimits.Basic Mathlib.Analysis.SpecificLimits.Normed Mathlib.Analysis.Subadditive Mathlib.Analysis.VonNeumannAlgebra.Basic Mathlib.Basic.ENNReal.BigOperators Mathlib.Dynamics.BirkhoffSum.NormedSpace Mathlib.Dynamics.Ergodic.AddCircleAdd Mathlib.Dynamics.Ergodic.Conservative Mathlib.Dynamics.Ergodic.Function Mathlib.Dynamics.Ergodic.MeasurePreserving Mathlib.LinearAlgebra.Dimension.Finite Mathlib.LinearAlgebra.Eigenspace.Triangularizable Mathlib.LinearAlgebra.Finsupp.LinearCombination Mathlib.MeasureTheory.Constructions.BorelSpace.Complex Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace Mathlib.MeasureTheory.Function.AEEqOfIntegral Mathlib.MeasureTheory.Function.Holder Mathlib.MeasureTheory.Function.L2Space Mathlib.MeasureTheory.Function.LocallyIntegrable Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm Mathlib.MeasureTheory.Function.LpSpace.Basic Mathlib.MeasureTheory.Function.LpSpace.Complete Mathlib.MeasureTheory.Function.LpSpace.Indicator Mathlib.MeasureTheory.Function.SimpleFuncDenseLp Mathlib.MeasureTheory.Function.SpecialFunctions.Basic Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner Mathlib.MeasureTheory.Function.StronglyMeasurable.Lemmas Mathlib.MeasureTheory.Function.UniformIntegrable Mathlib.MeasureTheory.Group.AddCircle Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap Mathlib.MeasureTheory.Integral.Bochner.Set Mathlib.MeasureTheory.Integral.DominatedConvergence Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic Mathlib.MeasureTheory.Integral.Lebesgue.Basic Mathlib.MeasureTheory.Integral.Lebesgue.Markov Mathlib.MeasureTheory.Integral.Prod Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real Mathlib.MeasureTheory.Measure.Basic Mathlib.MeasureTheory.Measure.Continuity Mathlib.MeasureTheory.Measure.Dirac.Basic Mathlib.MeasureTheory.Measure.Lebesgue.Basic Mathlib.MeasureTheory.Measure.Regular Mathlib.MeasureTheory.Measure.SeparableMeasure Mathlib.MeasureTheory.Measure.Support Mathlib.MeasureTheory.Measure.Typeclasses.Probability Mathlib.MeasureTheory.OuterMeasure.BorelCantelli Mathlib.NumberTheory.Real.Irrational Mathlib.RingTheory.RootsOfUnity.Complex Mathlib.Tactic Mathlib.Tactic.FieldSimp Mathlib.Tactic.Linarith Mathlib.Tactic.LinearCombination Mathlib.Tactic.NoncommRing Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM Mathlib.Topology.ContinuousMap.StoneWeierstrass Mathlib.Topology.DenseEmbedding Mathlib.Topology.Instances.Rat Mathlib.Topology.Instances.Real.Lemmas Mathlib.Topology.MetricSpace.Cauchy Mathlib.Topology.MetricSpace.UniformConvergence Mathlib.Topology.Sequences Mathlib.Topology.TietzeExtension Mathlib.Topology.UniformSpace.UniformApproximation
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 3799 file(s)
++ lake build
+✔ [2557/2728] Built OAI.Analysis.IrrationalRotation.Model.ScalarMultiplier (1.9s)
+✔ [2964/2968] Built HaagerupSchultz.Projection (2.3s)
+✔ [2966/2968] Built BishopOperators.PhaseDescent (2.5s)
+✔ [2967/3152] Built BishopOperators.Classical (3.1s)
+✔ [3538/3541] Built OAI.Analysis.IrrationalRotation.Analysis.FieldsNorm (2.3s)
+✔ [3539/3550] Built OAI.Analysis.IrrationalRotation.Analysis.ScalarMultiplier (4.5s)
+✔ [3545/3556] Built OAI.Analysis.IrrationalRotation.Model.FieldOperator (3.2s)
+✔ [3546/3556] Built OAI.Analysis.IrrationalRotation.Operators.LpOperatorExt (2.5s)
+✔ [3547/3556] Built OAI.Analysis.IrrationalRotation.Analysis.StrongFieldMeasurability (2.4s)
+✔ [3548/3556] Built OAI.Analysis.IrrationalRotation.Model.ColumnOperator (2.0s)
+✔ [3549/3556] Built OAI.Analysis.IrrationalRotation.Operators.FieldOperator (3.5s)
+✔ [3550/3558] Built BishopOperators.FactorSupport (3.1s)
+✔ [3551/3558] Built OAI.Analysis.IrrationalRotation.Operators.ColumnOperator (2.5s)
+✔ [3552/3558] Built OAI.Analysis.IrrationalRotation.Operators.FieldProjections (2.5s)
+✔ [3553/3558] Built HaagerupSchultz.BrownMeasure (1.8s)
+✔ [3554/3558] Built OAI.Analysis.IrrationalRotation.Analysis.ScalarMultiplierFields (5.0s)
+✔ [3555/3558] Built HaagerupSchultz.UpperHalfPlane (2.1s)
+✔ [3556/3558] Built OAI.Analysis.IrrationalRotation.Analysis.RepresentedFieldInvariance (2.7s)
+✔ [3557/3610] Built BishopOperators.RepresentedOperators (2.0s)
+✔ [3609/3679] Built BishopOperators.Main (3.4s)
+✔ [3683/3688] Built OAI.Analysis.IrrationalRotation.Model.OperatorProperties (2.1s)
+✔ [3684/3688] Built BishopOperators.ProjectionSplitting (2.5s)
+✔ [3686/3706] Built BishopOperators.HalfSpace (3.2s)
+✔ [3704/3712] Built HaagerupSchultz.Radial (2.6s)
+✔ [3706/3712] Built HaagerupSchultz.LogPotential (2.6s)
+✔ [3708/3714] Built BishopOperators.LogWeight (2.6s)
+✔ [3709/3723] Built OAI.Analysis.IrrationalRotation.Model.Spectral (2.0s)
+✔ [3710/3723] Built OAI.Analysis.IrrationalRotation.Model.GeneratedVonNeumann (2.0s)
+✔ [3711/3726] Built HaagerupSchultz.SpectralTrace (2.4s)
+✔ [3712/3726] Built OAI.Analysis.IrrationalRotation.Operators.ScalarMultiplierCommutation (2.4s)
+✔ [3713/3726] Built BishopOperators.Upstream.RegularizedLog (2.6s)
+✔ [3714/3726] Built OAI.Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann (2.1s)
+✔ [3715/3726] Built BishopOperators.Upstream.VacuumTrace (3.3s)
+✔ [3716/3726] Built BishopOperators.BrownApplication (4.7s)
+✔ [3717/3730] Built HaagerupSchultz.Gauge (1.9s)
+✔ [3718/3730] Built BishopOperators.RegularizedTrace (2.5s)
+✔ [3719/3730] Built BishopOperators.RotationAlgebra (4.3s)
+✔ [3720/3730] Built BishopOperators.GaugeBrown (2.1s)
+✔ [3721/3730] Built HaagerupSchultz.UpperGeometry (2.1s)
+✔ [3722/3730] Built BishopOperators.CanonicalApplication (4.4s)
+✔ [3723/3730] Built BishopOperators.Gauge (17s)
+✔ [3724/3730] Built BishopOperators.RotationUnitary (3.6s)
+✔ [3725/3730] Built HaagerupSchultz.RadialCut (2.1s)
+✔ [3726/3730] Built BishopOperators.CoefficientAlgebra (11s)
+✔ [3727/3730] Built BishopOperators.RadialApplication (3.2s)
+✔ [3728/3733] Built BishopOperators.VacuumGauge (5.7s)
+✔ [3729/3739] Built BishopOperators.ClassicalApplication (3.4s)
+✔ [3739/3747] Built BishopOperators.Rational (4.2s)
+✔ [3742/3747] Built BishopOperators.BrownRotationDeterminant (3.2s)
+✔ [3745/3747] Built BishopOperators.RationalClassical (3.7s)
+✔ [3746/3798] Built BishopOperators.CyclicExample (2.6s)
+✔ [3795/3798] Built OAI.Analysis.IrrationalRotation.Spectral.CFCLogSeries (3.2s)
+✔ [3796/3801] Built BishopOperators.BrownRotationCircle (2.7s)
+✔ [3797/3803] Built OAI.Analysis.IrrationalRotation.Operators.TracialLogDerivative (2.7s)
+✔ [3800/3803] Built OAI.Analysis.IrrationalRotation.Analysis.StrictlyPositiveNormalization (2.6s)
+✔ [3801/3806] Built OAI.Analysis.IrrationalRotation.Operators.TracialNormSquareDerivative (2.2s)
+✔ [3802/3806] Built OAI.Analysis.IrrationalRotation.Operators.TracialLogNormSquare (2.6s)
+✔ [3803/3806] Built OAI.Analysis.IrrationalRotation.Model.ConcreteSpectral (2.9s)
+✔ [3804/3816] Built OAI.Analysis.IrrationalRotation.Spectral.InvertibleDeterminant (2.7s)
+✔ [3805/3816] Built OAI.Analysis.IrrationalRotation.Spectral.TracialInvertibleDeterminant (2.5s)
+✔ [3806/3816] Built OAI.Analysis.IrrationalRotation.Spectral.Spectral (2.4s)
+✔ [3807/3816] Built BishopOperators.RadialGaugeCalculus (1.9s)
+✔ [3808/3816] Built BishopOperators.RadialResolvent (2.4s)
+✔ [3809/3816] Built BishopOperators.LogWeightApprox (2.3s)
+✔ [3810/3816] Built OAI.Analysis.IrrationalRotation.Spectral.SpectralNaturality (2.9s)
+✔ [3811/3816] Built BishopOperators.RadialDerivative (3.8s)
+✔ [3812/3826] Built OAI.Analysis.IrrationalRotation.Spectral.DeterminantHomogeneity (3.2s)
+✔ [3813/3826] Built BishopOperators.RadialMonotonicity (2.5s)
+✔ [3815/3826] Built BishopOperators.BrownRotation (5.0s)
+✔ [3816/3826] Built BishopOperators.FactorTransport (3.4s)
+✔ [3817/3826] Built BishopOperators.FourierModelBase (3.0s)
+✔ [3818/3826] Built BishopOperators.BrownRotationExterior (3.4s)
+✔ [3820/3826] Built BishopOperators.BrownRotationHalfDisk (3.2s)
+✔ [3821/3827] Built BishopOperators.BrownRotationLaw (3.1s)
+✔ [3823/3829] Built OAI.Analysis.IrrationalRotation.Rotation.UniformRotationAverage (3.6s)
+✔ [3825/3829] Built BishopOperators.IrrationalGrowth (4.1s)
+✔ [3827/3836] Built BishopOperators.BrownRotationIrrational (3.7s)
+✔ [3832/3837] Built OAI.Analysis.IrrationalRotation.Model.Analytic (1.9s)
+✔ [3833/3837] Built OAI.Analysis.IrrationalRotation.Model.WeightedShift (11s)
+✔ [3834/3839] Built OAI.Analysis.IrrationalRotation.Rotation.WeightedShiftPowers (3.1s)
+✔ [3835/3839] Built OAI.Analysis.IrrationalRotation.Model.FieldDiagonal (3.2s)
+✔ [3836/3839] Built OAI.Analysis.IrrationalRotation.Rotation.WeightedShiftAlgebra (2.8s)
+✔ [3837/3839] Built OAI.Analysis.IrrationalRotation.Model.Rotation (3.6s)
+✔ [3838/3842] Built OAI.Analysis.IrrationalRotation.Rotation.FieldDiagonal (4.3s)
+✔ [3849/3855] Built BishopOperators.GeneratorContinuous (6.1s)
+✔ [3851/3855] Built OAI.Analysis.IrrationalRotation.Model.RotationLInfinity (2.6s)
+✔ [3852/3855] Built OAI.Analysis.IrrationalRotation.Rotation.Rotation (5.6s)
+✔ [3853/3857] Built OAI.Analysis.IrrationalRotation.Model.RotationMeasurable (2.4s)
+✔ [3854/3857] Built BishopOperators.FourierModel (6.1s)
+✔ [3855/3858] Built OAI.Analysis.IrrationalRotation.Rotation.ContinuousCircleImage (2.8s)
+✔ [3856/3858] Built OAI.Analysis.IrrationalRotation.Rotation.RotationAlgebra (3.1s)
+✔ [3857/3867] Built OAI.Analysis.IrrationalRotation.Analysis.IndividualLusin (1.5s)
+✔ [3863/3871] Built OAI.Analysis.IrrationalRotation.Analysis.BoundedLusinApproximation (1.9s)
+✔ [3866/3871] Built OAI.Analysis.IrrationalRotation.Analysis.StrongFieldContinuity (2.3s)
+✔ [3867/3871] Built OAI.Analysis.IrrationalRotation.Operators.StrongOperatorConvergence (2.3s)
+✔ [3868/3871] Built OAI.Analysis.IrrationalRotation.Rotation.FieldDiagonalConvergence (3.1s)
+✔ [3869/3873] Built OAI.Analysis.IrrationalRotation.Rotation.RotationMeasurable (3.4s)
+✔ [3870/3874] Built BishopOperators.GeneratorDensity (3.9s)
+✔ [3871/3875] Built OAI.Analysis.IrrationalRotation.Operators.FieldTraceCyclic (2.8s)
+✔ [3872/3875] Built OAI.Analysis.IrrationalRotation.Operators.FieldTraceFaithfulness (2.9s)
+✔ [3873/3875] Built OAI.Analysis.IrrationalRotation.Analysis.FieldVectorState (3.2s)
+✔ [3874/3884] Built OAI.Analysis.IrrationalRotation.Analysis.FieldPositivity (2.5s)
+✔ [3879/3888] Built OAI.Analysis.IrrationalRotation.Model.ShiftedPullback (2.0s)
+✔ [3881/3888] Built OAI.Analysis.IrrationalRotation.Rotation.RotationFields (4.1s)
+✔ [3882/3888] Built OAI.Analysis.IrrationalRotation.Rotation.RotationFieldRepresentation (2.9s)
+✔ [3883/3889] Built OAI.Analysis.IrrationalRotation.Operators.HilbertModelSize (2.3s)
+✔ [3884/3889] Built OAI.Analysis.IrrationalRotation.Rotation.RotationHilbert (2.6s)
+✔ [3885/3892] Built OAI.Analysis.IrrationalRotation.Analysis.FieldCovariance (2.7s)
+✔ [3886/3892] Built OAI.Analysis.IrrationalRotation.Analysis.FiberCentrality (3.3s)
+✔ [3887/3892] Built OAI.Analysis.IrrationalRotation.Operators.CovariantTracialVector (2.7s)
+✔ [3889/3894] Built OAI.Analysis.IrrationalRotation.Rotation.RotationTrace (3.7s)
+✔ [3890/3894] Built OAI.Analysis.IrrationalRotation.Analysis.FieldCentrality (3.0s)
+✔ [3891/3894] Built OAI.Analysis.IrrationalRotation.Analysis.FieldKoopman (3.1s)
+✔ [3892/3896] Built OAI.Analysis.IrrationalRotation.Rotation.WeightedShiftCentrality (3.5s)
+✔ [3893/3898] Built OAI.Analysis.IrrationalRotation.Operators.RepresentedFieldCommutation (2.6s)
+✔ [3894/3898] Built OAI.Analysis.IrrationalRotation.Rotation.FieldKoopmanDiagonal (2.8s)
+✔ [3895/3898] Built OAI.Analysis.IrrationalRotation.Analysis.ScalarFieldLift (2.6s)
+✔ [3896/3898] Built OAI.Analysis.IrrationalRotation.Analysis.FieldKoopmanGenerated (2.6s)
+✔ [3897/3899] Built OAI.Analysis.IrrationalRotation.Rotation.RotationCenter (3.9s)
+✔ [3898/3916] Built OAI.Analysis.IrrationalRotation.Analysis.ClosedRangeTransport (3.9s)
+✔ [3902/3916] Built HaagerupSchultz.ContinuityDisk (2.0s)
+✔ [3903/3916] Built BishopOperators.IntervalModel (5.4s)
+✔ [3904/3916] Built BishopOperators.BrownRotationProductPath (3.8s)
+✔ [3905/3916] Built OAI.Analysis.IrrationalRotation.Model.AffiliatedTransport (2.1s)
+✔ [3906/3916] Built HaagerupSchultz.NormalizedLogPower (5.2s)
+✔ [3907/3916] Built BishopOperators.ContinuityDiskApplication (3.2s)
+✔ [3908/3916] Built BishopOperators.BrownRotationNormalized (8.9s)
+✔ [3909/3916] Built OAI.Analysis.IrrationalRotation.Operators.AffiliatedTransport (2.5s)
+✔ [3910/3916] Built OAI.Analysis.IrrationalRotation.Operators.TracialProjectionTransport (2.5s)
+✔ [3911/3919] Built OAI.Analysis.IrrationalRotation.Operators.ProjectionMeetTrace (4.3s)
+✔ [3912/3919] Built OAI.Analysis.IrrationalRotation.Analysis.DiffuseFromSmallPartitions (3.1s)
+✔ [3914/3922] Built OAI.Analysis.IrrationalRotation.Rotation.RotationDiffuse (3.0s)
+✔ [3916/3922] Built BishopOperators.IrrationalFactor (7.2s)
+✔ [3920/3939] Built BishopOperators.BrownRotationConcrete (3.2s)
+✔ [3932/3939] Built BishopOperators.DiskPowerScalar (3.7s)
+✔ [3935/3943] Built BishopOperators.TraceLogSwap (3.2s)
+✔ [3936/3943] Built HaagerupSchultz.ShiftedRoots (2.6s)
+✔ [3938/3943] Built BishopOperators.LocalSpectrumDescent (5.4s)
+✔ [3939/3947] Built HaagerupSchultz.PolynomialGain (2.6s)
+✔ [3940/3947] Built BishopOperators.BrownRotationProduct (3.9s)
+✔ [3941/3947] Built BishopOperators.DiskPowerUpper (5.1s)
+✔ [3943/3950] Built BishopOperators.DiskPowerNonscalar (3.2s)
+✔ [3946/3950] Built HaagerupSchultz.DiskDimensionCutoff (4.4s)
+✔ [3947/3950] Built HaagerupSchultz.DiskDimensionThreshold (4.0s)
+✔ [3948/3952] Built BishopOperators.LocalSpectrumHalfSpace (5.9s)
+✔ [3949/3952] Built BishopOperators.LocalSpectrumThreshold (4.9s)
+✔ [3951/3957] Built HaagerupSchultz.HilbertDrift (3.9s)
+✔ [3952/3957] Built OAI.Analysis.IrrationalRotation.Operators.TracialVectorSeparating (2.3s)
+✔ [3954/3957] Built OAI.Analysis.IrrationalRotation.Analysis.SeparatingVectorStrongConvergence (2.3s)
+✔ [3955/3958] Built HaagerupSchultz.VacuumStrongLimit (2.3s)
+✔ [3956/3960] Built HaagerupSchultz.LogPowerLimit (4.5s)
+✔ [3957/3967] Built HaagerupSchultz.DiskDimensionMetric (4.4s)
+✔ [3958/3967] Built HaagerupSchultz.LogResolvent (3.1s)
+✔ [3959/3967] Built BishopOperators.BishopNormalVacuum (22s)
+✔ [3960/3967] Built HaagerupSchultz.LogResolventDerivative (2.7s)
+✔ [3961/3967] Built HaagerupSchultz.DiskDimensionGeodesic (5.7s)
+✔ [3962/3967] Built BishopOperators.BishopNormalSymbolCalculus (12s)
+✔ [3963/3967] Built HaagerupSchultz.DiskDimensionDisplacement (5.8s)
+✔ [3964/3970] Built HaagerupSchultz.LogPowerConvergence (2.0s)
+✔ [3965/3970] Built BishopOperators.IrrationalMain (4.2s)
+✔ [3967/3999] Built BishopOperators.IrrationalInterval (2.6s)
+✔ [3974/3999] Built BishopOperators.AngularHalfDisk (2.5s)
+✔ [3975/3999] Built BishopOperators.HalfPlaneExhaustion (3.4s)
+✔ [3976/3999] Built HaagerupSchultz.RadialScaling (2.1s)
+✔ [3977/3999] Built BishopOperators.BrownTriangular (2.7s)
+✔ [3978/3999] Built BishopOperators.BishopApproxSimilarityWeights (2.8s)
+✔ [3980/4001] Built BishopOperators.BishopNormalDeterminant (8.0s)
+✔ [3981/4001] Built BishopOperators.AngularDiskBoundary (3.6s)
+✔ [3982/4006] Built BishopOperators.HalfPlaneCompression (3.1s)
+✔ [3983/4006] Built BishopOperators.BrownStrongDeterminant (4.2s)
+✔ [3985/4006] Built BishopOperators.BishopApproxSimilarity (15s)
+✔ [3986/4006] Built HaagerupSchultz.NormalRadialBound (5.1s)
+✔ [3987/4006] Built BishopOperators.HalfPlaneBlockSimilarity (2.9s)
+✔ [3989/4006] Built BishopOperators.SoftplusPowers (4.2s)
+✔ [3990/4012] Built BishopOperators.StrongStarAlgebra (3.2s)
+✔ [3991/4012] Built BishopOperators.BishopFlatteningFamily (4.6s)
+✔ [3992/4012] Built HaagerupSchultz.VacuumSpectralMeasure (5.4s)
+✔ [3993/4012] Built HaagerupSchultz.NormalHalfPlane (2.9s)
+✔ [3994/4018] Built BishopOperators.HalfPlaneRadialSimilarity (4.1s)
+✔ [3995/4018] Built BishopOperators.HardLogConvergence (5.3s)
+✔ [3996/4018] Built HaagerupSchultz.DiskDimension (3.1s)
+✔ [3997/4018] Built BishopOperators.AngularUpperMass (2.5s)
+✔ [3998/4018] Built BishopOperators.BishopApproxSimilarityLog (3.7s)
+✔ [3999/4018] Built BishopOperators.BishopNormalLaw (7.6s)
+✔ [4000/4018] Built BishopOperators.BishopNormalLower (6.6s)
+✔ [4001/4018] Built BishopOperators.HalfPlaneTransport (4.4s)
+✔ [4002/4018] Built BishopOperators.HalfPlanePadded (4.6s)
+✔ [4003/4018] Built HaagerupSchultz.SimilarityDrift (3.3s)
+✔ [4004/4018] Built BishopOperators.AngularStopLoss (2.0s)
+✔ [4005/4020] Built BishopOperators.BrownStopLossUpper (6.1s)
+✔ [4006/4020] Built BishopOperators.HardLogDeterminant (4.6s)
+✔ [4007/4020] Built HaagerupSchultz.DiskDimensionTrace (3.5s)
+✔ [4008/4020] Built BishopOperators.BishopNormalNonatomic (3.4s)
+✔ [4009/4020] Built BishopOperators.BrownBlockLimits (4.3s)
+✔ [4010/4020] Built BishopOperators.HalfPlaneReduction (3.4s)
+✔ [4011/4020] Built BishopOperators.BishopApproxEnergy (13s)
+✔ [4012/4020] Built BishopOperators.AngularPowerGain (3.1s)
+✔ [4013/4020] Built HaagerupSchultz.StopLossRigidity (2.9s)
+✔ [4014/4020] Built BishopOperators.FilterLogBound (6.1s)
+✔ [4015/4025] Built BishopOperators.BrownRadialBlocks (4.2s)
+✔ [4016/4025] Built BishopOperators.BishopNormalEnergy (3.6s)
+✔ [4017/4025] Built HaagerupSchultz.StopLossDistribution (2.4s)
+✔ [4018/4027] Built BishopOperators.SoftplusVanishing (3.6s)
+✔ [4019/4027] Built BishopOperators.BishopBlockLimits (5.3s)
+✔ [4020/4028] Built HaagerupSchultz.RadialSpectralLimit (4.3s)
+✔ [4021/4028] Built HaagerupSchultz.LogPowerSupport (2.7s)
+✔ [4022/4034] Built HaagerupSchultz.RadialCutoffBounds (3.6s)
+✔ [4023/4034] Built HaagerupSchultz.NormalLogPower (2.8s)
+✔ [4024/4034] Built BishopOperators.BishopExteriorBound (2.7s)
+✔ [4025/4035] Built HaagerupSchultz.VacuumSpectralCut (2.6s)
+✔ [4026/4035] Built HaagerupSchultz.RadialCutConvergence (3.5s)
+✔ [4027/4035] Built BishopOperators.BishopExteriorDisk (14s)
+✔ [4028/4035] Built HaagerupSchultz.Examples (2.9s)
+✔ [4029/4035] Built BishopOperators.BishopProjectionLimit (26s)
+✔ [4030/4038] Built BishopOperators.BishopExteriorSpeed (7.3s)
+✔ [4032/4042] Built BishopOperators.BishopUpperHalfPlaneReduction (4.3s)
+✔ [4033/4042] Built BishopOperators.BishopFlattenedDisk (18s)
+✔ [4034/4042] Built HaagerupSchultz.PotentialUniquenessBalls (2.3s)
+✔ [4035/4042] Built HaagerupSchultz.RadialInverseCut (3.6s)
+✔ [4036/4042] Built BishopOperators.BishopUpperHalfPlane (4.2s)
+✔ [4037/4042] Built HaagerupSchultz.PotentialUniquenessLimit (2.6s)
+✔ [4038/4042] Built BishopOperators.BishopUpperHalfPlaneDescent (8.3s)
+✔ [4039/4042] Built HaagerupSchultz.PotentialUniqueness (12s)
+✔ [4040/4042] Built HaagerupSchultz (4.5s)
+✔ [4041/4042] Built BishopOperators (13s)
+Build completed successfully (4042 jobs).
++ lake env lean -DwarningAsError=true Audit.lean
+BishopOperators.bishop_apply_ae (α : UnitAddCircle) (f : ↥BishopOperators.ClassicalSpace) :
+  ↑↑((BishopOperators.bishop α) f) =ᵐ[MeasureTheory.volume] fun x => BishopOperators.weight x * ↑↑f (x + α)
+'BishopOperators.bishop_apply_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.integral_log_weight : ∫ (θ : UnitAddCircle), Real.log ‖BishopOperators.weight θ‖ = -1
+'BishopOperators.integral_log_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.regularized_weight_pos :
+  0 < ⨅ ε, ENNReal.ofReal (Real.exp ((∫ (θ : UnitAddCircle), Real.log (‖BishopOperators.weight θ‖ ^ 2 + ↑ε)) / 2))
+'BishopOperators.regularized_weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.rational_bishop_reducing_hyperinvariant_halfSpace (p : ℤ) {q : ℕ} (hq : 0 < q) :
+  have T := BishopOperators.bishop ↑(↑p / ↑q);
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧
+        ¬FiniteDimensional ℂ ↥Kᗮ ∧
+          (∀ (A : ↥BishopOperators.ClassicalSpace →L[ℂ] ↥BishopOperators.ClassicalSpace),
+              Commute A T → ∀ v ∈ K, A v ∈ K) ∧
+            ∀ v ∈ K, (star T) v ∈ K
+'BishopOperators.rational_bishop_reducing_hyperinvariant_halfSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.rational_bishop_power_eigenvector_eq_zero (p : ℤ) {q : ℕ} (hq : 0 < q) (z : ℂ)
+  (f : ↥BishopOperators.ClassicalSpace) (he : (BishopOperators.bishop ↑(↑p / ↑q) ^ q) f = z • f) : f = 0
+'BishopOperators.rational_bishop_power_eigenvector_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.ae_commutant_fibre_invariance.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [SecondCountableTopology H] {Θ : Type u_2} [MeasurableSpace Θ] {μ : MeasureTheory.Measure Θ} [CompleteSpace H]
+  (T : H →L[ℂ] H) (P : Θ → H →L[ℂ] H) (h : ∀ (A : H →L[ℂ] H), Commute A T → ∀ᵐ (θ : Θ) ∂μ, (1 - P θ) * A * P θ = 0) :
+  ∀ᵐ (θ : Θ) ∂μ, ∀ (A : H →L[ℂ] H), Commute A T → (1 - P θ) * A * P θ = 0
+'BishopOperators.ae_commutant_fibre_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.phase_field_descent.{u_1, u_2, u_3} {Θ : Type u_1} {H : Type u_2} [MeasurableSpace Θ]
+  {μ : MeasureTheory.Measure Θ} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasureTheory.IsFiniteMeasure μ] {ι : Type u_3} [Countable ι] (b : HilbertBasis ι ℂ H) (T : H →L[ℂ] H)
+  (z : ↥(MeasureTheory.Lp ℂ ⊤ μ)) (P : ↥(MeasureTheory.Lp H 2 μ) →L[ℂ] ↥(MeasureTheory.Lp H 2 μ))
+  (hP : IsStarProjection P)
+  (hdiag : ∀ (g : ↥(MeasureTheory.Lp ℂ ⊤ μ)), Commute P (OAI.Invariant233.L2Multiplication.multiplier g))
+  (hInv : HaagerupSchultz.Hyperinvariant (BishopOperators.phaseLift T z) (↑P).range) :
+  ∃ F,
+    (∀ (θ : Θ), ‖F θ‖ ≤ ‖P‖) ∧
+      (∀ (v : H), MeasureTheory.StronglyMeasurable fun θ => (F θ) v) ∧
+        (∀ (f : ↥(MeasureTheory.Lp H 2 μ)), ↑↑(P f) =ᵐ[μ] fun θ => (F θ) (↑↑f θ)) ∧
+          ∀ᵐ (θ : Θ) ∂μ, IsStarProjection (F θ) ∧ HaagerupSchultz.Hyperinvariant T (↑(F θ)).range
+'BishopOperators.phase_field_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.Phase.commutant_annihilator_eq_zero.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] (M : VonNeumannAlgebra H) (hM : BishopOperators.Phase.ScalarCentre M) {p q : H →L[ℂ] H} (hp : p ∈ M)
+  (hp0 : p ≠ 0) (hq : q ∈ M.commutant) (hpq : p * q = 0) : q = 0
+'BishopOperators.Phase.commutant_annihilator_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.Phase.ae_ne_zero_and_ne_one.{u_2, u_3} {X : Type u_2} {E : Type u_3} [MeasurableSpace X]
+  {μ : MeasureTheory.Measure X} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E]
+  [TopologicalSpace.SeparableSpace E] [Nontrivial E] [MeasureTheory.IsFiniteMeasure μ]
+  (M : VonNeumannAlgebra ↥(MeasureTheory.Lp E 2 μ)) (hM : BishopOperators.Phase.ScalarCentre M)
+  (hD : BishopOperators.Phase.HasDiagonalCutoffs M) {P : ↥(MeasureTheory.Lp E 2 μ) →L[ℂ] ↥(MeasureTheory.Lp E 2 μ)}
+  (hP : P ∈ M) (hP0 : P ≠ 0) (hP1 : P ≠ 1) (F : X → E →L[ℂ] E)
+  (hF : ∀ (v : E), MeasureTheory.StronglyMeasurable fun x => (F x) v)
+  (hrep : ∀ (ξ : ↥(MeasureTheory.Lp E 2 μ)), ↑↑(P ξ) =ᵐ[μ] fun x => (F x) (↑↑ξ x)) : ∀ᵐ (x : X) ∂μ, F x ≠ 0 ∧ F x ≠ 1
+'BishopOperators.Phase.ae_ne_zero_and_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.exists_orthogonal_subprojections.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra M) {P : H →L[ℂ] H}
+  (hPM : P ∈ M) (hP : IsStarProjection P) (hP0 : P ≠ 0) :
+  ∃ Q,
+    (∀ (n : ℕ), Q n ∈ M) ∧
+      (∀ (n : ℕ), IsStarProjection (Q n)) ∧
+        (∀ (n : ℕ), Q n ≠ 0) ∧ (∀ (n : ℕ), P * Q n = Q n) ∧ ∀ (n m : ℕ), n ≠ m → Q n * Q m = 0
+'BishopOperators.exists_orthogonal_subprojections' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.Phase.ae_half_space_of_diffuse.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  {X : Type u_2} [MeasurableSpace X] {μ : MeasureTheory.Measure X} [MeasureTheory.IsFiniteMeasure μ]
+  [TopologicalSpace.SeparableSpace E] [CompleteSpace E] [Nontrivial E] (M : VonNeumannAlgebra ↥(MeasureTheory.Lp E 2 μ))
+  (hM : BishopOperators.Phase.ScalarCentre M) (hD : BishopOperators.Phase.HasDiagonalCutoffs M)
+  (hFields : BishopOperators.Phase.HasMeasurableFields M) (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra M)
+  {P : ↥(MeasureTheory.Lp E 2 μ) →L[ℂ] ↥(MeasureTheory.Lp E 2 μ)} (hPM : P ∈ M) (hproj : IsStarProjection P)
+  (hP0 : P ≠ 0) (hP1 : P ≠ 1) {F : X → E →L[ℂ] E} (hP : BishopOperators.Phase.Represents P F)
+  (hF : ∀ᵐ (x : X) ∂μ, IsStarProjection (F x)) :
+  ∀ᵐ (x : X) ∂μ, ¬FiniteDimensional ℂ ↥(↑(F x)).range ∧ ¬FiniteDimensional ℂ ↥(↑(F x)).rangeᗮ
+'BishopOperators.Phase.ae_half_space_of_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.diffuse_phase_descent.{u_1, u_2, u_3} {X : Type u_1} {E : Type u_2} [MeasurableSpace X]
+  {ν : MeasureTheory.Measure X} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E] {ι : Type u_3}
+  [Countable ι] [Nontrivial E] [MeasureTheory.IsFiniteMeasure ν] (b : HilbertBasis ι ℂ E) (T : E →L[ℂ] E)
+  (z : ↥(MeasureTheory.Lp ℂ ⊤ ν)) (M : VonNeumannAlgebra ↥(MeasureTheory.Lp E 2 ν))
+  (hM : BishopOperators.Phase.ScalarCentre M) (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra M)
+  (hD : BishopOperators.DiagonalInCommutant M) {P : ↥(MeasureTheory.Lp E 2 ν) →L[ℂ] ↥(MeasureTheory.Lp E 2 ν)}
+  (hPM : P ∈ M) (hP : IsStarProjection P) (h0 : P ≠ 0) (h1 : P ≠ 1)
+  (hInv : HaagerupSchultz.Hyperinvariant (BishopOperators.phaseLift T z) (↑P).range) :
+  ∃ F,
+    (∀ (f : ↥(MeasureTheory.Lp E 2 ν)), ↑↑(P f) =ᵐ[ν] fun x => (F x) (↑↑f x)) ∧
+      ∀ᵐ (x : X) ∂ν,
+        IsStarProjection (F x) ∧
+          IsClosed ↑(↑(F x)).range ∧
+            ¬FiniteDimensional ℂ ↥(↑(F x)).range ∧
+              ¬FiniteDimensional ℂ ↥(↑(F x)).rangeᗮ ∧ HaagerupSchultz.Hyperinvariant T (↑(F x)).range
+'BishopOperators.diffuse_phase_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.phaseLift_bishop_mem (α : UnitAddCircle) :
+  BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate ∈
+    BishopOperators.rotationAlgebra α
+'BishopOperators.phaseLift_bishop_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.phaseDiagonal_mem_commutant (α : UnitAddCircle) (g : ↥(MeasureTheory.Lp ℂ ⊤ MeasureTheory.volume)) :
+  OAI.Invariant233.L2Multiplication.multiplier g ∈ (BishopOperators.rotationAlgebra α).commutant
+'BishopOperators.phaseDiagonal_mem_commutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_of_spectral_cut (α : UnitAddCircle)
+  (M : VonNeumannAlgebra ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume))
+  (hM : BishopOperators.Phase.ScalarCentre M) (hD : BishopOperators.DiagonalInCommutant M) (μ : MeasureTheory.Measure ℂ)
+  [MeasureTheory.IsProbabilityMeasure μ] (τ : ↥M → ENNReal) (hrot : HaagerupSchultz.RotationInvariant μ)
+  (hlog : ∫⁻ (z : ℂ), HaagerupSchultz.negativeLogRadius z ∂μ ≠ ⊤)
+  (hcut :
+    HaagerupSchultz.HasSpectralCut M
+      (BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate) μ τ
+      HaagerupSchultz.upperHalfPlane)
+  (hzero : τ 0 = 0) (hone : τ 1 = 1) :
+  ∃ K, IsClosed ↑K ∧ K ≠ ⊥ ∧ K ≠ ⊤ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop α) K
+'BishopOperators.bishop_of_spectral_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_halfSpace_of_rotation_data (α : UnitAddCircle)
+  (hfactor : BishopOperators.Phase.ScalarCentre (BishopOperators.rotationAlgebra α))
+  (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra (BishopOperators.rotationAlgebra α))
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra α)) (μ : MeasureTheory.Measure ℂ)
+  (hμ :
+    OAI.Invariant233.IsBrownMeasure τ
+      ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ μ)
+  (hrot : HaagerupSchultz.RotationInvariant μ)
+  (hweight :
+    ∀ (ε : { r // 0 < r }),
+      (τ.toContinuousLinearMap
+            (CFC.log
+              (star ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ *
+                  ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ +
+                ↑ε • 1))).re =
+        ∫ (θ : UnitAddCircle), Real.log (‖BishopOperators.weight θ‖ ^ 2 + ↑ε))
+  (htrace :
+    HaagerupSchultz.projectionTrace τ (HaagerupSchultz.diskProjection ⋯ HaagerupSchultz.upperHalfPlane) =
+      μ HaagerupSchultz.upperHalfPlane) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop α) K
+'BishopOperators.bishop_halfSpace_of_rotation_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OAI.Invariant233.IsTypeII1FactorWithVector.{u} : {H : Type u} →
+  [inst : NormedAddCommGroup H] →
+    [inst_1 : InnerProductSpace ℂ H] → [inst_2 : CompleteSpace H] → VonNeumannAlgebra H → H → Prop :=
+fun {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] M ξ =>
+  OAI.Invariant233.IsFactor M ∧
+    OAI.Invariant233.IsDiffuseVonNeumannAlgebra M ∧ OAI.Invariant233.IsFaithfulTracialVector M ξ
+def HaagerupSchultz.HasRadialTraceOnUpperDisks.{u_1} : {H : Type u_1} →
+  [inst : NormedAddCommGroup H] →
+    [inst_1 : InnerProductSpace ℂ H] →
+      [inst_2 : CompleteSpace H] →
+        {M : VonNeumannAlgebra H} → {T : H →L[ℂ] H} → T ∈ M → MeasureTheory.Measure ℂ → (↥M → ENNReal) → Prop :=
+fun {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {M} {T} hT μ τ =>
+  ∀ (z : ℂ) (r : NNReal),
+    0 < r →
+      Metric.closedBall z ↑r ⊆ HaagerupSchultz.upperHalfPlane →
+        0 < μ (Metric.closedBall z ↑r) → τ (HaagerupSchultz.radialProjection hT z r) = μ (Metric.closedBall z ↑r)
+def HaagerupSchultz.DeterminedByPotential : MeasureTheory.Measure ℂ → Prop :=
+fun μ =>
+  ∀ (ν : MeasureTheory.Measure ℂ),
+    MeasureTheory.IsProbabilityMeasure ν →
+      IsCompact ν.support → (∀ (z : ℂ), HaagerupSchultz.potentialAt ν z = HaagerupSchultz.potentialAt μ z) → ν = μ
+BishopOperators.bishop_halfSpace_of_model_and_disk_trace (α : UnitAddCircle)
+  (hmodel : OAI.Invariant233.IsTypeII1FactorWithVector (BishopOperators.rotationAlgebra α) BishopOperators.phaseVacuum)
+  (μ : MeasureTheory.Measure ℂ)
+  (hμ :
+    OAI.Invariant233.IsBrownMeasure (BishopOperators.rotationTrace α ⋯)
+      ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ μ)
+  (huniq : HaagerupSchultz.DeterminedByPotential μ)
+  (hdisks :
+    HaagerupSchultz.HasRadialTraceOnUpperDisks ⋯ μ
+      (HaagerupSchultz.projectionTrace (BishopOperators.rotationTrace α ⋯))) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop α) K
+'BishopOperators.bishop_halfSpace_of_model_and_disk_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_halfSpace_of_radial_trace (α : UnitAddCircle)
+  (hfactor : BishopOperators.Phase.ScalarCentre (BishopOperators.rotationAlgebra α))
+  (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra (BishopOperators.rotationAlgebra α))
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra α)) (μ : MeasureTheory.Measure ℂ)
+  (hμ :
+    OAI.Invariant233.IsBrownMeasure τ
+      ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ μ)
+  (hrot : HaagerupSchultz.RotationInvariant μ)
+  (hdet :
+    0 <
+      OAI.Invariant233.fugledeKadisonDeterminant τ
+        ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩)
+  (hdisks : HaagerupSchultz.HasRadialTraceOnUpperDisks ⋯ μ (HaagerupSchultz.projectionTrace τ)) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop α) K
+'BishopOperators.bishop_halfSpace_of_radial_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.rotationTrace_log_weight (α : UnitAddCircle)
+  (h : OAI.Invariant233.IsFaithfulTracialVector (BishopOperators.rotationAlgebra α) BishopOperators.phaseVacuum)
+  (ε : { r // 0 < r }) :
+  have L := ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩;
+  ((BishopOperators.rotationTrace α h).toContinuousLinearMap (CFC.log (star L * L + ↑ε • 1))).re =
+    ∫ (x : UnitAddCircle), Real.log (‖BishopOperators.weight x‖ ^ 2 + ↑ε)
+'BishopOperators.rotationTrace_log_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_rotationInvariant_of_vacuum (α : UnitAddCircle)
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra α)) (μ : MeasureTheory.Measure ℂ)
+  (ht :
+    ∀ (A : ↥(BishopOperators.rotationAlgebra α)),
+      τ.toContinuousLinearMap A = OAI.Invariant233.vectorTrace BishopOperators.phaseVacuum ↑A)
+  (hμ :
+    OAI.Invariant233.IsBrownMeasure τ
+      ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ μ)
+  (huniq : HaagerupSchultz.DeterminedByPotential μ) : HaagerupSchultz.RotationInvariant μ
+'BishopOperators.bishop_rotationInvariant_of_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.phaseLift_rotate_unitary (α : UnitAddCircle) :
+  ⟨BishopOperators.phaseLift (BishopOperators.rotate α) BishopOperators.phaseCoordinate, ⋯⟩ ∈
+    unitary ↥(BishopOperators.rotationAlgebra α)
+'BishopOperators.phaseLift_rotate_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.angle_unique {β : ℝ} (hβ : β ∈ Set.Ioo 0 1)
+  (hb : ∀ (n : ℕ), (GenContFract.of β).s.get? n = some { a := 1, b := ↑(BishopOperators.CyclicExample.digit n) }) :
+  β = BishopOperators.CyclicExample.angle
+'BishopOperators.CyclicExample.angle_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.angle_irrational : Irrational BishopOperators.CyclicExample.angle
+'BishopOperators.CyclicExample.angle_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.angle_denominator (n : ℕ) :
+  (GenContFract.of BishopOperators.CyclicExample.angle).dens n = ↑(BishopOperators.CyclicExample.denominator n)
+'BishopOperators.CyclicExample.angle_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.eventually_exceeds_gap (ψ : ℕ → ℝ) (hψ : ∀ᶠ (k : ℕ) in Filter.atTop, 1 < ψ k)
+  (hO : (fun k => Real.log (Real.log (ψ k))) =O[Filter.atTop] fun k => ↑k ^ 2 * Real.log ↑k) :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ψ (BishopOperators.CyclicExample.denominator (n + 1)) < ↑(BishopOperators.CyclicExample.denominator (n + 2))
+'BishopOperators.CyclicExample.eventually_exceeds_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.violates_chamizo_bound :
+  ¬(fun n => Real.log ↑(BishopOperators.CyclicExample.denominator (n + 2))) =O[Filter.atTop] fun n =>
+      ↑(BishopOperators.CyclicExample.denominator (n + 1)) /
+        Real.log ↑(BishopOperators.CyclicExample.denominator (n + 1)) ^ 3
+'BishopOperators.CyclicExample.violates_chamizo_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.intervalBishop_apply_ae (a : ℝ) (f : ↥BishopOperators.IntervalSpace) :
+  ↑↑((BishopOperators.intervalBishop a) f) =ᵐ[MeasureTheory.volume] fun x =>
+    ↑↑x * ↑↑f (BishopOperators.intervalRotation a x)
+'BishopOperators.intervalBishop_apply_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.intervalUnitary_conj_bishop (a : ℝ) :
+  BishopOperators.intervalUnitary.conjStarAlgEquiv (BishopOperators.bishop ↑a) = BishopOperators.intervalBishop a
+'BishopOperators.intervalUnitary_conj_bishop' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_rotation_factor (a : ℝ) (ha : Irrational a) :
+  OAI.Invariant233.IsTypeII1FactorWithVector (BishopOperators.rotationAlgebra ↑a) BishopOperators.phaseVacuum
+'BishopOperators.irrational_rotation_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_canonical_brown_measure (θ : ℝ) (hθ : Irrational θ) :
+  OAI.Invariant233.IsBrownMeasure (BishopOperators.irrationalBishopTrace θ hθ)
+    ⟨BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate, ⋯⟩
+    (BishopOperators.angularProbability (Real.exp (-1)))
+'BishopOperators.bishop_canonical_brown_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_irrational_shifted_determinant (θ : ℝ) (hθ : Irrational θ)
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra ↑θ))
+  (hv :
+    ∀ (a : ↥(BishopOperators.rotationAlgebra ↑θ)),
+      τ.toContinuousLinearMap a = OAI.Invariant233.vectorTrace BishopOperators.phaseVacuum ↑a)
+  (z : ℂ) :
+  OAI.Invariant233.fugledeKadisonDeterminant τ
+      (⟨BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate, ⋯⟩ -
+        (algebraMap ℂ ↥(BishopOperators.rotationAlgebra ↑θ)) z) =
+    ENNReal.ofReal (max (Real.exp (-1)) ‖z‖)
+'BishopOperators.bishop_irrational_shifted_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.determinant_mul.{u_1} {A : Type u_1} [CStarAlgebra A] [Nontrivial A]
+  (τ : OAI.Invariant233.TracialState A) (a b : A) :
+  OAI.Invariant233.fugledeKadisonDeterminant τ (a * b) =
+    OAI.Invariant233.fugledeKadisonDeterminant τ a * OAI.Invariant233.fugledeKadisonDeterminant τ b
+'BishopOperators.determinant_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.normalizedBishop_pow_determinant (θ : ℝ) (hθ : Irrational θ)
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra ↑θ))
+  (hv :
+    ∀ (a : ↥(BishopOperators.rotationAlgebra ↑θ)),
+      τ.toContinuousLinearMap a = OAI.Invariant233.vectorTrace BishopOperators.phaseVacuum ↑a)
+  (n : ℕ) : OAI.Invariant233.fugledeKadisonDeterminant τ (BishopOperators.normalizedBishop ↑θ ^ n) = 1
+'BishopOperators.normalizedBishop_pow_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.normalizedLogPower_limit_nonscalar.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} (τ : OAI.Invariant233.TracialState ↥M) (Ω : H) (hΩ : ‖Ω‖ = 1)
+  (hτ : ∀ (a : ↥M), τ.toContinuousLinearMap a = inner ℂ Ω (↑a Ω)) (B : ↥M) (hB : IsUnit B)
+  (hpowers : ∀ (n : ℕ), OAI.Invariant233.fugledeKadisonDeterminant τ (B ^ n) = 1) {R : ℝ} (hR : 0 < R)
+  (hlower :
+    ∀ (z : ℂ), ENNReal.ofReal (max R ‖1 - z‖) ≤ OAI.Invariant233.fugledeKadisonDeterminant τ (B - (algebraMap ℂ ↥M) z))
+  (L : H →L[ℂ] H)
+  (hconv : Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower (↑B) n) Ω) Filter.atTop (nhds (L Ω))) (c : ℝ) :
+  L ≠ (algebraMap ℝ (H →L[ℂ] H)) c
+'BishopOperators.normalizedLogPower_limit_nonscalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_bishop_halfSpace_of_lifted_projection (a : ℝ) (ha : Irrational a)
+  (P : ↥BishopOperators.LiftedClassicalSpace →L[ℂ] ↥BishopOperators.LiftedClassicalSpace) (hP : IsStarProjection P)
+  (h0 : P ≠ 0) (h1 : P ≠ 1)
+  (hInv :
+    HaagerupSchultz.Hyperinvariant
+      (BishopOperators.phaseLift (BishopOperators.bishop ↑a) BishopOperators.phaseCoordinate) (↑P).range) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop ↑a) K
+'BishopOperators.irrational_bishop_halfSpace_of_lifted_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.irrational_bishop_hyperinvariant_halfSpace (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop ↑a) K
+'BishopOperators.irrational_bishop_hyperinvariant_halfSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_bishop_hyperinvariant (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      K ≠ ⊥ ∧
+        K ≠ ⊤ ∧
+          ∀ (A : ↥BishopOperators.ClassicalSpace →L[ℂ] ↥BishopOperators.ClassicalSpace),
+            Commute A (BishopOperators.bishop ↑a) → ∀ x ∈ K, A x ∈ K
+'BishopOperators.irrational_bishop_hyperinvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_intervalBishop_hyperinvariant_halfSpace (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧
+        ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.intervalBishop a) K
+'BishopOperators.irrational_intervalBishop_hyperinvariant_halfSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.irrational_intervalBishop_hyperinvariant (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      K ≠ ⊥ ∧
+        K ≠ ⊤ ∧
+          ∀ (A : ↥BishopOperators.IntervalSpace →L[ℂ] ↥BishopOperators.IntervalSpace),
+            Commute A (BishopOperators.intervalBishop a) → ∀ x ∈ K, A x ∈ K
+'BishopOperators.irrational_intervalBishop_hyperinvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_exterior_logLaw (θ : ℝ) (hθ : Irrational θ) (z : ℂ) (hz : 1 < ‖z‖)
+  (L : BishopOperators.PhaseOperator) (hL : IsSelfAdjoint L)
+  (hconv :
+    ∀ (x : ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume)),
+      Filter.Tendsto
+        (fun n =>
+          (HaagerupSchultz.normalizedLogPower
+              (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate -
+                (algebraMap ℂ BishopOperators.PhaseOperator) z)
+              n)
+            x)
+        Filter.atTop (nhds (L x)))
+  {C : ℝ}
+  (hC :
+    ∀ (n : ℕ),
+      ‖HaagerupSchultz.normalizedLogPower
+            (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate -
+              (algebraMap ℂ BishopOperators.PhaseOperator) z)
+            n‖ ≤
+        C) :
+  HaagerupSchultz.vacuumSpectralMeasure BishopOperators.phaseVacuum L hL =
+    MeasureTheory.Measure.map (fun w => Real.log ‖w - z‖) (BishopOperators.angularProbability (Real.exp (-1)))
+'BishopOperators.bishop_exterior_logLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_exterior_disk_trace (θ : ℝ) (hθ : Irrational θ) (z : ℂ) (hz : 1 < ‖z‖) (r : NNReal)
+  (hr : 0 < r) :
+  HaagerupSchultz.projectionTrace (BishopOperators.irrationalBishopTrace θ hθ)
+      (HaagerupSchultz.radialProjection ⋯ z r) =
+    (BishopOperators.angularProbability (Real.exp (-1))) (Metric.closedBall z ↑r)
+'BishopOperators.bishop_exterior_disk_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_exterior_speed_eq (θ : ℝ) (hθ : Irrational θ) (z : ℂ) (hz : 1 < ‖z‖)
+  (L : BishopOperators.PhaseOperator) (hL : IsSelfAdjoint L)
+  (hconv :
+    ∀ (x : ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume)),
+      Filter.Tendsto
+        (fun n =>
+          (HaagerupSchultz.normalizedLogPower
+              (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate - z • 1) n)
+            x)
+        Filter.atTop (nhds (L x)))
+  {C : ℝ}
+  (hC :
+    ∀ (n : ℕ),
+      ‖HaagerupSchultz.normalizedLogPower
+            (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate - z • 1) n‖ ≤
+        C) :
+  ‖L BishopOperators.phaseVacuum‖ ^ 2 =
+    ‖(HaagerupSchultz.normalizedLogPower (BishopOperators.normalBishopLift ↑θ - z • 1) 1) BishopOperators.phaseVacuum‖ ^
+      2
+'BishopOperators.bishop_exterior_speed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_halfMassDisk_trace (θ : ℝ) (hθ : Irrational θ) :
+  HaagerupSchultz.projectionTrace (BishopOperators.irrationalBishopTrace θ hθ)
+      (HaagerupSchultz.radialProjection ⋯ (2 * Complex.I) ⟨√(2 ^ 2 + Real.exp (-1) ^ 2), ⋯⟩) =
+    1 / 2
+'BishopOperators.bishop_halfMassDisk_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_upperHalfPlane_trace (θ : ℝ) (hθ : Irrational θ) :
+  HaagerupSchultz.projectionTrace (BishopOperators.irrationalBishopTrace θ hθ)
+      (HaagerupSchultz.diskProjection ⋯ HaagerupSchultz.upperHalfPlane) =
+    1 / 2
+'BishopOperators.bishop_upperHalfPlane_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_upperHalfPlane_projection_eq_halfDisk (θ : ℝ) (hθ : Irrational θ) :
+  HaagerupSchultz.diskProjection ⋯ HaagerupSchultz.upperHalfPlane =
+    HaagerupSchultz.radialProjection ⋯ (2 * Complex.I) (HaagerupSchultz.normalHalfRadius (Real.exp (-1)))
+'BishopOperators.bishop_upperHalfPlane_projection_eq_halfDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.bishop_upperHalfPlane_spectralCut (θ : ℝ) (hθ : Irrational θ) :
+  HaagerupSchultz.HasSpectralCut (BishopOperators.rotationAlgebra ↑θ)
+    (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate)
+    (BishopOperators.angularProbability (Real.exp (-1)))
+    (HaagerupSchultz.projectionTrace (BishopOperators.irrationalBishopTrace θ hθ)) HaagerupSchultz.upperHalfPlane
+'BishopOperators.bishop_upperHalfPlane_spectralCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_flattened_radialProjection_tendsto (θ : ℝ) (hθ : Irrational θ) (z : ℂ) (hz : 1 < ‖z‖) (a : ℝ)
+  (hspeed :
+    ∀ (L : BishopOperators.PhaseOperator),
+      IsSelfAdjoint L →
+        (∀ (x : ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume)),
+            Filter.Tendsto
+              (fun n =>
+                (HaagerupSchultz.normalizedLogPower
+                    (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate - z • 1) n)
+                  x)
+              Filter.atTop (nhds (L x))) →
+          (∃ C,
+              ∀ (n : ℕ),
+                ‖HaagerupSchultz.normalizedLogPower
+                      (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate - z • 1)
+                      n‖ ≤
+                  C) →
+            ‖L BishopOperators.phaseVacuum‖ ^ 2 =
+              ‖(HaagerupSchultz.normalizedLogPower (BishopOperators.normalBishopLift ↑θ - z • 1) 1)
+                    BishopOperators.phaseVacuum‖ ^
+                2)
+  (hno :
+    (HaagerupSchultz.vacuumSpectralMeasure BishopOperators.phaseVacuum
+          (HaagerupSchultz.normalizedLogPower (BishopOperators.normalBishopLift ↑θ - z • 1) 1) ⋯)
+        {a} =
+      0)
+  (x : ↥BishopOperators.LiftedClassicalSpace) :
+  Filter.Tendsto
+    (fun j => (HaagerupSchultz.radialAtLog (↑(BishopOperators.flattenedBishop θ hθ j) - z • 1) a).starProjection x)
+    Filter.atTop (nhds ((HaagerupSchultz.radialAtLog (BishopOperators.normalBishopLift ↑θ - z • 1) a).starProjection x))
+'BishopOperators.bishop_flattened_radialProjection_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.normal_shifted_determinant (a : UnitAddCircle)
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra a))
+  (hτ :
+    ∀ (A : ↥(BishopOperators.rotationAlgebra a)),
+      τ.toContinuousLinearMap A = OAI.Invariant233.vectorTrace BishopOperators.phaseVacuum ↑A)
+  {R : ℝ} (hR : 0 < R) (z : ℂ) :
+  have U := ⟨BishopOperators.phaseLift (BishopOperators.rotate a) BishopOperators.phaseCoordinate, ⋯⟩;
+  OAI.Invariant233.fugledeKadisonDeterminant τ (↑R • U - (algebraMap ℂ ↥(BishopOperators.rotationAlgebra a)) z) =
+    ENNReal.ofReal (max R ‖z‖)
+'BishopOperators.normal_shifted_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_paddedBlocks_of_radial_limit (θ : ℝ) (hθ : Irrational θ) (w : ℂ) (R : NNReal)
+  (hrad :
+    ∀ (v : ↥BishopOperators.LiftedClassicalSpace),
+      Filter.Tendsto (fun j => ↑(HaagerupSchultz.radialProjection ⋯ w R) v) Filter.atTop
+        (nhds (↑(HaagerupSchultz.radialProjection ⋯ w R) v)))
+  (z d c : ℂ) (hd : d ≠ 0) (hc : c ≠ 0) :
+  let a := ↑θ;
+  have T := ⟨BishopOperators.phaseLift (BishopOperators.bishop a) BishopOperators.phaseCoordinate, ⋯⟩;
+  have N := BishopOperators.normalBishopElement a;
+  have p := HaagerupSchultz.radialProjection ⋯ w R;
+  have P := HaagerupSchultz.radialProjection ⋯ w R;
+  have A := d • (T - (algebraMap ℂ ↥(BishopOperators.rotationAlgebra a)) z);
+  have B := d • (N - (algebraMap ℂ ↥(BishopOperators.rotationAlgebra a)) z);
+  have τ := BishopOperators.irrationalBishopTrace θ hθ;
+  OAI.Invariant233.fugledeKadisonDeterminant τ (p * A * p + c • (1 - p)) =
+      OAI.Invariant233.fugledeKadisonDeterminant τ (P * B * P + c • (1 - P)) ∧
+    OAI.Invariant233.fugledeKadisonDeterminant τ ((1 - p) * A * (1 - p) + c • p) =
+      OAI.Invariant233.fugledeKadisonDeterminant τ ((1 - P) * B * (1 - P) + c • P)
+'BishopOperators.bishop_paddedBlocks_of_radial_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.radialSubmodule_eq_bot_of_similar_expanding_limit.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] {M : VonNeumannAlgebra H} (τ : OAI.Invariant233.TracialState ↥M) (Ω : H)
+  (hτ : ∀ (a : ↥M), τ.toContinuousLinearMap a = OAI.Invariant233.vectorTrace Ω ↑a)
+  (hfaith : ∀ (a : ↥M), ↑a Ω = 0 → a = 0) (B N : ↥M) (C : ℕ → (↥M)ˣ)
+  (hd : OAI.Invariant233.fugledeKadisonDeterminant τ B = OAI.Invariant233.fugledeKadisonDeterminant τ N)
+  (hN : 1 ≤ star ↑N * ↑N) {K : ℝ} (hK : ∀ (j : ℕ), ‖↑(↑(C j) * B * ↑(C j)⁻¹)‖ ≤ K)
+  (hs : ∀ (v : H), Filter.Tendsto (fun j => ↑(↑(C j) * B * ↑(C j)⁻¹) v) Filter.atTop (nhds (↑N v)))
+  (hs' : ∀ (v : H), Filter.Tendsto (fun j => (star ↑(↑(C j) * B * ↑(C j)⁻¹)) v) Filter.atTop (nhds ((star ↑N) v)))
+  (r : NNReal) (hr : ↑r < 1) : HaagerupSchultz.radialSubmodule (↑B) r = ⊥
+'BishopOperators.radialSubmodule_eq_bot_of_similar_expanding_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.bishop_upperHalfPlane_eq_halfDisk (θ : ℝ) (hθ : Irrational θ) :
+  have T := BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate;
+  HaagerupSchultz.diskSubspace T HaagerupSchultz.upperHalfPlane =
+    HaagerupSchultz.radialSubmodule
+      (T -
+        (algebraMap ℂ
+            (↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume) →L[ℂ]
+              ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume)))
+          (2 * Complex.I))
+      (HaagerupSchultz.normalHalfRadius (Real.exp (-1)))
+'BishopOperators.bishop_upperHalfPlane_eq_halfDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_intervalBishop_halfSpace_from_upperHalfPlane (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧
+        ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.intervalBishop a) K
+'BishopOperators.irrational_intervalBishop_halfSpace_from_upperHalfPlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.bishop_upperHalfPlane_projection_fields (a : ℝ) (ha : Irrational a) :
+  have P := ↑(HaagerupSchultz.diskProjection ⋯ HaagerupSchultz.upperHalfPlane);
+  ∃ F,
+    (∀ (f : ↥BishopOperators.LiftedClassicalSpace), ↑↑(P f) =ᵐ[MeasureTheory.volume] fun t => (F t) (↑↑f t)) ∧
+      ∀ᵐ (t : UnitAddCircle),
+        IsStarProjection (F t) ∧
+          IsClosed ↑(↑(F t)).range ∧
+            ¬FiniteDimensional ℂ ↥(↑(F t)).range ∧
+              ¬FiniteDimensional ℂ ↥(↑(F t)).rangeᗮ ∧
+                HaagerupSchultz.Hyperinvariant (BishopOperators.bishop ↑a) (↑(F t)).range
+'BishopOperators.bishop_upperHalfPlane_projection_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lake env leanchecker --verbose BishopOperators OAI HaagerupSchultz
+replaying HaagerupSchultz.NormalRadialBound
+replaying HaagerupSchultz.Radial
+replaying HaagerupSchultz.VacuumSpectralCut
+replaying HaagerupSchultz.StopLossRigidity
+replaying HaagerupSchultz.NormalizedLogPower
+replaying HaagerupSchultz.PotentialUniquenessLimit
+replaying HaagerupSchultz.LogPotential
+replaying HaagerupSchultz.PolynomialGain
+replaying HaagerupSchultz.RadialScaling
+replaying HaagerupSchultz.VacuumStrongLimit
+replaying HaagerupSchultz.UpperGeometry
+replaying HaagerupSchultz.VacuumSpectralMeasure
+replaying HaagerupSchultz.DiskDimensionMetric
+replaying HaagerupSchultz.ShiftedRoots
+replaying HaagerupSchultz.PotentialUniqueness
+replaying HaagerupSchultz.BrownMeasure
+replaying HaagerupSchultz.SpectralTrace
+replaying HaagerupSchultz.DiskDimensionTrace
+replaying HaagerupSchultz.LogPowerSupport
+replaying HaagerupSchultz.HilbertDrift
+replaying HaagerupSchultz.DiskDimensionCutoff
+replaying HaagerupSchultz.PotentialUniquenessBalls
+replaying HaagerupSchultz.NormalLogPower
+replaying HaagerupSchultz.LogResolventDerivative
+replaying HaagerupSchultz.SimilarityDrift
+replaying HaagerupSchultz.LogPowerConvergence
+replaying HaagerupSchultz.Examples
+replaying HaagerupSchultz.DiskDimension
+replaying HaagerupSchultz.RadialCutoffBounds
+replaying HaagerupSchultz.NormalHalfPlane
+replaying HaagerupSchultz.UpperHalfPlane
+replaying HaagerupSchultz.LogPowerLimit
+replaying HaagerupSchultz.RadialInverseCut
+replaying HaagerupSchultz.RadialCut
+replaying HaagerupSchultz.DiskDimensionDisplacement
+replaying HaagerupSchultz.DiskDimensionThreshold
+replaying HaagerupSchultz.Projection
+replaying HaagerupSchultz.ContinuityDisk
+replaying HaagerupSchultz.DiskDimensionGeodesic
+replaying HaagerupSchultz.RadialSpectralLimit
+replaying HaagerupSchultz.StopLossDistribution
+replaying HaagerupSchultz.RadialCutConvergence
+replaying HaagerupSchultz.Gauge
+replaying HaagerupSchultz.LogResolvent
+replaying HaagerupSchultz
+replaying OAI.Analysis.IrrationalRotation.Operators.FieldTraceFaithfulness
+replaying OAI.Analysis.IrrationalRotation.Operators.TracialLogNormSquare
+replaying OAI.Analysis.IrrationalRotation.Operators.RepresentedFieldCommutation
+replaying OAI.Analysis.IrrationalRotation.Operators.TracialLogDerivative
+replaying OAI.Analysis.IrrationalRotation.Operators.ColumnOperator
+replaying OAI.Analysis.IrrationalRotation.Operators.HilbertModelSize
+replaying OAI.Analysis.IrrationalRotation.Operators.FieldOperator
+replaying OAI.Analysis.IrrationalRotation.Operators.FieldTraceCyclic
+replaying OAI.Analysis.IrrationalRotation.Operators.TracialNormSquareDerivative
+replaying OAI.Analysis.IrrationalRotation.Operators.FieldProjections
+replaying OAI.Analysis.IrrationalRotation.Operators.StrongOperatorConvergence
+replaying OAI.Analysis.IrrationalRotation.Operators.ScalarMultiplierCommutation
+replaying OAI.Analysis.IrrationalRotation.Operators.AffiliatedTransport
+replaying OAI.Analysis.IrrationalRotation.Operators.ProjectionMeetTrace
+replaying OAI.Analysis.IrrationalRotation.Operators.TracialVectorSeparating
+replaying OAI.Analysis.IrrationalRotation.Operators.LpOperatorExt
+replaying OAI.Analysis.IrrationalRotation.Operators.TracialProjectionTransport
+replaying OAI.Analysis.IrrationalRotation.Operators.CovariantTracialVector
+replaying OAI.Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
+replaying OAI.Analysis.IrrationalRotation.Analysis.RepresentedFieldInvariance
+replaying OAI.Analysis.IrrationalRotation.Analysis.FieldKoopman
+replaying OAI.Analysis.IrrationalRotation.Analysis.StrictlyPositiveNormalization
+replaying OAI.Analysis.IrrationalRotation.Analysis.BoundedLusinApproximation
+replaying OAI.Analysis.IrrationalRotation.Analysis.SeparatingVectorStrongConvergence
+replaying OAI.Analysis.IrrationalRotation.Analysis.ClosedRangeTransport
+replaying OAI.Analysis.IrrationalRotation.Analysis.FieldPositivity
+replaying OAI.Analysis.IrrationalRotation.Analysis.FieldVectorState
+replaying OAI.Analysis.IrrationalRotation.Analysis.FiberCentrality
+replaying OAI.Analysis.IrrationalRotation.Analysis.FieldsNorm
+replaying OAI.Analysis.IrrationalRotation.Analysis.IndividualLusin
+replaying OAI.Analysis.IrrationalRotation.Analysis.ScalarMultiplierFields
+replaying OAI.Analysis.IrrationalRotation.Analysis.FieldKoopmanGenerated
+replaying OAI.Analysis.IrrationalRotation.Analysis.StrongFieldMeasurability
+replaying OAI.Analysis.IrrationalRotation.Analysis.ScalarMultiplier
+replaying OAI.Analysis.IrrationalRotation.Analysis.ScalarFieldLift
+replaying OAI.Analysis.IrrationalRotation.Analysis.FieldCovariance
+replaying OAI.Analysis.IrrationalRotation.Analysis.DiffuseFromSmallPartitions
+replaying OAI.Analysis.IrrationalRotation.Analysis.StrongFieldContinuity
+replaying OAI.Analysis.IrrationalRotation.Analysis.FieldCentrality
+replaying OAI.Analysis.IrrationalRotation.Rotation.FieldKoopmanDiagonal
+replaying OAI.Analysis.IrrationalRotation.Rotation.UniformRotationAverage
+replaying OAI.Analysis.IrrationalRotation.Rotation.ContinuousCircleImage
+replaying OAI.Analysis.IrrationalRotation.Rotation.WeightedShiftCentrality
+replaying OAI.Analysis.IrrationalRotation.Rotation.RotationHilbert
+replaying OAI.Analysis.IrrationalRotation.Rotation.RotationCenter
+replaying OAI.Analysis.IrrationalRotation.Rotation.Rotation
+replaying OAI.Analysis.IrrationalRotation.Rotation.RotationMeasurable
+replaying OAI.Analysis.IrrationalRotation.Rotation.FieldDiagonal
+replaying OAI.Analysis.IrrationalRotation.Rotation.RotationFields
+replaying OAI.Analysis.IrrationalRotation.Rotation.RotationAlgebra
+replaying OAI.Analysis.IrrationalRotation.Rotation.WeightedShiftPowers
+replaying OAI.Analysis.IrrationalRotation.Rotation.RotationDiffuse
+replaying OAI.Analysis.IrrationalRotation.Rotation.RotationTrace
+replaying OAI.Analysis.IrrationalRotation.Rotation.WeightedShiftAlgebra
+replaying OAI.Analysis.IrrationalRotation.Rotation.FieldDiagonalConvergence
+replaying OAI.Analysis.IrrationalRotation.Rotation.RotationFieldRepresentation
+replaying OAI.Analysis.IrrationalRotation.Model.GeneratedVonNeumann
+replaying OAI.Analysis.IrrationalRotation.Model.ColumnOperator
+replaying OAI.Analysis.IrrationalRotation.Model.OperatorProperties
+replaying OAI.Analysis.IrrationalRotation.Model.FieldOperator
+replaying OAI.Analysis.IrrationalRotation.Model.RotationLInfinity
+replaying OAI.Analysis.IrrationalRotation.Model.Spectral
+replaying OAI.Analysis.IrrationalRotation.Model.WeightedShift
+replaying OAI.Analysis.IrrationalRotation.Model.Rotation
+replaying OAI.Analysis.IrrationalRotation.Model.RotationMeasurable
+replaying OAI.Analysis.IrrationalRotation.Model.AffiliatedTransport
+replaying OAI.Analysis.IrrationalRotation.Model.ScalarMultiplier
+replaying OAI.Analysis.IrrationalRotation.Model.FieldDiagonal
+replaying OAI.Analysis.IrrationalRotation.Model.Analytic
+replaying OAI.Analysis.IrrationalRotation.Model.ConcreteSpectral
+replaying OAI.Analysis.IrrationalRotation.Model.ShiftedPullback
+replaying OAI.Analysis.IrrationalRotation.Spectral.InvertibleDeterminant
+replaying OAI.Analysis.IrrationalRotation.Spectral.TracialInvertibleDeterminant
+replaying OAI.Analysis.IrrationalRotation.Spectral.CFCLogSeries
+replaying OAI.Analysis.IrrationalRotation.Spectral.SpectralNaturality
+replaying OAI.Analysis.IrrationalRotation.Spectral.Spectral
+replaying OAI.Analysis.IrrationalRotation.Spectral.DeterminantHomogeneity
+replaying BishopOperators
+replaying BishopOperators.BishopApproxEnergy
+replaying BishopOperators.BrownRotationProductPath
+replaying BishopOperators.BrownRotationHalfDisk
+replaying BishopOperators.LocalSpectrumDescent
+replaying BishopOperators.RepresentedOperators
+replaying BishopOperators.DiskPowerNonscalar
+replaying BishopOperators.BrownStopLossUpper
+replaying BishopOperators.BishopApproxSimilarityWeights
+replaying BishopOperators.AngularUpperMass
+replaying BishopOperators.RadialMonotonicity
+replaying BishopOperators.LogWeight
+replaying BishopOperators.HalfPlanePadded
+replaying BishopOperators.SoftplusVanishing
+replaying BishopOperators.BishopNormalEnergy
+replaying BishopOperators.BishopNormalLower
+replaying BishopOperators.FactorSupport
+replaying BishopOperators.Main
+replaying BishopOperators.GeneratorDensity
+replaying BishopOperators.Upstream.VacuumTrace
+replaying BishopOperators.Upstream.RegularizedLog
+replaying BishopOperators.HalfPlaneReduction
+replaying BishopOperators.AngularHalfDisk
+replaying BishopOperators.RegularizedTrace
+replaying BishopOperators.BishopNormalNonatomic
+replaying BishopOperators.IrrationalFactor
+replaying BishopOperators.RationalClassical
+replaying BishopOperators.BishopApproxSimilarity
+replaying BishopOperators.PhaseDescent
+replaying BishopOperators.BishopExteriorSpeed
+replaying BishopOperators.BrownRotationExterior
+replaying BishopOperators.BrownRadialBlocks
+replaying BishopOperators.BishopExteriorBound
+replaying BishopOperators.BrownTriangular
+replaying BishopOperators.StrongStarAlgebra
+replaying BishopOperators.ContinuityDiskApplication
+replaying BishopOperators.FactorTransport
+replaying BishopOperators.BrownRotationLaw
+replaying BishopOperators.Classical
+replaying BishopOperators.LocalSpectrumHalfSpace
+replaying BishopOperators.IrrationalGrowth
+replaying BishopOperators.AngularPowerGain
+replaying BishopOperators.HardLogDeterminant
+replaying BishopOperators.FourierModel
+replaying BishopOperators.RadialGaugeCalculus
+replaying BishopOperators.BrownApplication
+replaying BishopOperators.BrownRotationCircle
+replaying BishopOperators.AngularStopLoss
+replaying BishopOperators.HalfPlaneBlockSimilarity
+replaying BishopOperators.HalfSpace
+replaying BishopOperators.CoefficientAlgebra
+replaying BishopOperators.BishopNormalLaw
+replaying BishopOperators.FilterLogBound
+replaying BishopOperators.Rational
+replaying BishopOperators.SoftplusPowers
+replaying BishopOperators.IrrationalInterval
+replaying BishopOperators.BrownRotationNormalized
+replaying BishopOperators.BishopProjectionLimit
+replaying BishopOperators.BishopFlatteningFamily
+replaying BishopOperators.HalfPlaneExhaustion
+replaying BishopOperators.LogWeightApprox
+replaying BishopOperators.IrrationalMain
+replaying BishopOperators.BrownRotationDeterminant
+replaying BishopOperators.DiskPowerScalar
+replaying BishopOperators.BrownBlockLimits
+replaying BishopOperators.TraceLogSwap
+replaying BishopOperators.BrownRotationProduct
+replaying BishopOperators.IntervalModel
+replaying BishopOperators.BishopNormalSymbolCalculus
+replaying BishopOperators.BrownRotationConcrete
+replaying BishopOperators.VacuumGauge
+replaying BishopOperators.BishopBlockLimits
+replaying BishopOperators.BishopApproxSimilarityLog
+replaying BishopOperators.BrownRotationIrrational
+replaying BishopOperators.HardLogConvergence
+replaying BishopOperators.RotationAlgebra
+replaying BishopOperators.GaugeBrown
+replaying BishopOperators.CanonicalApplication
+replaying BishopOperators.ProjectionSplitting
+replaying BishopOperators.BishopUpperHalfPlane
+replaying BishopOperators.GeneratorContinuous
+replaying BishopOperators.RadialResolvent
+replaying BishopOperators.AngularDiskBoundary
+replaying BishopOperators.ClassicalApplication
+replaying BishopOperators.BishopNormalDeterminant
+replaying BishopOperators.CyclicExample
+replaying BishopOperators.HalfPlaneCompression
+replaying BishopOperators.HalfPlaneTransport
+replaying BishopOperators.HalfPlaneRadialSimilarity
+replaying BishopOperators.DiskPowerUpper
+replaying BishopOperators.BishopUpperHalfPlaneDescent
+replaying BishopOperators.RadialApplication
+replaying BishopOperators.RotationUnitary
+replaying BishopOperators.LocalSpectrumThreshold
+replaying BishopOperators.BrownRotation
+replaying BishopOperators.BrownStrongDeterminant
+replaying BishopOperators.BishopExteriorDisk
+replaying BishopOperators.BishopUpperHalfPlaneReduction
+replaying BishopOperators.Gauge
+replaying BishopOperators.BishopNormalVacuum
+replaying BishopOperators.FourierModelBase
+replaying BishopOperators.RadialDerivative
+replaying BishopOperators.BishopFlattenedDisk
+Confirmed kernel replay for all 225 shipped library modules.
+Verified BishopOperators.

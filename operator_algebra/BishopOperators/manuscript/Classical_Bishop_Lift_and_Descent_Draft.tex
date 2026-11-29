@@ -1,0 +1,936 @@
+% Standalone manuscript. Compile twice with pdfLaTeX for numbered references.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[hmargin=1.08in,vmargin=1.03in]{geometry}
+\usepackage{needspace}
+\usepackage[hidelinks,bookmarksnumbered=true,pdfencoding=auto]{hyperref}
+\hypersetup{pdftitle={Hyperinvariant half-spaces for classical Bishop operators},pdfsubject={Irrational rotations, finite factors and phase descent}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{example}[theorem]{Example}
+\numberwithin{equation}{section}
+\newcommand{\T}{\mathbb T}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\BH}{\mathcal B}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\one}{\mathbf{1}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\title{Hyperinvariant half-spaces for\\classical Bishop operators}
+\author{}
+\date{Revised research draft for independent review\enspace$\cdot$\enspace November 28, 2026}
+\makeatletter
+\renewcommand{\@maketitle}{\begin{center}\vspace*{-.6em}{\LARGE\@title\par}\vskip .75em{\small\@date\par}\end{center}\vskip .35em}
+\makeatother
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Bishop introduced the weighted rotations $T_\alpha f(t)=t f(\{t+\alpha\})$
+on $L^2[0,1)$ in the 1950s as possible counterexamples to the invariant subspace problem.
+Davie obtained nontrivial hyperinvariant subspaces for all non-Liouville
+irrational angles, hence for almost every angle. MacDonald treated more general
+weights. Flattot, and later Chamizo, Gallardo-Guti\'errez, Monsalve-L\'opez and Ubis,
+extended the arithmetic criteria to cover classes of Liouville angles.
+We aim to settle the invariant subspace question for the classical Bishop operators
+by proving that $T_\alpha$ has a nontrivial closed invariant subspace for every
+$\alpha\in\R$. For rational $\alpha=p/q$, the proof is elementary and uses a
+spectral projection of $T_\alpha^q$. For irrational $\alpha$, we prove the result
+by passing to a phase lift in a finite factor and showing that almost every fibre
+of its upper-half-plane projection gives a hyperinvariant half-space for $T_\alpha$.
+The lifted projection has normalized trace $1/2$ and coincides with the radial
+projection for the disk centered at $2i$ of radius $\sqrt{4+e^{-2}}$.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+Let $m$ denote normalized Lebesgue measure on $\T=\R/\Z$, identified with
+$[0,1)$, and put $H_0=L^2(\T,m)$ over $\C$. For $\alpha\in\R$ let
+$C_\alpha f(t)=f(\{t+\alpha\})$. The classical Bishop operator is
+$T_\alpha=M_w C_\alpha$, where $w(t)=t$.
+
+For $T\in\BH(H_0)$, write $\{T\}'=\{A\in\BH(H_0):AT=TA\}$. A closed subspace
+$K$ is \emph{hyperinvariant} for $T$ if $AK\subseteq K$ for every $A\in\{T\}'$.
+A \emph{half-space} is a closed subspace for which both $K$ and $K^\perp$ are
+infinite-dimensional.
+\begin{theorem}[Classical Bishop operators]\label{thm:main}
+For every $\alpha\in\R$, $T_\alpha$ has a hyperinvariant half-space on $H_0$.
+For irrational $\alpha$, $T_\alpha$ is irreducible. For rational $\alpha$, the
+half-space can be chosen to reduce $T_\alpha$.
+\end{theorem}
+
+\paragraph{The elementary rational case.}
+Write $\alpha=p/q$ modulo one, with $(p,q)=1$ and $q\ge1$. Rotation
+has period $q$, so
+\begin{equation}\label{eq:rational}
+       T_\alpha^q=M_{g_q},\qquad g_q(t)=\prod_{j=0}^{q-1}\{t+jp/q\}.
+\end{equation}
+The function $g_q$ is invariant under rotation by $p/q$. On $[0,1/q)$ the
+factors in \eqref{eq:rational} are a permutation of $t+j/q$, $0\le j<q$.
+Their product increases strictly from zero to a positive left limit at $1/q$.
+Choose $c$ between these values. The set $E=\{g_q<c\}$ and its complement
+both have positive measure. The projection $R=M_{\one_E}$ commutes with
+both $M_w$ and $C_\alpha$, so it reduces $T_\alpha$. Every $A\in\{T_\alpha\}'$
+commutes with the selfadjoint operator $T_\alpha^q$, hence with its spectral
+projection $R=\one_{(-\infty,c)}(T_\alpha^q)$. Its range is hyperinvariant.
+Nonatomicity gives infinite dimension to both $L^2(E)$ and $L^2(E^c)$.
+This includes integer $\alpha$ with $q=1$.
+
+\paragraph{Irrational rotations and irreducibility.}
+Suppose $\alpha$ is irrational. The operator $M_w$ is
+positive, injective and has dense range. In the polar decomposition of
+$T_\alpha$, the unitary is $C_\alpha$ because
+$|T_\alpha|=C_\alpha^* M_w C_\alpha$. Thus $W^*(T_\alpha)$ contains
+$C_\alpha$ and $M_w=T_\alpha C_\alpha^*$. Bounded measurable functions
+of the interval coordinate generate all multiplication operators.
+This multiplication algebra is maximal abelian on $L^2(\T,m)$.
+An element of $W^*(T_\alpha)'$ must consequently be $M_h$, with
+$h(t+\alpha)=h(t)$ almost everywhere since it commutes with $C_\alpha$.
+Ergodicity makes $h$ constant. Thus $W^*(T_\alpha)=\BH(H_0)$, and every
+hyperinvariant half-space for $T_\alpha$ is nonreducing.
+
+\paragraph{Earlier invariant-subspace results.}
+Davie proved in 1974 that $T_\alpha$ has a nontrivial closed hyperinvariant
+subspace whenever $\alpha$ is an irrational number of finite irrationality
+exponent \cite{davie}. This includes almost every angle. MacDonald extended
+the method to other weights \cite{macdonald}. Flattot constructed Liouville angles for which the conclusion holds
+\cite[Proposition~5.7 and Example~2]{flattot}. In 2020 Chamizo,
+Gallardo-Guti\'errez, Monsalve-L\'opez and Ubis showed that if $p_j/q_j$
+are the continued-fraction convergents of $\alpha\in(0,1)\setminus\mathbb Q$, then
+\begin{equation}\label{eq:chamizo}
+   \log q_{j+1}=O\!\left(\frac{q_j}{(\log q_j)^3}\right)
+\end{equation}
+suffices for a nontrivial closed hyperinvariant subspace on every $L^p[0,1)$,
+$1\le p\le\infty$ \cite[Theorem~3.7]{chamizo}. They also identified a limitation
+of Atzmon's method for rapidly growing denominators. This motivated the
+Ces\'aro-mean criteria of Abadias and Monsalve-L\'opez \cite{abadias}.
+On $L^2$, Theorem~\ref{thm:main} includes every irrational angle, irrespective
+of the growth of its convergent denominators.
+
+\paragraph{The irrational proof and the prescribed projection.}
+Let $M_z$ be multiplication by $z(\theta)=e^{2\pi i\theta}$ on the phase circle.
+We represent the lift $L=T_\alpha\otimes M_z$ in the finite factor
+of the irrational rotation. Haagerup and Schultz associate hyperinvariant
+projections to Borel sets by means of Brown measure \cite[Theorem~7.1]{hs}.
+For weighted rotations Zhu, Fang and Shi computed this measure and obtained
+affiliated hyperinvariant subspaces when the determinant is positive
+\cite[Theorem~5.3 and Corollary~5.5]{zfs}. To recover a half-space on $H_0$,
+one must pass from a projection on the larger Hilbert space to its fibres.
+Applied to the upper-half-plane projection, Theorem~\ref{thm:descent} gives
+a hyperinvariant half-space on $H_0$ for almost every phase at each fixed
+irrational angle.
+Sections~\ref{sec:factor} and~\ref{sec:classical} apply this descent to the
+published projection theorem and complete the proof of Theorem~\ref{thm:main}.
+
+Our second result identifies a particular projection for the classical
+weight. Theorem~\ref{thm:prescribed} shows that the closed span of the radial
+spaces for all closed disks in the open upper half-plane equals the radial
+space for the single closed disk with center $2i$ and radius
+$\sqrt{4+e^{-2}}$. This disk crosses the real axis, but its intersection
+with the Brown-measure circle $|z|=e^{-1}$ is precisely the closed upper
+semicircle. The theorem proves equality of the two subspaces as well as
+the trace formula for their common projection. Sections~\ref{sec:direct}
+and~\ref{sec:prescribed} give the direct proof. Appendix~\ref{app:direct}
+also gives a shorter direct construction of a nonzero proper projection
+when its identification is unnecessary. Section~\ref{sec:cyclic} applies
+the half-space theorem to an explicit cyclic Bishop operator.
+
+\section{Descent from the phase circle}\label{sec:descent}
+Let $H_0$ now denote any separable complex Hilbert space. Identify
+$H=H_0\otimes L^2(\T,m)$ with $L^2(\T,m;H_0)$, put $z(\theta)=e^{2\pi i\theta}$,
+and let $D=I\otimes L^\infty(\T,m)$ act by multiplication in $\theta$.
+The operator $L=T\otimes M_z$ acts on each fibre as $z(\theta)T$. The commutant of
+this scalar multiple is $\{T\}'$ at every phase. We first show how to ensure
+that the range of a projection stays nontrivial on the fibres.
+
+\begin{lemma}[Full central support]\label{lem:support}
+Let $M\subseteq\BH(H)$ be a unital von Neumann factor, $p\in M$ a nonzero
+projection, and $q\in M'$ a projection. If $pq=0$, then $q=0$.
+\end{lemma}
+\begin{proof}
+The closed linear span $K$ of all $ap\xi$, $a\in M$ and $\xi\in H$, reduces $M$.
+It also reduces $M'$ since $bap\xi=apb\xi$ for $b\in M'$. Thus its orthogonal
+projection belongs to $M'\cap M=\C I$. As $p\ne0$, we have $K=H$.
+Now $qap\xi=apq\xi=0$, so $q$ vanishes on $H$.
+\end{proof}
+
+\begin{theorem}[Phase descent]\label{thm:descent}
+Suppose a unital von Neumann factor $M\subseteq\BH(H)$ contains $L=T\otimes M_z$
+and $D\subseteq M'$. Let $P\in M$ be a projection with $0<P<I$ whose range is
+hyperinvariant for $L$ in $\BH(H)$. In any measurable field representing $P$,
+almost every $P_\theta$ is a nonzero proper projection and
+$\ran P_\theta$ is hyperinvariant for $T$ in $\BH(H_0)$. If $M$ is of type~II,
+these ranges are half-spaces almost everywhere.
+\end{theorem}
+\begin{proof}
+Since $P$ commutes with $D$, the decomposability theorem
+\cite[Theorem~14.1.10]{kr} writes $P=\int_{\T}^{\oplus}P_\theta\,dm(\theta)$.
+Products and adjoints of decomposable operators are taken fibrewise, so the field
+consists of orthogonal projections off a null set.
+
+\smallskip\noindent\emph{Nonzero and proper fibres.}
+For any nonzero projection $p\in M$, the set $E=\{\theta:p_\theta=0\}$ is
+measurable up to a null set, as one sees by testing $p_\theta$ on a countable
+dense subset of $H_0$.
+Then $q=I\otimes M_{\one_E}\in D\subseteq M'$ satisfies $pq=0$.
+Lemma~\ref{lem:support} gives $q=0$, hence $m(E)=0$. Apply this twice, to $P$
+and to $I-P$.
+
+\smallskip\noindent\emph{All commuting operators on one conull set.}
+In the unit ball of $\{T\}'$ choose a strongly dense sequence $(A_j)$.
+Indeed, on the operator unit ball the strong topology is induced by
+$A\mapsto (Ae_k)_k$ for a sequence $(e_k)$ dense in the unit ball of $H_0$.
+The countable product of copies of $H_0$ is second countable and metrizable,
+as is the image of the commutant ball. For every $j$, $A_j\otimes I$ commutes
+with $L$. Hyperinvariance gives
+\begin{equation}\label{eq:ambient}
+ (I-P)(A_j\otimes I)P=0.
+\end{equation}
+For each $j$ the fibre identity $(I-P_\theta)A_jP_\theta=0$ holds almost
+everywhere. Discard the union of these countably many exceptional sets. At each
+remaining $\theta$ take strong limits along the $A_j$ and scale to obtain
+$(I-P_\theta)AP_\theta=0$ for every $A\in\{T\}'$.
+
+\smallskip\noindent\emph{Rank and corank.}
+In a type~II factor every nonzero projection can be split into two nonzero
+orthogonal subprojections. For each $n\ge1$ choose $n$ mutually orthogonal
+nonzero subprojections of $P$. Each is nonzero on almost every fibre by the first
+part, and their orthogonality and order relations hold fibrewise almost
+everywhere. Thus $\dim\ran P_\theta\ge n$ almost everywhere. Repeat this for $I-P$
+and intersect the conull sets over $n$. Both dimensions are infinite there.
+\end{proof}
+
+\begin{example}[Where the factor hypothesis enters]\label{ex:scalar}
+Take $T=I$ on $H_0$ and let $M=W^*(I\otimes M_z)=D$. For the upper semicircle $E$,
+the spectral projection $P=I\otimes M_{\one_E}$ has hyperinvariant range for
+$L=I\otimes M_z$. Its fibre is $I$ on $E$ and $0$ off $E$. The commutant of $T=I$
+is all of $\BH(H_0)$, so its only closed hyperinvariant subspaces are $0$ and $H_0$.
+In this example $P$ itself is a nontrivial central projection.
+\end{example}
+
+Even in the rotation factor, a prescribed phase need not recover a particular
+spectral projection. For the constant weight $a=1$, let
+$S=\{e^{2\pi i k\alpha}:k\in\Z\}$, with $\alpha$ irrational. In the Fourier
+basis of $H_0$, the fibre of $C_\alpha\otimes M_z$ at $\theta$ has eigenvalues
+$e^{2\pi i(\theta+k\alpha)}$. For almost every $\theta$ none belongs to $S$,
+whereas at $\theta=0$ all of them do. Thus $\one_S(C_\alpha\otimes M_z)=0$
+and $\one_S(C_\alpha)=I$. Theorem~\ref{thm:descent} needs only one phase in
+the common conull set.
+
+Charlesworth, Dykema, Sukochev and Zanin give a direct-integral formula for
+Haagerup--Schultz projections when an abelian diagonal lies inside the finite
+tracial algebra and the fibre algebras carry tracial states
+\cite[\S7, Theorem~7.2]{cdsz}. In Theorem~\ref{thm:descent}, the phase diagonal
+lies in $M'$ and $D\cap M=\C I$. We decompose the single bounded operator $P$.
+The conclusion concerns its range in $H_0$ and requires no trace on a fibre.
+
+\section{The finite factor and its hyperinvariant projection}\label{sec:factor}
+Return to $H_0=L^2(\T,m)$. Fix an irrational $\alpha$, write
+$\gamma(t)=t+\alpha$ in $\T$, and let $a\in L^\infty(\T,m)$ be a scalar weight.
+On $H=H_0\otimes L^2(\T,m)$ set
+\begin{equation}\label{eq:lift}
+ \pi(f)=M_f\otimes I,\qquad U=C_\alpha\otimes M_z,\qquad
+ M=W^*(\pi(L^\infty(\T)),U),\qquad L=\pi(a)U .
+\end{equation}
+Thus $L=(M_a C_\alpha)\otimes M_z$, $U\pi(f)U^*=\pi(f\circ\gamma)$, and
+the phase diagonal $D$ commutes with both generators of $M$.
+
+\begin{proposition}[The regular representation]\label{prop:regular}
+The algebra $M$ in \eqref{eq:lift} is the regular crossed product of $L^\infty(\T,m)$
+by the rotation action of $\Z$. It is a $\mathrm{II}_1$ factor with faithful
+normal tracial state $\tau$ given on finite sums by
+\begin{equation}\label{eq:trace}
+    \tau\!\left(\sum_n\pi(f_n)U^n\right)=\int_{\T}f_0\,dm .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Expand in the phase Fourier basis $e^{2\pi i n\theta}$. On
+$\ell^2(\Z;H_0)$ the generators act by
+$(U\xi)_n(t)=\xi_{n-1}(\gamma t)$ and
+$(\pi(f)\xi)_n(t)=f(t)\xi_n(t)$. Conjugating by the unitary
+$(J\xi)_n(t)=\xi_n(\gamma^{-n}t)$ gives
+\[
+ (JUJ^*\eta)_n(t)=\eta_{n-1}(t),\qquad
+ (J\pi(f)J^*\eta)_n(t)=f(\gamma^{-n}t)\eta_n(t).
+\]
+These are the regular generators. Their canonical trace is \eqref{eq:trace},
+the vector state of $\eta_n(t)=\one_{\{0\}}(n)$
+\cite[\S1.4]{ap}. Irrational rotation is free and ergodic, so the crossed
+product is a factor. It is finite by \eqref{eq:trace} and contains the diffuse
+algebra $\pi(L^\infty(\T))$, which excludes a finite-dimensional factor.
+\end{proof}
+
+\begin{proposition}[A projection of trace one half]\label{prop:half}
+If $\int_{\T}\log|a|\,dm>-\infty$, the factor $M$ contains a projection $P$
+with $\tau(P)=1/2$ whose range is hyperinvariant for $L$ in $\BH(H)$.
+\end{proposition}
+\begin{proof}
+Write $\Delta_\tau(X)=\exp\tau(\log|X|)$ for the Fuglede--Kadison determinant,
+with the logarithm defined by truncation at zero. Since
+$|L|=U^*\pi(|a|)U$, trace invariance and \eqref{eq:trace} give
+\begin{equation}\label{eq:log}
+       \log\Delta_\tau(L)=\int_{\T}\log|a(t)|\,dm(t)>-\infty .
+\end{equation}
+Let $\mu_L$ be the Brown measure in $(M,\tau)$. Its logarithmic potential at
+zero is $\int_{\C}\log|\lambda|\,d\mu_L(\lambda)=\log\Delta_\tau(L)$
+\cite[\S1]{hs}. Since $L$ is bounded, $\mu_L$ has compact support. Equation
+\eqref{eq:log} therefore implies $\mu_L(\{0\})=0$.
+
+Translation by $s$ in the phase variable fixes $\pi(f)$ and takes $U$ to
+$e^{2\pi i s}U$. It preserves \eqref{eq:trace}. Brown measure is invariant
+under trace-preserving automorphisms. The Brown measure of $e^{2\pi i s}L$ is
+the image of $\mu_L$ under rotation through $2\pi s$. Thus $\mu_L$ is rotation
+invariant. Distinct rotations of a ray away from zero are disjoint, so every
+such ray has mass zero. Thus $B=\{\lambda\in\C:\operatorname{Im}\lambda>0\}$
+and $-B$ have equal mass and together have full mass. Apply Haagerup--Schultz
+\cite[Theorem~7.1]{hs} to $L$ and $B$. The resulting $P\in M$ satisfies
+\[
+ \tau(P)=\mu_L(B)=\tfrac12,\qquad
+ (I-P)SP=0\quad (S\in\BH(H),\ SL=LS).
+\]
+The quantifier here includes the operators $A_j\otimes I$ in \eqref{eq:ambient}.
+\end{proof}
+
+The full Brown measure is also known. The crossed product in
+Proposition~\ref{prop:regular} is hyperfinite, since the acting group is $\Z$
+\cite{ap}. With $V=\pi(t\mapsto e^{2\pi i t})$, one has
+$VU=e^{-2\pi i\alpha}UV$ and $L=Uf(V)$, where
+$f(e^{2\pi it})=a(t-\alpha)$. Zhu--Fang--Shi
+\cite[Theorem~5.3]{zfs}, also following Dykema--Schultz
+\cite[Theorem~5.4]{ds}, identify $\mu_L$ as normalized angular measure on
+the circle of radius $\exp\int\log|a|\,dm$ when this radius is positive.
+Corollary~5.5 of Zhu--Fang--Shi yields affiliated hyperinvariant subspaces in $M$.
+For the classical weight the radius is $e^{-1}$, since
+$\int_0^1\log t\,dt=-1$. The measurable-weight version of the circle formula
+applies to the interval coordinate $t$ viewed as a function on $\T$.
+
+\section{Weighted rotations and the classical operator}\label{sec:classical}
+\begin{corollary}[Log-integrable scalar weights]\label{cor:weight}
+If $\alpha$ is irrational and $a\in L^\infty(\T,m)$ satisfies
+$\int_{\T}\log|a|\,dm>-\infty$, then $M_a C_\alpha$ has a hyperinvariant
+half-space on $L^2(\T,m)$.
+\end{corollary}
+\begin{proof}
+Proposition~\ref{prop:regular} gives a type~II factor with $D\subseteq M'$.
+The projection of Proposition~\ref{prop:half} satisfies $0<P<I$ by its trace.
+Theorem~\ref{thm:descent} gives a conull set of phases on which $\ran P_\theta$
+is a hyperinvariant half-space for $M_a C_\alpha$. Take any phase in that set.
+\end{proof}
+
+The role of logarithmic integrability can be seen from a 2026 preprint of
+OpenAI \cite[Theorem~1.1]{oai}. At each prescribed irrational angle it
+constructs a continuous nonnegative circle weight with a single zero and
+$\int\log|a|\,dm=-\infty$. Its weighted rotation in the rotation factor has
+no invariant projection in that factor other than $0$ and $I$. For such an
+example the projection required by Theorem~\ref{thm:descent} is unavailable.
+The preprint's assertion concerns projections in the factor. The conclusion
+of Corollary~\ref{cor:weight} concerns closed subspaces of the original
+$L^2$ representation.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:main}]
+For irrational $\alpha$, the classical weight $w(t)=t$ satisfies
+$\int_0^1\log t\,dt=-1$. Corollary~\ref{cor:weight} gives a hyperinvariant
+half-space for $T_\alpha$. Together with the rational calculation and the
+irreducibility argument in Section~\ref{sec:intro}, this proves the theorem.
+\end{proof}
+
+\section{Determinants, logarithmic growth and radial spaces}\label{sec:direct}
+Fix an irrational $\alpha$ and use $L,M,U$ from \eqref{eq:lift} with $a(t)=t$.
+Write $\Omega(\theta)(t)=1$, so that $\|\Omega\|=1$ and
+$\tau(X)=\langle\Omega,X\Omega\rangle$. We compute the shifted determinant
+of $L$ and relate radial growth to spectral cuts of the logarithms of powers.
+Section~\ref{sec:prescribed} uses these estimates to identify the projection
+for the upper half-plane. Appendix~\ref{app:direct} uses them
+to prove existence by a different choice of cut.
+
+\paragraph{The shifted determinant.}
+Put $R=e^{-1}$. For every $z\in\C$ one has
+\begin{equation}\label{eq:shifted}
+                   \Delta_\tau(L-zI)=\max\{R,|z|\}.
+\end{equation}
+Here are details of the derivation used in Lean. For a bounded operator $A\in M$,
+the determinant is the infimum over $\varepsilon>0$ of
+$\exp\bigl(\tfrac12\tau(\log(A^*A+\varepsilon I))\bigr)$.
+At zero, \eqref{eq:log} gives $\Delta_\tau(L)=R$. To bound the spectral radius,
+on $[0,1]$ use the functions
+\[
+                 h_j(t)=\log\max\{t,1-jt\},\qquad j\ge1 .
+\]
+They agree at the endpoints, are continuous on the circle and satisfy
+$t\le e^{h_j(t)}$. For $0<t<1$ they decrease to $\log t$, with
+$|h_j(t)|\le |\log t|$. Thus $\int h_j\,dm\to-1$. The orbit averages of
+each $h_j$ under an irrational rotation converge uniformly to its integral.
+Given $b>-1$, first choose $j$ with $\int h_j\,dm<b$, then take $n$ large.
+The product of the $n$ weights starting at any base point is at most $e^{nb}$.
+Since the remaining factor in $L^n$ is unitary, $r(L)\le R$.
+
+Phase translation preserves $\tau$ and multiplies $L$ by any prescribed unit
+scalar. Hence $\tau(L^k)=0$ for $k\ge1$ and the shifted determinant is radial.
+When $|z|>R$, the series $\sum_{n\ge0}\|(L/z)^n\|$ converges by the spectral
+radius bound. Along $A(t)=I-tL/z$, $0\le t\le1$, the logarithmic derivative of
+$\Delta_\tau(A(t))$ is $\operatorname{Re}\tau(A(t)^{-1}A'(t))$. Expanding the
+resolvent shows that every term has trace zero. Thus
+$\Delta_\tau(L-zI)=|z|$ there.
+
+We give the interior argument because monotonicity at singular shifts matters.
+Write $b=zI-L$, $Q=b^*b+\varepsilon I$, $Q'=bb^*+\varepsilon I$, and
+$G(z)=\tau(Q^{-1}b^*)$. For a complex direction $d$, differentiation over
+the reals gives $D G[d]=\bar d C+d D$, where
+\[
+ C=\tau(Q^{-1}-Q^{-1}bQ^{-1}b^*)
+   =\varepsilon\tau(Q^{-1}Q'^{-1}),\qquad
+ D=-\tau(Q^{-1}b^*Q^{-1}b^*).
+\]
+The identity $I-bQ^{-1}b^*=\varepsilon Q'^{-1}$ follows by left multiplication
+by $Q'$. Cyclicity gives $\operatorname{Re}C\ge0$, since the trace of a product of
+positive operators equals the trace of a positive conjugate. The gauge law is
+$G(e^{it}r)=e^{-it}G(r)$. Differentiating this identity at $t=0$ gives
+$G(r)=r(C-D)$ at $z=r$. Differentiating on the real ray now gives
+$(r\operatorname{Re}G(r))'=2r\operatorname{Re}C\ge0$ for $r\ge0$.
+At the origin the weighted expression vanishes. The derivative of
+$\tau(\log Q)$ on this ray is $2\operatorname{Re}G(r)$, so each regularized
+determinant is nondecreasing there. Its infimum over $\varepsilon$ has the
+same monotonicity. For $0\le r\le R$, compare its value with the value
+$R$ at zero and with every exterior value $R+\eta$, $\eta>0$. This proves
+\eqref{eq:shifted} on the closed disk. The potential identity for normalized
+angular measure on $|z|=R$ follows from the circle mean of $\log|z-w|$,
+including when $z$ lies on that circle. Hence \eqref{eq:shifted} identifies
+the Brown measure as well.
+
+\paragraph{Two determinant estimates.}
+For $A\in M$ we have
+\begin{equation}\label{eq:detgram}
+ \log\Delta_\tau(I+A)
+ \leq \tfrac12\log 3 + \tfrac12\tau\log(I+A^*A),
+\end{equation}
+where $\log 0=-\infty$. Indeed, at $\varepsilon=1$ in the determinant infimum,
+$(I+A)^*(I+A)+I\leq 3(I+A^*A)$, since the difference is
+$(I-A)^*(I-A)+A^*A$. Operator monotonicity of the logarithm gives
+\eqref{eq:detgram}.
+
+For arbitrary $X,Y\in M$ the product inequality is
+\[
+  \Delta_\tau(XY)\geq\Delta_\tau(X)\Delta_\tau(Y).
+\]
+To prove it, fix
+$\varepsilon>0$, set $u=\varepsilon/2$, and choose $h,v>0$ with
+$h\|Y\|^2\le u$ and $v\|C\|^2\le u$, where
+$C=(X^*X+hI)^{1/2}$. Put $D=YY^*+vI$. Both $C$ and $D$ are strictly positive.
+The trace logarithm of $CDC$ is the sum of those of $C^2$ and $D$,
+as follows by differentiating along an invertible path from $I$ to $C$.
+Cyclicity on powers and polynomial approximation give equal traces of continuous
+functions of $Z^*Z$ and $ZZ^*$. Apply that equality to the logarithm shifted
+by a positive scalar, and use
+\[
+ CDC\le (CY)(CY)^*+uI,\qquad
+ (CY)^*(CY)+uI\le (XY)^*(XY)+\varepsilon I .
+\]
+Monotonicity of the logarithm gives a bound on the sum of the two regularized
+trace logarithms by the regularized trace logarithm of $XY$. Exponentiating
+and taking the infimum over $\varepsilon$ proves the product inequality.
+
+\paragraph{Logarithmic displacement of powers.}
+For invertible $B\in M$, put $G_n=(B^n)^* B^n$ and $H_n=(2n)^{-1}\log G_n$ for
+$n\ge1$. Write $x_n=(\log G_n)\Omega$ and $x_0=0$. We claim that the
+$H_n$ have a selfadjoint strong operator limit $H_\infty\in M$.
+
+First, with $\|X\|_2=\|X\Omega\|$, the displacement estimate is
+\begin{equation}\label{eq:disp}
+ \bigl\|\log(A^*e^Y A)-\log(A^*A)\bigr\|_2\le\|Y\|_2
+                       \qquad(A\in M\text{ invertible},\ Y=Y^*\in M).
+\end{equation}
+Indeed, put $C_t=e^{tY/2}A$ and $X_t=C_t^*C_t$. The derivative of $\log X$
+at a positive invertible $X$, applied to $Z$, is
+$\int_0^1 R_u ZR_u\,du$ with $R_u=((1-u)I+uX)^{-1}$. This follows by
+differentiating the resolvent integral for $\log X$ on a neighbourhood of
+the positive invertible path. At $X=X_t$ take $K_u=C_t R_u$. As
+$\dot X_t=C_t^*YC_t$, the derivative along the path is
+$\Phi_t(Y)=\int_0^1 K_u^*YK_u\,du$. Functional calculus applied to
+$\int_0^1 (1-u+ux)^{-2}\,du=x^{-1}$ for $x>0$ gives both
+$\int K_u^*K_u\,du=I$ and $\int K_uK_u^*\,du=I$.
+The first identity makes $\Phi_t$ unital, the second makes it trace preserving.
+The Schwarz inequality for this integral of positive conjugations yields
+$\Phi_t(Y)^*\Phi_t(Y)\le\Phi_t(Y^*Y)$. Taking traces and integrating in $t$
+proves \eqref{eq:disp}.
+
+Apply \eqref{eq:disp} with $A=B^k$ and $Y=\log G_{n-k}$ for $n\ge k$.
+It gives $\|x_n-x_k\|\le\|x_{n-k}\|$. Subadditivity yields
+$d=\lim_n\|x_n\|/n=\inf_{k\ge1}\|x_k\|/k$. If $d=0$ then $x_n/n\to0$.
+For $0<b<d$, the sequence $\|x_n\|-bn$ has arbitrarily late record maxima
+at indices $N$. If $1\le k\le N$, the record inequality gives
+$\|x_N-x_k\|\le\|x_N\|-bk$. Squaring and using $\|x_k\|\ge bk$ yields
+\[
+   \operatorname{Re}\big\langle x_N/\|x_N\|,x_k/k\big\rangle\ge b .
+\]
+For two large indices $k,j$, choose a common later record. Both normalized
+vectors have norm close to $d$ and their squared distances from
+$d x_N/\|x_N\|$ are at most their squared norms plus $d^2-2db$.
+Taking $b$ close to $d$ proves that $x_n/n$ is Cauchy. Also
+$\|H_n\|\le\log\max\{1,\|B\|,\|B^{-1}\|\}$ by the upper and lower bounds
+on $G_n$. The convergence of $H_n\Omega$ extends to $M'\Omega$ by
+commutation. This set is dense because the faithful trace vector is separating
+for $M$. Uniform boundedness extends convergence to every vector and
+strong closedness puts $H_\infty$ in $M$.
+
+\paragraph{Radial spaces and spectral cutoffs.}
+For arbitrary $B\in M$ and $r>0$ let $E(B,r)$ consist of vectors $v$ for
+which there are $v_n\to v$ with $\|B^n v_n\|=O(q^n)$ for every $q>r$.
+The same approximants work for all $q>r$. This is a linear subspace.
+It is closed by diagonal selection using a countable sequence $q\downarrow r$,
+and every bounded operator that commutes with $B$ preserves it. Its orthogonal
+projection belongs to $M$, since $M'$ is selfadjoint and preserves the subspace.
+
+Suppose $B$ is invertible, and let $H_n,H_\infty$ be as above. Fix $a<b$
+and continuous $0\leq f,g\leq 1$ on $\mathbb R$, with $f$ vanishing above
+$a$ and $g$ below $b$. Functional calculus gives $f(H_n)\to f(H_\infty)$ and
+$g(H_n)\to g(H_\infty)$ strongly, by polynomial approximation on a common
+compact spectral interval. As $|B^n|=e^{n H_n}$, we have
+\[
+  \|B^n f(H_n)y\|\le e^{na}\|y\|,\qquad
+  \|g(H_n)y\|\le e^{-nb}\|B^n y\|.
+\]
+The first estimate puts the range of $f(H_\infty)$ in $E(B,e^a)$.
+For $y\in E(B,e^a)$, apply the second estimate to its approximants with
+$e^a<q<e^b$ and take limits to obtain $g(H_\infty)y=0$.
+
+\section{The upper-half-plane projection for Bishop's weight}\label{sec:prescribed}
+Retain the irrational angle, the lifted operator $L$, its algebra $M$, and
+$R=e^{-1}$ from Section~\ref{sec:direct}. Denote normalized angular measure
+on $|w|=R$ by $\sigma_R$. Write $P_X(z,r)$ for the orthogonal projection
+onto $E(X-zI,r)$, as defined at the end of that section. For an open set
+$V\subseteq\C$ put
+\[
+ K_X(V)=\overline{\operatorname{span}}\!\left(\bigcup_{\substack{r>0\\ \overline D(z,r)\subset V}} E(X-zI,r)\right).
+\]
+Let $V_+=\{z:\operatorname{Im}z>0\}$.
+\begin{theorem}[Two prescribed cuts]\label{thm:prescribed}
+For $r_*=(4+R^2)^{1/2}$ one has
+\[
+ \tau(P_L(2i,r_*))=\tfrac12,
+ \qquad K_L(V_+)=E(L-2iI,r_*).
+\]
+Consequently the projection onto $K_L(V_+)$ belongs to $M$, has trace
+$\sigma_R(V_+)=1/2$, and its range is invariant under every member of
+$\{L\}'$ on $H$.
+\end{theorem}
+The disk $\overline D(2i,r_*)$ crosses the real axis. On the circle
+$|w|=R$ its points satisfy $\operatorname{Im}w\geq0$. The interior disks
+in the definition of $K_L(V_+)$ have many different centers. We first
+compute their mass for an exterior family and then prove the inclusion
+which bounds their closed span.
+
+\paragraph{A normal comparison in the rotation factor.}
+Set $N=RU$, with $U$ the unweighted lifted rotation. There are invertible
+base multipliers $C_j\in M$ such that $L_j=C_j^{-1}LC_j$ are contractions
+and $L_j,L_j^*$ converge strongly to $N,N^*$. To construct them, choose the
+continuous upper approximants $g_j\leq0$ to $\log t$ from the proof of
+\eqref{eq:shifted}. Uniform convergence of rotation averages lets us choose
+$m_j$ so that $A_{m_j}g_j$ differs uniformly from $\int g_j$ by at most
+$1/(j+1)$. A finite weighted sum of translates of $g_j$ gives a continuous
+$h_j$ satisfying
+\[
+ h_j(t+\alpha)-h_j(t)=A_{m_j}g_j(t)-g_j(t).
+\]
+For $C_j$ given by multiplication by $e^{h_j}$, the new weight is
+$t\exp(h_j(t+\alpha)-h_j(t))$. It is bounded by one and tends to $R$ almost
+everywhere, giving both strong limits by dominated convergence. The powers
+of $U$ on the vacuum are the phase characters. Hence the tracial spectral
+law of $N$ is $\sigma_R$.
+
+\paragraph{Exterior translates and their entire radial law.}
+Fix $|z|>1$, put $S=L-zI$ and write $H_n(S)=n^{-1}\log|S^n|$. Denote its
+strong limit by $H(S)$, using \eqref{eq:disp}. If $Y(w)=\log|w-z|$,
+we claim that the spectral distribution of $H(S)$ under $\tau$ is the
+law of $Y$ under $\sigma_R$. First, multiplicativity and \eqref{eq:shifted}
+give $\tau H_n(S)=\log|z|=\int Y\,d\sigma_R$. Also,
+\begin{equation}\label{eq:canonical-energy}
+     \tau(H(S)^2)\leq\int Y^2\,d\sigma_R .
+\end{equation}
+In fact the speed $\lim_n n^{-1}\|\log|S^n|\|_2$ is unchanged by similarity
+within $M$. Applying \eqref{eq:disp} at the two ends of a product gives
+$\|\log|A S^n A^{-1}|\|_2\leq\|\log|S^n|\|_2+
+\|\log|A|\|_2+\|\log|A^{-1}|\|_2$ for invertible $A$. The reverse estimate
+follows on exchanging the similar elements. Subadditivity bounds the speed
+by the one-step length of any similar operator. In particular, bound it by
+$\|\log|L_j-zI|\|_2$ and take $j\to\infty$. The moduli $|L_j-zI|$ have common lower
+bound $|z|-1$ and upper bound $|z|+1$, so bounded continuous functional
+calculus gives \eqref{eq:canonical-energy}.
+
+For every threshold $t\in\R$ there is an inequality in the other direction
+for the positive parts,
+\begin{equation}\label{eq:canonical-hinge}
+    \int (Y-t)_+\,d\sigma_R\ \leq\ \tau\bigl((H(S)-tI)_+\bigr).
+\end{equation}
+For each $n$ choose $b$ with $|b|=e^t$ and let $c=-b^{-n}$. The roots of
+$X^n-b^n$ are $b\zeta$ for $\zeta^n=1$. Averaging the sum of
+$\log\max(R,|z+b\zeta|)$ over the phase of $b$ gives $n$ times its
+one-root average. The maximum is at least this average. The circle-mean
+formula for $\log|\cdot|$, applied twice, gives
+\[
+ \int\log\max(R,|z+b|)\,d\sigma_{e^t}(b)
+        =\int\log\max(e^t,|w-z|)\,d\sigma_R(w).
+\]
+At intersecting circles the kernel $\log|w-z-b|$ has a bounded positive
+part. Its inner integral is at least $\log R$ by the same mean formula,
+which bounds the integral of its negative part and justifies Fubini.
+Thus for one phase, $n\int(Y-t)_+\,d\sigma_R\leq\log\Delta_\tau(I+cS^n)$.
+Conversely, \eqref{eq:detgram} with $A=cS^n$ gives
+$\log\Delta_\tau(I+cS^n)\leq\log3+n\tau((H_n(S)-tI)_+)$
+by the scalar bound $\log(1+e^{2n(x-t)})\leq\log2+2n(x-t)_+$.
+Divide by $n$ and pass to the limit to obtain \eqref{eq:canonical-hinge}.
+
+Choose $[l,u]$ containing the spectra of $H(S)$ and $\log|N-zI|$. Integration
+of $(x-t)_+$ over $l\leq t\leq u$ gives $(x-l)^2/2$. By the equality
+of first moments and \eqref{eq:canonical-energy}, the continuous nonnegative
+difference in \eqref{eq:canonical-hinge} has integral zero. Hence the
+positive-part expectations agree. Their right derivatives give minus the
+masses of the strict upper half-lines, by dominated convergence of the
+bounded difference quotients. This proves the asserted equality of laws.
+The continuous cutoffs used in Section~\ref{sec:direct} sandwich the trace
+of $P_L(z,r)$ between the spectral masses below and at $\log r$. For $r>0$,
+$\partial D(z,r)$ meets $|w|=R$ in at most two points, which have zero
+angular mass. We conclude that
+\begin{equation}\label{eq:exterior-disks}
+        \tau(P_L(z,r))=\sigma_R(\overline D(z,r))\qquad(|z|>1,\ r>0).
+\end{equation}
+In particular $p=P_L(2i,r_*)$ has trace $1/2$. The closed disks with centers
+$ih$, $h=2,3,\ldots$, and radii $\sqrt{h^2-1}$ increase to $V_+$.
+Their radial spaces lie in $K_L(V_+)$, so \eqref{eq:exterior-disks}
+gives a lower bound $1/2$ for the trace of its orthogonal projection.
+
+\paragraph{Transport of the fixed cut.}
+Put $p_j=P_{L_j}(2i,r_*)$ and $p_0'=P_N(2i,r_*)$. Then $p_j\to p_0'$
+strongly. Here are the two estimates needed to pass the cut through the
+similarities. For $S_j=L_j-2iI$, let $v_j=H(S_j)\Omega$ and
+$u_j=\log|S_j|\Omega$. The Hilbert-space displacement inequality used
+in \eqref{eq:disp} gives
+\[
+  \|u_j-v_j\|^2\leq\|u_j\|^2-\|v_j\|^2 .
+\]
+Indeed, for $x_n=\log|S_j^n|\Omega$ with $x_n/n\to v_j$, one has
+$\|x_{n+1}-x_1\|\leq\|x_n\|$. Sum the squared inequalities up to $n=m$,
+divide by $m^2$ and pass to the limit to get
+$\operatorname{Re}\langle x_1,v_j\rangle\geq\|v_j\|^2$.
+Similarity invariance of speed and the equality of laws give
+$\|v_j\|=\|\log|N-2iI|\Omega\|$. The $u_j$ converge to this last vector,
+so $v_j$ does as well. Uniform operator bounds and density of $M'\Omega$
+give strong convergence of the logarithmic limits. To pass to their cuts,
+use continuous ramps just below and above $\log r_*$. Their difference
+has arbitrarily small vacuum integral at the limiting operator, since the
+boundary has zero mass. The cutoff estimates for $E$ and faithfulness of
+the tracial vacuum now give $p_j\to p_0'$ strongly. For normal $N$, the spectral subspace $|N-2iI|\leq r_*$ supplies
+constant approximants. On any band $|N-2iI|\geq r_*+\varepsilon$, the
+defining power bound forces the limiting vector to vanish. Thus $p_0'$ is
+the spectral projection of $N$ on the upper semicircle.
+
+\paragraph{An estimate for disks with arbitrary centers.}
+We use a bound which also applies to singular translates. For $B\in M$
+with $\Delta_\tau(B)=e^b>0$, $\delta>0$ and $s<e^{-\delta}$,
+\begin{equation}\label{eq:small-cut}
+ 2\delta\,\tau(P_B(0,s))
+       \leq \tau\!\left(\log\max(I,B^*B)\right)-2b.
+\end{equation}
+The maximum here means the continuous function $x\mapsto\max(1,x)$ of the
+positive Gram operator. Set $F(A)=\tau\log(I+A^*A)$. With
+$D^2=\max(I,A^*A)$ and $D\geq I$, order and the tracial interchange of
+the two Gram operators give
+\[
+ F(AB)\leq\tau\log(I+DBB^*D)
+ \leq\tau\log\bigl(D(I+BB^*)D\bigr)
+ =\tau\log(D^2)+F(B).
+\]
+Iteration yields $F(B^n)\leq n\tau\log\max(I,B^*B)+\log2$. For $x\geq0$
+and $k>0$, convexity of $u\mapsto\log(x+e^u)$ gives
+\[
+ \frac{k}{1+e^k x}\leq\log(1+x)-\log(x+e^{-k}).
+\]
+Apply this with $x=(B^n)^*B^n$ and $k=2n\delta$. The trace of the last
+logarithm is at least $2n b$ by the determinant infimum and multiplicativity.
+The positive contractions $(I+e^{2n\delta}(B^n)^*B^n)^{-1}$ converge
+pointwise to the identity on $E(B,s)$. This follows by testing on its
+approximating vectors at an intermediate rate between $s$ and $e^{-\delta}$. Compressing
+these contractions to the radial space gives \eqref{eq:small-cut} on dividing
+by $n$ and taking a lower limit.
+
+In particular, suppose $B$ has similar copies $B_j$ converging strongly
+with their adjoints to a bounded-below $B_0$ with $B_0^*B_0\geq I$ and
+$\Delta_\tau(B)=\Delta_\tau(B_0)$. Similarity carries radial ranges onto
+one another and preserves their projection traces. Indeed the transported
+idempotent $e$ and the orthogonal projection $q$ on its range satisfy
+$eq=q$, $qe=e$. Cyclicity gives $\tau(e)=\tau(q)$. The function
+$\log\max(1,x)$ is continuous across zero, so its Gram trace for $B_j$
+tends to $\tau\log(B_0^*B_0)=2\log\Delta_\tau(B_0)$. Applying
+\eqref{eq:small-cut} to the $B_j$ shows that $E(B,s)=0$ for every $s<1$.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:prescribed}]
+Take $\overline D(z,r)\subset V_+$, so $r<\operatorname{Im}z$. Choose
+$r<d<\operatorname{Im}z$. Write $q=I-p$, $q_j=I-p_j$, $q_0'=I-p_0'$ and
+$S=(L-zI)/d$, $S_j=(L_j-zI)/d$, $S_0'=(N-zI)/d$. Consider
+\[
+    B=qSq+p,\qquad B_j=q_j S_j q_j+p_j,\qquad B_0=q_0'S_0'q_0'+p_0'.
+\]
+The map $D_j=C_j^{-1}$ carries $pH$ onto $p_jH$. Its restriction and its
+induced map on the quotient give the invertible block map
+$V_j=p_jD_jp+q_jD_jq$ in $M$, with inverse
+$pD_j^{-1}p_j+qD_j^{-1}q_j$. Thus $B_j=V_jBV_j^{-1}$. The complementary operators
+$pSp+q$ and $p_j S_j p_j+q_j$ are likewise similar. By the strong limits
+above, both sequences of diagonal blocks converge strongly with their
+adjoints to the corresponding blocks of $S_0'$.
+
+To see that $\Delta_\tau(B)=\Delta_\tau(B_0)$ even when $L-zI$ is
+singular, put $J=pSq$. Invariance of $pH$ gives $qSp=0$, and
+\[
+       S=(p+qSq)(I+J)(pSp+q).
+\]
+The middle factor has determinant one. Indeed $J^2=0$, and conjugation
+by $2p+q$ doubles $J$, so $\Delta_\tau(I+J)=\Delta_\tau((I+J)^2)$.
+Invertibility forces the common determinant to be one. The full product
+formula used here follows by supplementing the inequality in
+Section~\ref{sec:direct} with the reverse estimate
+\[
+ \tau\log(|AB|^2+uvI)
+ \leq \tau\log(|A|^2+uI)+\tau\log(|B|^2+vI)\qquad(u,v>0).
+\]
+For this estimate apply the same Gram interchange and positive congruence
+as above with $D^2=A^*A+uI$, using $vD^2\geq uvI$, and take the two
+regularization infima. For bounded strong-star convergence, each fixed
+regularized trace-log is continuous, hence its determinant infimum is
+upper semicontinuous. Each of the two block determinants for $S$ is
+therefore at most its counterpart for $S_0'$. Their products agree and
+are positive, since \eqref{eq:shifted} and the angular law of $N$ give
+$\Delta_\tau(S)=\Delta_\tau(S_0')=\max(R,|z|)/d$. Equality follows for
+both blocks.
+
+On $q_0'H$, the spectral values of $N$ have nonpositive imaginary part.
+Their distance from $z$ is at least $\operatorname{Im}z>d$. On $p_0'H$,
+$B_0$ is the identity. Hence $B_0^*B_0\geq I$. Apply \eqref{eq:small-cut}
+and its similarity consequence to get $E(B,r/d)=0$. Finally $qS=Bq$,
+so applying $q$ to the defining approximating vectors sends
+$E(L-zI,r)$ into $E(B,r/d)$. Thus every interior disk contributes a
+subspace of $pH$, whence $K_L(V_+)\subseteq pH$. The lower bound from
+the exhausting disks and $\tau(p)=1/2$ give equality by faithfulness.
+All the radial spaces are invariant under $\{L\}'$, as is their closed
+span. Theorem~\ref{thm:descent} applies to this specified projection.
+\end{proof}
+
+\paragraph{Formal statement.}
+In \texttt{BishopUpperHalfPlane.lean}, \texttt{bishop\_upperHalfPlane\_trace}
+states the trace identity for the orthogonal projection onto the closed span
+of all interior radial spaces. The theorem \texttt{bishop\_upperHalfPlane\_eq\_halfDisk}
+identifies this subspace with the prescribed disk space. Its ambient hyperinvariance is the one
+required in Theorem~\ref{thm:descent}. The calculation in this section
+concerns the classical weight and the specified Borel set. The Brown-support
+statements for general compressions belong to the published Haagerup--Schultz
+theorem \cite[Theorem~7.1]{hs}, which also gives the weighted extension in
+Section~\ref{sec:classical}.
+
+\section{An explicit cyclic Bishop operator}\label{sec:cyclic}
+A vector $f$ is cyclic if the polynomial orbit $\{p(T)f:p\in\C[X]\}$ is dense.
+B\'ehani proved that the Bishop operators on $L^p$, $1<p<\infty$, are neither
+hypercyclic nor supercyclic, and that cyclicity holds for a dense $G_\delta$ set
+of irrational angles \cite{behani}. He asked for an explicit irrational angle at
+which cyclicity coexists with a nontrivial invariant or hyperinvariant subspace
+\cite[Question~5.5 in the arXiv version]{behani}. Ma's 2026 preprint gives an explicit lower bound
+on infinitely many gaps between consecutive convergent denominators that ensures
+cyclicity of $1$, and more generally of a prescribed polynomial $f$ with $f(0)\ne0$
+\cite[Theorems~8 and~11]{ma}. Combining Ma's criterion with
+Theorem~\ref{thm:main} gives an affirmative answer to the $L^2$ instance of
+B\'ehani's question (Corollary~\ref{cor:cyclic}).
+
+Ma obtains his cyclicity criterion by approximating an irrational angle by rational
+rotations and estimating the determinants of the associated finite systems.
+For the rational angle $1/q$, he identifies the determinant with one studied
+by Grivaux \cite{grivaux,ma}. The following choice of partial quotients makes
+Ma's condition hold and violates \eqref{eq:chamizo}.
+
+\begin{corollary}[An angle for B\'ehani's question on $L^2$]\label{cor:cyclic}
+Set $q_{-1}=0$, $q_0=1$, $a_1=2$, $q_1=2$, and for $n\ge1$ put
+\begin{equation}\label{eq:angle}
+  a_{n+1}=2^{\,2^{q_n^4}},\qquad
+  q_{n+1}=a_{n+1}q_n+q_{n-1},\qquad
+  \alpha=[0;a_1,a_2,\ldots].
+\end{equation}
+Then $1$ is cyclic for $T_\alpha$ on $L^2[0,1)$ and $T_\alpha$ has a
+closed hyperinvariant half-space.
+\end{corollary}
+\begin{proof}
+The infinite simple continued fraction in \eqref{eq:angle} defines an
+irrational number in $(0,1)$ with convergent denominators $q_n$.
+Apply Ma's polynomial-vector criterion \cite[Theorem~11 and the estimate
+following its proof]{ma} with $f=1$ and $p=2$. Its gap function $\psi$ satisfies
+$\log\log\psi(q)=O(q^2\log q)$ as $q\to\infty$.
+It suffices that $q_{n+1}>\psi(q_n)$ for infinitely many $n$. In fact,
+\[
+   \log\log q_{n+1}\ \ge\ q_n^4\log 2+\log\log 2
+\]
+by \eqref{eq:angle}, so the required inequality holds for all sufficiently
+large $n$. Ma's theorem yields cyclicity of $1$. Theorem~\ref{thm:main}
+gives the hyperinvariant half-space at the same angle. Moreover,
+$\log q_{n+1}\ge (\log 2)2^{q_n^4}$, which violates \eqref{eq:chamizo}.
+\end{proof}
+
+\appendix
+\section{An alternative existence proof by logarithmic growth}\label{app:direct}
+
+Retain the classical lift $L$, the irrational angle $\alpha$, the trace
+vector $\Omega$ and $R=e^{-1}$ from Section~\ref{sec:direct}. A nonscalar
+logarithmic limit suffices to produce a nontrivial radial subspace.
+\begin{proposition}\label{prop:direct}
+There is a projection $P\in M$, $0<P<I$, whose range in $H$ is hyperinvariant for $L$.
+\end{proposition}
+
+\paragraph{An invertible translate.}
+Set $s=(2+\|L\|)^{-1}$, $B=I-sL$, and $\rho=sR$. Since $\|sL\|<1$,
+$B$ is invertible in $M$. By \eqref{eq:shifted} and homogeneity,
+\begin{equation}\label{eq:affine}
+      \Delta_\tau(B-\zeta I)=\max\{\rho,|1-\zeta|\},\qquad
+      \Delta_\tau(B^n)=1\quad(n\ge1).
+\end{equation}
+For the second identity use $0<\rho<1$, then multiplicativity for powers of
+the invertible $B$. Write $G_n=(B^n)^*B^n$ and
+$H_n=(2n)^{-1}\log G_n$ for $n\geq1$. By Section~\ref{sec:direct}, $H_n$
+converges strongly to a selfadjoint $H_\infty\in M$.
+
+\paragraph{Excluding a scalar limit.}
+Suppose $H_\infty=cI$. By \eqref{eq:affine},
+$\tau(H_n)=n^{-1}\log\Delta_\tau(B^n)=0$. Thus $c=0$, and
+$\|H_n\Omega\|\to0$. For every $n\ge1$,
+\begin{equation}\label{eq:powerupper}
+          \Delta_\tau(I+B^n)\le 3\exp\bigl(n\|H_n\Omega\|\bigr).
+\end{equation}
+Apply \eqref{eq:detgram} with $A=B^n$ and use
+$\log(1+x)\le\log2+|\log x|$ on the positive spectrum of $A^*A$.
+Cauchy--Schwarz on $\Omega$ gives
+$\tau(|\log G_n|)\le\|(\log G_n)\Omega\|$. These inequalities give
+\eqref{eq:powerupper}, since $\sqrt{6}\le3$. In particular, for each
+$\delta>0$ the determinants are eventually at most $e^{n\delta}$.
+
+Choose a positive integer $p$ with $2\pi/p\le\rho/2$. For $n=pm$,
+$m\ge1$, put $\zeta_j=e^{(2j+1)\pi i/n}$, $0\le j<n$. Evaluating the
+factorization of $X^n+1$ at $1$ gives $\prod_j|1-\zeta_j|=2$.
+For $0\le j<m$, $|1-\zeta_j|\le (2j+1)\pi/n\le\rho/2$.
+Thus \eqref{eq:affine} at least doubles each of these $m$ factors. The
+determinant product inequality $\Delta_\tau(XY)\ge\Delta_\tau(X)\Delta_\tau(Y)$,
+applied to the commuting factors $B-\zeta_j I$, gives
+\begin{equation}\label{eq:powerlower}
+           \Delta_\tau(B^{pm}+I)\ge\prod_j\max\{\rho,|1-\zeta_j|\}
+                 \ge 2^{m+1}.
+\end{equation}
+Now take $\delta=(\log 2)/p$ in the consequence of \eqref{eq:powerupper}.
+The upper bound at $n=pm$ is $2^m$ for large $m$, contradicting
+\eqref{eq:powerlower}. Hence $H_\infty$ is nonscalar.
+
+\begin{proof}[Proof of Proposition~\ref{prop:direct}]
+Take $u<v$ in the spectrum of $H_\infty$ and choose $u<a<b<v$. In the
+cutoff estimates of Section~\ref{sec:direct}, choose $f$ and $g$ so that
+$f(u)>0$ and $g(v)>0$. Then $f(H_\infty)$ and $g(H_\infty)$ are both
+nonzero. The inclusions
+\[
+ \ran f(H_\infty)\subseteq E(B,e^a)\subseteq\ker g(H_\infty)
+\]
+make $E(B,e^a)$ a nonzero proper subspace. Its orthogonal projection belongs
+to $M$. Since $B=I-sL$ with $s\ne0$, we have $\{B\}'=\{L\}'$, so this
+subspace is hyperinvariant for $L$.
+\end{proof}
+Theorem~\ref{thm:descent} now gives a hyperinvariant half-space for $T_\alpha$.
+
+\paragraph{Formal statement.}
+The circle theorem \texttt{irrational\_bishop\_hyperinvariant\_halfSpace}
+in \texttt{IrrationalMain.lean} takes a real angle and a proof of its
+irrationality. It gives a closed complex subspace of infinite dimension and
+infinite codimension, invariant under all bounded operators commuting with
+$T_\alpha$. Pullback by $t\mapsto t+\Z$ gives a unitary from the circle
+model to complex $L^2$ of $[0,1)$ with Lebesgue measure.
+The lemma \texttt{intervalBishop\_apply\_ae} in \texttt{IntervalModel.lean}
+identifies the interval action as $f(t)\mapsto t f(\{t+\alpha\})$ almost
+everywhere. The interval half-space theorem is
+\texttt{irrational\_intervalBishop\_hyperinvariant\_halfSpace} in
+\texttt{IrrationalInterval.lean}. Its companion
+\texttt{irrational\_intervalBishop\_hyperinvariant} gives the closed nonzero
+proper subspace with the full commutant quantifier displayed.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1.5pt}
+\bibitem{abadias}
+L.~Abadias and M.~Monsalve-L\'opez, Regular fractional weighted Wiener algebras and invariant subspaces,
+\emph{J. Math. Anal. Appl.} \textbf{553} (2026), 129875.
+\href{https://doi.org/10.1016/j.jmaa.2025.129875}{doi:10.1016/j.jmaa.2025.129875}.
+
+\bibitem{ap}
+C.~Anantharaman and S.~Popa,
+\emph{An introduction to $\mathrm{II}_1$ factors}, book manuscript, especially \S1.4.
+\href{https://www.math.ucla.edu/~popa/Books/IIun.pdf}{Author's PDF}.
+
+\bibitem{behani}
+V.~B\'ehani, A study of Bishop operators from the point of view of linear dynamics,
+\emph{J. Math. Anal. Appl.} \textbf{526} (2023), no.~1, 127204.
+\href{https://doi.org/10.1016/j.jmaa.2023.127204}{doi:10.1016/j.jmaa.2023.127204}.
+\href{https://arxiv.org/abs/2207.11419}{arXiv:2207.11419}.
+
+\bibitem{chamizo}
+F.~Chamizo, E.~A.~Gallardo-Guti\'errez, M.~Monsalve-L\'opez and A.~Ubis,
+Invariant subspaces for Bishop operators and beyond,
+\emph{Adv. Math.} \textbf{375} (2020), 107365.
+\href{https://doi.org/10.1016/j.aim.2020.107365}{doi:10.1016/j.aim.2020.107365}.
+
+\bibitem{cdsz}
+I.~Charlesworth, K.~Dykema, F.~Sukochev and D.~Zanin,
+Simultaneous upper triangular forms for commuting operators in a finite von Neumann algebra,
+\emph{Canad. J. Math.} \textbf{72} (2020), 1188--1245.
+\href{https://doi.org/10.4153/S0008414X19000282}{doi:10.4153/S0008414X19000282}.
+
+\bibitem{davie}
+A.~M.~Davie, Invariant subspaces for Bishop's operators,
+\emph{Bull. London Math. Soc.} \textbf{6} (1974), 343--348.
+\href{https://doi.org/10.1112/blms/6.3.343}{doi:10.1112/blms/6.3.343}.
+
+\bibitem{ds}
+K.~Dykema and H.~Schultz,
+Brown measure and iterates of the Aluthge transform for some operators arising from measurable actions,
+\emph{Trans. Amer. Math. Soc.} \textbf{361} (2009), 6583--6593.
+\href{https://doi.org/10.1090/S0002-9947-09-04762-X}{doi:10.1090/S0002-9947-09-04762-X}.
+
+\bibitem{flattot}
+A.~Flattot, Hyperinvariant subspaces for Bishop-type operators,
+\emph{Acta Sci. Math. (Szeged)} \textbf{74} (2008), 689--718.
+\href{https://www.acta.hu/download.phtml?id=3017}{Journal PDF}.
+
+\bibitem{grivaux}
+J.~Grivaux, On a multiplicative perturbation of Laguerre polynomials,
+preprint, 2026. \href{https://arxiv.org/abs/2606.21407v2}{arXiv:2606.21407v2}.
+
+\bibitem{hs}
+U.~Haagerup and H.~Schultz, Invariant subspaces for operators in a general $\mathrm{II}_1$-factor,
+\emph{Publ. Math. Inst. Hautes \'Etudes Sci.} \textbf{109} (2009), 19--111.
+\href{https://doi.org/10.1007/s10240-009-0018-7}{doi:10.1007/s10240-009-0018-7}.
+
+\bibitem{kr}
+R.~V.~Kadison and J.~R.~Ringrose,
+\emph{Fundamentals of the theory of operator algebras}, Vol.~II, Academic Press, 1986,
+Chapter~14, Theorem~14.1.10.
+
+\bibitem{macdonald}
+G.~W.~MacDonald, Invariant subspaces for Bishop-type operators,
+\emph{J. Funct. Anal.} \textbf{91} (1990), 287--311.
+\href{https://doi.org/10.1016/0022-1236(90)90146-C}{doi:10.1016/0022-1236(90)90146-C}.
+
+\bibitem{ma}
+Y.~Ma, Rational Bishop determinants and explicit cyclicity criteria,
+preprint, August 28, 2026.
+\href{https://arxiv.org/abs/2608.27946v1}{arXiv:2608.27946v1}.
+
+\bibitem{oai}
+OpenAI, Invariant-projection counterexamples for every irrational rotation,
+preprint, September 27, 2026.
+\href{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/paper.pdf}{Manuscript}.
+
+\bibitem{zfs}
+Z.~Zhu, J.~Fang and R.~Shi, On a class of operators in the hyperfinite
+$\mathrm{II}_1$ factor, \emph{Math. Scand.} \textbf{120} (2017), 249--271.
+\href{https://doi.org/10.7146/math.scand.a-25625}{doi:10.7146/math.scand.a-25625}.
+\end{thebibliography}
+\end{document}

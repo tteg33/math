@@ -1,0 +1,17 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "--run",
+    "verification/tools/ReplayTargets.lean"
+  ],
+  "exit_status": 0,
+  "started_at_utc": "2026-11-28T02:30:50.289339+00:00",
+  "elapsed_seconds": 178.49,
+  "peak_child_rss_kib": 4552604,
+  "minimum_system_available_kib_sampled": 5181116,
+  "cwd": "/workspace/scratch/hsbuild-provision/replay-checkouts/halftrace-release/BishopOperators",
+  "driver_sha256": "b5ea8692e0835ebb25119eea085f39cddca2bba78b9f3bddb68c60e8940f93dc"
+}

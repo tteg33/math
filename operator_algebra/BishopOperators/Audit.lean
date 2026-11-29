@@ -1,0 +1,141 @@
+import BishopOperators
+
+/-! The types expose the mathematical hypotheses. The axiom report inspects the proof terms. -/
+
+#check BishopOperators.bishop_apply_ae
+#print axioms BishopOperators.bishop_apply_ae
+#check BishopOperators.integral_log_weight
+#print axioms BishopOperators.integral_log_weight
+#check BishopOperators.regularized_weight_pos
+#print axioms BishopOperators.regularized_weight_pos
+#check BishopOperators.rational_bishop_reducing_hyperinvariant_halfSpace
+#print axioms BishopOperators.rational_bishop_reducing_hyperinvariant_halfSpace
+#check BishopOperators.rational_bishop_power_eigenvector_eq_zero
+#print axioms BishopOperators.rational_bishop_power_eigenvector_eq_zero
+#check BishopOperators.ae_commutant_fibre_invariance
+#print axioms BishopOperators.ae_commutant_fibre_invariance
+#check BishopOperators.phase_field_descent
+#print axioms BishopOperators.phase_field_descent
+#check BishopOperators.Phase.commutant_annihilator_eq_zero
+#print axioms BishopOperators.Phase.commutant_annihilator_eq_zero
+#check BishopOperators.Phase.ae_ne_zero_and_ne_one
+#print axioms BishopOperators.Phase.ae_ne_zero_and_ne_one
+#check BishopOperators.exists_orthogonal_subprojections
+#print axioms BishopOperators.exists_orthogonal_subprojections
+#check BishopOperators.Phase.ae_half_space_of_diffuse
+#print axioms BishopOperators.Phase.ae_half_space_of_diffuse
+#check BishopOperators.diffuse_phase_descent
+#print axioms BishopOperators.diffuse_phase_descent
+#check BishopOperators.phaseLift_bishop_mem
+#print axioms BishopOperators.phaseLift_bishop_mem
+#check BishopOperators.phaseDiagonal_mem_commutant
+#print axioms BishopOperators.phaseDiagonal_mem_commutant
+#check BishopOperators.bishop_of_spectral_cut
+#print axioms BishopOperators.bishop_of_spectral_cut
+#check BishopOperators.bishop_halfSpace_of_rotation_data
+#print axioms BishopOperators.bishop_halfSpace_of_rotation_data
+
+#print OAI.Invariant233.IsTypeII1FactorWithVector
+#print HaagerupSchultz.HasRadialTraceOnUpperDisks
+#print HaagerupSchultz.DeterminedByPotential
+#check BishopOperators.bishop_halfSpace_of_model_and_disk_trace
+#print axioms BishopOperators.bishop_halfSpace_of_model_and_disk_trace
+#check BishopOperators.bishop_halfSpace_of_radial_trace
+#print axioms BishopOperators.bishop_halfSpace_of_radial_trace
+#check BishopOperators.rotationTrace_log_weight
+#print axioms BishopOperators.rotationTrace_log_weight
+#check BishopOperators.bishop_rotationInvariant_of_vacuum
+#print axioms BishopOperators.bishop_rotationInvariant_of_vacuum
+#check BishopOperators.phaseLift_rotate_unitary
+#print axioms BishopOperators.phaseLift_rotate_unitary
+#check BishopOperators.CyclicExample.angle_unique
+#print axioms BishopOperators.CyclicExample.angle_unique
+#check BishopOperators.CyclicExample.angle_irrational
+#print axioms BishopOperators.CyclicExample.angle_irrational
+#check BishopOperators.CyclicExample.angle_denominator
+#print axioms BishopOperators.CyclicExample.angle_denominator
+#check BishopOperators.CyclicExample.eventually_exceeds_gap
+#print axioms BishopOperators.CyclicExample.eventually_exceeds_gap
+#check BishopOperators.CyclicExample.violates_chamizo_bound
+#print axioms BishopOperators.CyclicExample.violates_chamizo_bound
+
+#check BishopOperators.intervalBishop_apply_ae
+#print axioms BishopOperators.intervalBishop_apply_ae
+
+#check BishopOperators.intervalUnitary_conj_bishop
+#print axioms BishopOperators.intervalUnitary_conj_bishop
+
+#check BishopOperators.irrational_rotation_factor
+#print axioms BishopOperators.irrational_rotation_factor
+
+#check BishopOperators.bishop_canonical_brown_measure
+#print axioms BishopOperators.bishop_canonical_brown_measure
+
+#check BishopOperators.bishop_irrational_shifted_determinant
+#print axioms BishopOperators.bishop_irrational_shifted_determinant
+
+#check BishopOperators.determinant_mul
+#print axioms BishopOperators.determinant_mul
+
+#check BishopOperators.normalizedBishop_pow_determinant
+#print axioms BishopOperators.normalizedBishop_pow_determinant
+
+#check BishopOperators.normalizedLogPower_limit_nonscalar
+#print axioms BishopOperators.normalizedLogPower_limit_nonscalar
+
+#check BishopOperators.irrational_bishop_halfSpace_of_lifted_projection
+#print axioms BishopOperators.irrational_bishop_halfSpace_of_lifted_projection
+
+#check BishopOperators.irrational_bishop_hyperinvariant_halfSpace
+#print axioms BishopOperators.irrational_bishop_hyperinvariant_halfSpace
+
+#check BishopOperators.irrational_bishop_hyperinvariant
+#print axioms BishopOperators.irrational_bishop_hyperinvariant
+
+#check BishopOperators.irrational_intervalBishop_hyperinvariant_halfSpace
+#print axioms BishopOperators.irrational_intervalBishop_hyperinvariant_halfSpace
+
+#check BishopOperators.irrational_intervalBishop_hyperinvariant
+#print axioms BishopOperators.irrational_intervalBishop_hyperinvariant
+
+#check BishopOperators.bishop_exterior_logLaw
+#print axioms BishopOperators.bishop_exterior_logLaw
+
+#check BishopOperators.bishop_exterior_disk_trace
+#print axioms BishopOperators.bishop_exterior_disk_trace
+
+#check BishopOperators.bishop_exterior_speed_eq
+#print axioms BishopOperators.bishop_exterior_speed_eq
+
+#check BishopOperators.bishop_halfMassDisk_trace
+#print axioms BishopOperators.bishop_halfMassDisk_trace
+
+#check BishopOperators.bishop_upperHalfPlane_trace
+#print axioms BishopOperators.bishop_upperHalfPlane_trace
+
+#check BishopOperators.bishop_upperHalfPlane_projection_eq_halfDisk
+#print axioms BishopOperators.bishop_upperHalfPlane_projection_eq_halfDisk
+
+#check BishopOperators.bishop_upperHalfPlane_spectralCut
+#print axioms BishopOperators.bishop_upperHalfPlane_spectralCut
+
+#check BishopOperators.bishop_flattened_radialProjection_tendsto
+#print axioms BishopOperators.bishop_flattened_radialProjection_tendsto
+
+#check BishopOperators.normal_shifted_determinant
+#print axioms BishopOperators.normal_shifted_determinant
+
+#check BishopOperators.bishop_paddedBlocks_of_radial_limit
+#print axioms BishopOperators.bishop_paddedBlocks_of_radial_limit
+
+#check BishopOperators.radialSubmodule_eq_bot_of_similar_expanding_limit
+#print axioms BishopOperators.radialSubmodule_eq_bot_of_similar_expanding_limit
+
+#check BishopOperators.bishop_upperHalfPlane_eq_halfDisk
+#print axioms BishopOperators.bishop_upperHalfPlane_eq_halfDisk
+
+#check BishopOperators.irrational_intervalBishop_halfSpace_from_upperHalfPlane
+#print axioms BishopOperators.irrational_intervalBishop_halfSpace_from_upperHalfPlane
+
+#check BishopOperators.bishop_upperHalfPlane_projection_fields
+#print axioms BishopOperators.bishop_upperHalfPlane_projection_fields

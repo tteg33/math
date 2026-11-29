@@ -1,0 +1,23 @@
+$ lake env lean -j1 --run verification/tools/ReplayTargets.lean
+Lean 4.34.1; target modules #[BishopOperators.IrrationalInterval, BishopOperators.BishopUpperHalfPlane]
+Imported declarations: 489540
+Selected declarations: 67317
+  theorems: 51756
+  definitions: 12229
+  opaque: 48
+  inductives: 1057
+  constructors: 1161
+  recursors: 1059
+  quotient primitives: 4
+  axioms: 3
+Axiom declarations match the pinned Init: #[propext, Classical.choice, Quot.sound]
+Initial kernel declarations: 0
+Replayed theorem with matching type and proof body: BishopOperators.irrational_intervalBishop_hyperinvariant_halfSpace
+Replayed theorem with matching type and proof body: BishopOperators.irrational_intervalBishop_hyperinvariant
+Replayed theorem with matching type and proof body: BishopOperators.intervalBishop_apply_ae
+Replayed theorem with matching type and proof body: BishopOperators.bishop_exterior_disk_trace
+Replayed theorem with matching type and proof body: BishopOperators.bishop_upperHalfPlane_trace
+Replayed theorem with matching type and proof body: BishopOperators.bishop_upperHalfPlane_projection_eq_halfDisk
+PASS: all 67317 declarations checked; every selected type and stored value matches.
+Exit status: 0
+Elapsed seconds: 178.49

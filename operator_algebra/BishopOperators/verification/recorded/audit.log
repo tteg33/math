@@ -1,0 +1,484 @@
+BishopOperators.bishop_apply_ae (α : UnitAddCircle) (f : ↥BishopOperators.ClassicalSpace) :
+  ↑↑((BishopOperators.bishop α) f) =ᵐ[MeasureTheory.volume] fun x => BishopOperators.weight x * ↑↑f (x + α)
+'BishopOperators.bishop_apply_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.integral_log_weight : ∫ (θ : UnitAddCircle), Real.log ‖BishopOperators.weight θ‖ = -1
+'BishopOperators.integral_log_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.regularized_weight_pos :
+  0 < ⨅ ε, ENNReal.ofReal (Real.exp ((∫ (θ : UnitAddCircle), Real.log (‖BishopOperators.weight θ‖ ^ 2 + ↑ε)) / 2))
+'BishopOperators.regularized_weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.rational_bishop_reducing_hyperinvariant_halfSpace (p : ℤ) {q : ℕ} (hq : 0 < q) :
+  have T := BishopOperators.bishop ↑(↑p / ↑q);
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧
+        ¬FiniteDimensional ℂ ↥Kᗮ ∧
+          (∀ (A : ↥BishopOperators.ClassicalSpace →L[ℂ] ↥BishopOperators.ClassicalSpace),
+              Commute A T → ∀ v ∈ K, A v ∈ K) ∧
+            ∀ v ∈ K, (star T) v ∈ K
+'BishopOperators.rational_bishop_reducing_hyperinvariant_halfSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.rational_bishop_power_eigenvector_eq_zero (p : ℤ) {q : ℕ} (hq : 0 < q) (z : ℂ)
+  (f : ↥BishopOperators.ClassicalSpace) (he : (BishopOperators.bishop ↑(↑p / ↑q) ^ q) f = z • f) : f = 0
+'BishopOperators.rational_bishop_power_eigenvector_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.ae_commutant_fibre_invariance.{u_1, u_2} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [SecondCountableTopology H] {Θ : Type u_2} [MeasurableSpace Θ] {μ : MeasureTheory.Measure Θ} [CompleteSpace H]
+  (T : H →L[ℂ] H) (P : Θ → H →L[ℂ] H) (h : ∀ (A : H →L[ℂ] H), Commute A T → ∀ᵐ (θ : Θ) ∂μ, (1 - P θ) * A * P θ = 0) :
+  ∀ᵐ (θ : Θ) ∂μ, ∀ (A : H →L[ℂ] H), Commute A T → (1 - P θ) * A * P θ = 0
+'BishopOperators.ae_commutant_fibre_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.phase_field_descent.{u_1, u_2, u_3} {Θ : Type u_1} {H : Type u_2} [MeasurableSpace Θ]
+  {μ : MeasureTheory.Measure Θ} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [MeasureTheory.IsFiniteMeasure μ] {ι : Type u_3} [Countable ι] (b : HilbertBasis ι ℂ H) (T : H →L[ℂ] H)
+  (z : ↥(MeasureTheory.Lp ℂ ⊤ μ)) (P : ↥(MeasureTheory.Lp H 2 μ) →L[ℂ] ↥(MeasureTheory.Lp H 2 μ))
+  (hP : IsStarProjection P)
+  (hdiag : ∀ (g : ↥(MeasureTheory.Lp ℂ ⊤ μ)), Commute P (OAI.Invariant233.L2Multiplication.multiplier g))
+  (hInv : HaagerupSchultz.Hyperinvariant (BishopOperators.phaseLift T z) (↑P).range) :
+  ∃ F,
+    (∀ (θ : Θ), ‖F θ‖ ≤ ‖P‖) ∧
+      (∀ (v : H), MeasureTheory.StronglyMeasurable fun θ => (F θ) v) ∧
+        (∀ (f : ↥(MeasureTheory.Lp H 2 μ)), ↑↑(P f) =ᵐ[μ] fun θ => (F θ) (↑↑f θ)) ∧
+          ∀ᵐ (θ : Θ) ∂μ, IsStarProjection (F θ) ∧ HaagerupSchultz.Hyperinvariant T (↑(F θ)).range
+'BishopOperators.phase_field_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.Phase.commutant_annihilator_eq_zero.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] (M : VonNeumannAlgebra H) (hM : BishopOperators.Phase.ScalarCentre M) {p q : H →L[ℂ] H} (hp : p ∈ M)
+  (hp0 : p ≠ 0) (hq : q ∈ M.commutant) (hpq : p * q = 0) : q = 0
+'BishopOperators.Phase.commutant_annihilator_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.Phase.ae_ne_zero_and_ne_one.{u_2, u_3} {X : Type u_2} {E : Type u_3} [MeasurableSpace X]
+  {μ : MeasureTheory.Measure X} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E]
+  [TopologicalSpace.SeparableSpace E] [Nontrivial E] [MeasureTheory.IsFiniteMeasure μ]
+  (M : VonNeumannAlgebra ↥(MeasureTheory.Lp E 2 μ)) (hM : BishopOperators.Phase.ScalarCentre M)
+  (hD : BishopOperators.Phase.HasDiagonalCutoffs M) {P : ↥(MeasureTheory.Lp E 2 μ) →L[ℂ] ↥(MeasureTheory.Lp E 2 μ)}
+  (hP : P ∈ M) (hP0 : P ≠ 0) (hP1 : P ≠ 1) (F : X → E →L[ℂ] E)
+  (hF : ∀ (v : E), MeasureTheory.StronglyMeasurable fun x => (F x) v)
+  (hrep : ∀ (ξ : ↥(MeasureTheory.Lp E 2 μ)), ↑↑(P ξ) =ᵐ[μ] fun x => (F x) (↑↑ξ x)) : ∀ᵐ (x : X) ∂μ, F x ≠ 0 ∧ F x ≠ 1
+'BishopOperators.Phase.ae_ne_zero_and_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.exists_orthogonal_subprojections.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra M) {P : H →L[ℂ] H}
+  (hPM : P ∈ M) (hP : IsStarProjection P) (hP0 : P ≠ 0) :
+  ∃ Q,
+    (∀ (n : ℕ), Q n ∈ M) ∧
+      (∀ (n : ℕ), IsStarProjection (Q n)) ∧
+        (∀ (n : ℕ), Q n ≠ 0) ∧ (∀ (n : ℕ), P * Q n = Q n) ∧ ∀ (n m : ℕ), n ≠ m → Q n * Q m = 0
+'BishopOperators.exists_orthogonal_subprojections' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.Phase.ae_half_space_of_diffuse.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  {X : Type u_2} [MeasurableSpace X] {μ : MeasureTheory.Measure X} [MeasureTheory.IsFiniteMeasure μ]
+  [TopologicalSpace.SeparableSpace E] [CompleteSpace E] [Nontrivial E] (M : VonNeumannAlgebra ↥(MeasureTheory.Lp E 2 μ))
+  (hM : BishopOperators.Phase.ScalarCentre M) (hD : BishopOperators.Phase.HasDiagonalCutoffs M)
+  (hFields : BishopOperators.Phase.HasMeasurableFields M) (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra M)
+  {P : ↥(MeasureTheory.Lp E 2 μ) →L[ℂ] ↥(MeasureTheory.Lp E 2 μ)} (hPM : P ∈ M) (hproj : IsStarProjection P)
+  (hP0 : P ≠ 0) (hP1 : P ≠ 1) {F : X → E →L[ℂ] E} (hP : BishopOperators.Phase.Represents P F)
+  (hF : ∀ᵐ (x : X) ∂μ, IsStarProjection (F x)) :
+  ∀ᵐ (x : X) ∂μ, ¬FiniteDimensional ℂ ↥(↑(F x)).range ∧ ¬FiniteDimensional ℂ ↥(↑(F x)).rangeᗮ
+'BishopOperators.Phase.ae_half_space_of_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.diffuse_phase_descent.{u_1, u_2, u_3} {X : Type u_1} {E : Type u_2} [MeasurableSpace X]
+  {ν : MeasureTheory.Measure X} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E] {ι : Type u_3}
+  [Countable ι] [Nontrivial E] [MeasureTheory.IsFiniteMeasure ν] (b : HilbertBasis ι ℂ E) (T : E →L[ℂ] E)
+  (z : ↥(MeasureTheory.Lp ℂ ⊤ ν)) (M : VonNeumannAlgebra ↥(MeasureTheory.Lp E 2 ν))
+  (hM : BishopOperators.Phase.ScalarCentre M) (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra M)
+  (hD : BishopOperators.DiagonalInCommutant M) {P : ↥(MeasureTheory.Lp E 2 ν) →L[ℂ] ↥(MeasureTheory.Lp E 2 ν)}
+  (hPM : P ∈ M) (hP : IsStarProjection P) (h0 : P ≠ 0) (h1 : P ≠ 1)
+  (hInv : HaagerupSchultz.Hyperinvariant (BishopOperators.phaseLift T z) (↑P).range) :
+  ∃ F,
+    (∀ (f : ↥(MeasureTheory.Lp E 2 ν)), ↑↑(P f) =ᵐ[ν] fun x => (F x) (↑↑f x)) ∧
+      ∀ᵐ (x : X) ∂ν,
+        IsStarProjection (F x) ∧
+          IsClosed ↑(↑(F x)).range ∧
+            ¬FiniteDimensional ℂ ↥(↑(F x)).range ∧
+              ¬FiniteDimensional ℂ ↥(↑(F x)).rangeᗮ ∧ HaagerupSchultz.Hyperinvariant T (↑(F x)).range
+'BishopOperators.diffuse_phase_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.phaseLift_bishop_mem (α : UnitAddCircle) :
+  BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate ∈
+    BishopOperators.rotationAlgebra α
+'BishopOperators.phaseLift_bishop_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.phaseDiagonal_mem_commutant (α : UnitAddCircle) (g : ↥(MeasureTheory.Lp ℂ ⊤ MeasureTheory.volume)) :
+  OAI.Invariant233.L2Multiplication.multiplier g ∈ (BishopOperators.rotationAlgebra α).commutant
+'BishopOperators.phaseDiagonal_mem_commutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_of_spectral_cut (α : UnitAddCircle)
+  (M : VonNeumannAlgebra ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume))
+  (hM : BishopOperators.Phase.ScalarCentre M) (hD : BishopOperators.DiagonalInCommutant M) (μ : MeasureTheory.Measure ℂ)
+  [MeasureTheory.IsProbabilityMeasure μ] (τ : ↥M → ENNReal) (hrot : HaagerupSchultz.RotationInvariant μ)
+  (hlog : ∫⁻ (z : ℂ), HaagerupSchultz.negativeLogRadius z ∂μ ≠ ⊤)
+  (hcut :
+    HaagerupSchultz.HasSpectralCut M
+      (BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate) μ τ
+      HaagerupSchultz.upperHalfPlane)
+  (hzero : τ 0 = 0) (hone : τ 1 = 1) :
+  ∃ K, IsClosed ↑K ∧ K ≠ ⊥ ∧ K ≠ ⊤ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop α) K
+'BishopOperators.bishop_of_spectral_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_halfSpace_of_rotation_data (α : UnitAddCircle)
+  (hfactor : BishopOperators.Phase.ScalarCentre (BishopOperators.rotationAlgebra α))
+  (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra (BishopOperators.rotationAlgebra α))
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra α)) (μ : MeasureTheory.Measure ℂ)
+  (hμ :
+    OAI.Invariant233.IsBrownMeasure τ
+      ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ μ)
+  (hrot : HaagerupSchultz.RotationInvariant μ)
+  (hweight :
+    ∀ (ε : { r // 0 < r }),
+      (τ.toContinuousLinearMap
+            (CFC.log
+              (star ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ *
+                  ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ +
+                ↑ε • 1))).re =
+        ∫ (θ : UnitAddCircle), Real.log (‖BishopOperators.weight θ‖ ^ 2 + ↑ε))
+  (htrace :
+    HaagerupSchultz.projectionTrace τ (HaagerupSchultz.diskProjection ⋯ HaagerupSchultz.upperHalfPlane) =
+      μ HaagerupSchultz.upperHalfPlane) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop α) K
+'BishopOperators.bishop_halfSpace_of_rotation_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OAI.Invariant233.IsTypeII1FactorWithVector.{u} : {H : Type u} →
+  [inst : NormedAddCommGroup H] →
+    [inst_1 : InnerProductSpace ℂ H] → [inst_2 : CompleteSpace H] → VonNeumannAlgebra H → H → Prop :=
+fun {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] M ξ =>
+  OAI.Invariant233.IsFactor M ∧
+    OAI.Invariant233.IsDiffuseVonNeumannAlgebra M ∧ OAI.Invariant233.IsFaithfulTracialVector M ξ
+def HaagerupSchultz.HasRadialTraceOnUpperDisks.{u_1} : {H : Type u_1} →
+  [inst : NormedAddCommGroup H] →
+    [inst_1 : InnerProductSpace ℂ H] →
+      [inst_2 : CompleteSpace H] →
+        {M : VonNeumannAlgebra H} → {T : H →L[ℂ] H} → T ∈ M → MeasureTheory.Measure ℂ → (↥M → ENNReal) → Prop :=
+fun {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {M} {T} hT μ τ =>
+  ∀ (z : ℂ) (r : NNReal),
+    0 < r →
+      Metric.closedBall z ↑r ⊆ HaagerupSchultz.upperHalfPlane →
+        0 < μ (Metric.closedBall z ↑r) → τ (HaagerupSchultz.radialProjection hT z r) = μ (Metric.closedBall z ↑r)
+def HaagerupSchultz.DeterminedByPotential : MeasureTheory.Measure ℂ → Prop :=
+fun μ =>
+  ∀ (ν : MeasureTheory.Measure ℂ),
+    MeasureTheory.IsProbabilityMeasure ν →
+      IsCompact ν.support → (∀ (z : ℂ), HaagerupSchultz.potentialAt ν z = HaagerupSchultz.potentialAt μ z) → ν = μ
+BishopOperators.bishop_halfSpace_of_model_and_disk_trace (α : UnitAddCircle)
+  (hmodel : OAI.Invariant233.IsTypeII1FactorWithVector (BishopOperators.rotationAlgebra α) BishopOperators.phaseVacuum)
+  (μ : MeasureTheory.Measure ℂ)
+  (hμ :
+    OAI.Invariant233.IsBrownMeasure (BishopOperators.rotationTrace α ⋯)
+      ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ μ)
+  (huniq : HaagerupSchultz.DeterminedByPotential μ)
+  (hdisks :
+    HaagerupSchultz.HasRadialTraceOnUpperDisks ⋯ μ
+      (HaagerupSchultz.projectionTrace (BishopOperators.rotationTrace α ⋯))) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop α) K
+'BishopOperators.bishop_halfSpace_of_model_and_disk_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_halfSpace_of_radial_trace (α : UnitAddCircle)
+  (hfactor : BishopOperators.Phase.ScalarCentre (BishopOperators.rotationAlgebra α))
+  (hdiff : OAI.Invariant233.IsDiffuseVonNeumannAlgebra (BishopOperators.rotationAlgebra α))
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra α)) (μ : MeasureTheory.Measure ℂ)
+  (hμ :
+    OAI.Invariant233.IsBrownMeasure τ
+      ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ μ)
+  (hrot : HaagerupSchultz.RotationInvariant μ)
+  (hdet :
+    0 <
+      OAI.Invariant233.fugledeKadisonDeterminant τ
+        ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩)
+  (hdisks : HaagerupSchultz.HasRadialTraceOnUpperDisks ⋯ μ (HaagerupSchultz.projectionTrace τ)) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop α) K
+'BishopOperators.bishop_halfSpace_of_radial_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.rotationTrace_log_weight (α : UnitAddCircle)
+  (h : OAI.Invariant233.IsFaithfulTracialVector (BishopOperators.rotationAlgebra α) BishopOperators.phaseVacuum)
+  (ε : { r // 0 < r }) :
+  have L := ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩;
+  ((BishopOperators.rotationTrace α h).toContinuousLinearMap (CFC.log (star L * L + ↑ε • 1))).re =
+    ∫ (x : UnitAddCircle), Real.log (‖BishopOperators.weight x‖ ^ 2 + ↑ε)
+'BishopOperators.rotationTrace_log_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_rotationInvariant_of_vacuum (α : UnitAddCircle)
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra α)) (μ : MeasureTheory.Measure ℂ)
+  (ht :
+    ∀ (A : ↥(BishopOperators.rotationAlgebra α)),
+      τ.toContinuousLinearMap A = OAI.Invariant233.vectorTrace BishopOperators.phaseVacuum ↑A)
+  (hμ :
+    OAI.Invariant233.IsBrownMeasure τ
+      ⟨BishopOperators.phaseLift (BishopOperators.bishop α) BishopOperators.phaseCoordinate, ⋯⟩ μ)
+  (huniq : HaagerupSchultz.DeterminedByPotential μ) : HaagerupSchultz.RotationInvariant μ
+'BishopOperators.bishop_rotationInvariant_of_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.phaseLift_rotate_unitary (α : UnitAddCircle) :
+  ⟨BishopOperators.phaseLift (BishopOperators.rotate α) BishopOperators.phaseCoordinate, ⋯⟩ ∈
+    unitary ↥(BishopOperators.rotationAlgebra α)
+'BishopOperators.phaseLift_rotate_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.angle_unique {β : ℝ} (hβ : β ∈ Set.Ioo 0 1)
+  (hb : ∀ (n : ℕ), (GenContFract.of β).s.get? n = some { a := 1, b := ↑(BishopOperators.CyclicExample.digit n) }) :
+  β = BishopOperators.CyclicExample.angle
+'BishopOperators.CyclicExample.angle_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.angle_irrational : Irrational BishopOperators.CyclicExample.angle
+'BishopOperators.CyclicExample.angle_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.angle_denominator (n : ℕ) :
+  (GenContFract.of BishopOperators.CyclicExample.angle).dens n = ↑(BishopOperators.CyclicExample.denominator n)
+'BishopOperators.CyclicExample.angle_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.eventually_exceeds_gap (ψ : ℕ → ℝ) (hψ : ∀ᶠ (k : ℕ) in Filter.atTop, 1 < ψ k)
+  (hO : (fun k => Real.log (Real.log (ψ k))) =O[Filter.atTop] fun k => ↑k ^ 2 * Real.log ↑k) :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ψ (BishopOperators.CyclicExample.denominator (n + 1)) < ↑(BishopOperators.CyclicExample.denominator (n + 2))
+'BishopOperators.CyclicExample.eventually_exceeds_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.CyclicExample.violates_chamizo_bound :
+  ¬(fun n => Real.log ↑(BishopOperators.CyclicExample.denominator (n + 2))) =O[Filter.atTop] fun n =>
+      ↑(BishopOperators.CyclicExample.denominator (n + 1)) /
+        Real.log ↑(BishopOperators.CyclicExample.denominator (n + 1)) ^ 3
+'BishopOperators.CyclicExample.violates_chamizo_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.intervalBishop_apply_ae (a : ℝ) (f : ↥BishopOperators.IntervalSpace) :
+  ↑↑((BishopOperators.intervalBishop a) f) =ᵐ[MeasureTheory.volume] fun x =>
+    ↑↑x * ↑↑f (BishopOperators.intervalRotation a x)
+'BishopOperators.intervalBishop_apply_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.intervalUnitary_conj_bishop (a : ℝ) :
+  BishopOperators.intervalUnitary.conjStarAlgEquiv (BishopOperators.bishop ↑a) = BishopOperators.intervalBishop a
+'BishopOperators.intervalUnitary_conj_bishop' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_rotation_factor (a : ℝ) (ha : Irrational a) :
+  OAI.Invariant233.IsTypeII1FactorWithVector (BishopOperators.rotationAlgebra ↑a) BishopOperators.phaseVacuum
+'BishopOperators.irrational_rotation_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_canonical_brown_measure (θ : ℝ) (hθ : Irrational θ) :
+  OAI.Invariant233.IsBrownMeasure (BishopOperators.irrationalBishopTrace θ hθ)
+    ⟨BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate, ⋯⟩
+    (BishopOperators.angularProbability (Real.exp (-1)))
+'BishopOperators.bishop_canonical_brown_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_irrational_shifted_determinant (θ : ℝ) (hθ : Irrational θ)
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra ↑θ))
+  (hv :
+    ∀ (a : ↥(BishopOperators.rotationAlgebra ↑θ)),
+      τ.toContinuousLinearMap a = OAI.Invariant233.vectorTrace BishopOperators.phaseVacuum ↑a)
+  (z : ℂ) :
+  OAI.Invariant233.fugledeKadisonDeterminant τ
+      (⟨BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate, ⋯⟩ -
+        (algebraMap ℂ ↥(BishopOperators.rotationAlgebra ↑θ)) z) =
+    ENNReal.ofReal (max (Real.exp (-1)) ‖z‖)
+'BishopOperators.bishop_irrational_shifted_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.determinant_mul.{u_1} {A : Type u_1} [CStarAlgebra A] [Nontrivial A]
+  (τ : OAI.Invariant233.TracialState A) (a b : A) :
+  OAI.Invariant233.fugledeKadisonDeterminant τ (a * b) =
+    OAI.Invariant233.fugledeKadisonDeterminant τ a * OAI.Invariant233.fugledeKadisonDeterminant τ b
+'BishopOperators.determinant_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.normalizedBishop_pow_determinant (θ : ℝ) (hθ : Irrational θ)
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra ↑θ))
+  (hv :
+    ∀ (a : ↥(BishopOperators.rotationAlgebra ↑θ)),
+      τ.toContinuousLinearMap a = OAI.Invariant233.vectorTrace BishopOperators.phaseVacuum ↑a)
+  (n : ℕ) : OAI.Invariant233.fugledeKadisonDeterminant τ (BishopOperators.normalizedBishop ↑θ ^ n) = 1
+'BishopOperators.normalizedBishop_pow_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.normalizedLogPower_limit_nonscalar.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {M : VonNeumannAlgebra H} (τ : OAI.Invariant233.TracialState ↥M) (Ω : H) (hΩ : ‖Ω‖ = 1)
+  (hτ : ∀ (a : ↥M), τ.toContinuousLinearMap a = inner ℂ Ω (↑a Ω)) (B : ↥M) (hB : IsUnit B)
+  (hpowers : ∀ (n : ℕ), OAI.Invariant233.fugledeKadisonDeterminant τ (B ^ n) = 1) {R : ℝ} (hR : 0 < R)
+  (hlower :
+    ∀ (z : ℂ), ENNReal.ofReal (max R ‖1 - z‖) ≤ OAI.Invariant233.fugledeKadisonDeterminant τ (B - (algebraMap ℂ ↥M) z))
+  (L : H →L[ℂ] H)
+  (hconv : Filter.Tendsto (fun n => (HaagerupSchultz.normalizedLogPower (↑B) n) Ω) Filter.atTop (nhds (L Ω))) (c : ℝ) :
+  L ≠ (algebraMap ℝ (H →L[ℂ] H)) c
+'BishopOperators.normalizedLogPower_limit_nonscalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_bishop_halfSpace_of_lifted_projection (a : ℝ) (ha : Irrational a)
+  (P : ↥BishopOperators.LiftedClassicalSpace →L[ℂ] ↥BishopOperators.LiftedClassicalSpace) (hP : IsStarProjection P)
+  (h0 : P ≠ 0) (h1 : P ≠ 1)
+  (hInv :
+    HaagerupSchultz.Hyperinvariant
+      (BishopOperators.phaseLift (BishopOperators.bishop ↑a) BishopOperators.phaseCoordinate) (↑P).range) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop ↑a) K
+'BishopOperators.irrational_bishop_halfSpace_of_lifted_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.irrational_bishop_hyperinvariant_halfSpace (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧ ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.bishop ↑a) K
+'BishopOperators.irrational_bishop_hyperinvariant_halfSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_bishop_hyperinvariant (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      K ≠ ⊥ ∧
+        K ≠ ⊤ ∧
+          ∀ (A : ↥BishopOperators.ClassicalSpace →L[ℂ] ↥BishopOperators.ClassicalSpace),
+            Commute A (BishopOperators.bishop ↑a) → ∀ x ∈ K, A x ∈ K
+'BishopOperators.irrational_bishop_hyperinvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_intervalBishop_hyperinvariant_halfSpace (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧
+        ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.intervalBishop a) K
+'BishopOperators.irrational_intervalBishop_hyperinvariant_halfSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.irrational_intervalBishop_hyperinvariant (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      K ≠ ⊥ ∧
+        K ≠ ⊤ ∧
+          ∀ (A : ↥BishopOperators.IntervalSpace →L[ℂ] ↥BishopOperators.IntervalSpace),
+            Commute A (BishopOperators.intervalBishop a) → ∀ x ∈ K, A x ∈ K
+'BishopOperators.irrational_intervalBishop_hyperinvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_exterior_logLaw (θ : ℝ) (hθ : Irrational θ) (z : ℂ) (hz : 1 < ‖z‖)
+  (L : BishopOperators.PhaseOperator) (hL : IsSelfAdjoint L)
+  (hconv :
+    ∀ (x : ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume)),
+      Filter.Tendsto
+        (fun n =>
+          (HaagerupSchultz.normalizedLogPower
+              (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate -
+                (algebraMap ℂ BishopOperators.PhaseOperator) z)
+              n)
+            x)
+        Filter.atTop (nhds (L x)))
+  {C : ℝ}
+  (hC :
+    ∀ (n : ℕ),
+      ‖HaagerupSchultz.normalizedLogPower
+            (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate -
+              (algebraMap ℂ BishopOperators.PhaseOperator) z)
+            n‖ ≤
+        C) :
+  HaagerupSchultz.vacuumSpectralMeasure BishopOperators.phaseVacuum L hL =
+    MeasureTheory.Measure.map (fun w => Real.log ‖w - z‖) (BishopOperators.angularProbability (Real.exp (-1)))
+'BishopOperators.bishop_exterior_logLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_exterior_disk_trace (θ : ℝ) (hθ : Irrational θ) (z : ℂ) (hz : 1 < ‖z‖) (r : NNReal)
+  (hr : 0 < r) :
+  HaagerupSchultz.projectionTrace (BishopOperators.irrationalBishopTrace θ hθ)
+      (HaagerupSchultz.radialProjection ⋯ z r) =
+    (BishopOperators.angularProbability (Real.exp (-1))) (Metric.closedBall z ↑r)
+'BishopOperators.bishop_exterior_disk_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_exterior_speed_eq (θ : ℝ) (hθ : Irrational θ) (z : ℂ) (hz : 1 < ‖z‖)
+  (L : BishopOperators.PhaseOperator) (hL : IsSelfAdjoint L)
+  (hconv :
+    ∀ (x : ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume)),
+      Filter.Tendsto
+        (fun n =>
+          (HaagerupSchultz.normalizedLogPower
+              (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate - z • 1) n)
+            x)
+        Filter.atTop (nhds (L x)))
+  {C : ℝ}
+  (hC :
+    ∀ (n : ℕ),
+      ‖HaagerupSchultz.normalizedLogPower
+            (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate - z • 1) n‖ ≤
+        C) :
+  ‖L BishopOperators.phaseVacuum‖ ^ 2 =
+    ‖(HaagerupSchultz.normalizedLogPower (BishopOperators.normalBishopLift ↑θ - z • 1) 1) BishopOperators.phaseVacuum‖ ^
+      2
+'BishopOperators.bishop_exterior_speed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_halfMassDisk_trace (θ : ℝ) (hθ : Irrational θ) :
+  HaagerupSchultz.projectionTrace (BishopOperators.irrationalBishopTrace θ hθ)
+      (HaagerupSchultz.radialProjection ⋯ (2 * Complex.I) ⟨√(2 ^ 2 + Real.exp (-1) ^ 2), ⋯⟩) =
+    1 / 2
+'BishopOperators.bishop_halfMassDisk_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_upperHalfPlane_trace (θ : ℝ) (hθ : Irrational θ) :
+  HaagerupSchultz.projectionTrace (BishopOperators.irrationalBishopTrace θ hθ)
+      (HaagerupSchultz.diskProjection ⋯ HaagerupSchultz.upperHalfPlane) =
+    1 / 2
+'BishopOperators.bishop_upperHalfPlane_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_upperHalfPlane_projection_eq_halfDisk (θ : ℝ) (hθ : Irrational θ) :
+  HaagerupSchultz.diskProjection ⋯ HaagerupSchultz.upperHalfPlane =
+    HaagerupSchultz.radialProjection ⋯ (2 * Complex.I) (HaagerupSchultz.normalHalfRadius (Real.exp (-1)))
+'BishopOperators.bishop_upperHalfPlane_projection_eq_halfDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.bishop_upperHalfPlane_spectralCut (θ : ℝ) (hθ : Irrational θ) :
+  HaagerupSchultz.HasSpectralCut (BishopOperators.rotationAlgebra ↑θ)
+    (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate)
+    (BishopOperators.angularProbability (Real.exp (-1)))
+    (HaagerupSchultz.projectionTrace (BishopOperators.irrationalBishopTrace θ hθ)) HaagerupSchultz.upperHalfPlane
+'BishopOperators.bishop_upperHalfPlane_spectralCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_flattened_radialProjection_tendsto (θ : ℝ) (hθ : Irrational θ) (z : ℂ) (hz : 1 < ‖z‖) (a : ℝ)
+  (hspeed :
+    ∀ (L : BishopOperators.PhaseOperator),
+      IsSelfAdjoint L →
+        (∀ (x : ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume)),
+            Filter.Tendsto
+              (fun n =>
+                (HaagerupSchultz.normalizedLogPower
+                    (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate - z • 1) n)
+                  x)
+              Filter.atTop (nhds (L x))) →
+          (∃ C,
+              ∀ (n : ℕ),
+                ‖HaagerupSchultz.normalizedLogPower
+                      (BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate - z • 1)
+                      n‖ ≤
+                  C) →
+            ‖L BishopOperators.phaseVacuum‖ ^ 2 =
+              ‖(HaagerupSchultz.normalizedLogPower (BishopOperators.normalBishopLift ↑θ - z • 1) 1)
+                    BishopOperators.phaseVacuum‖ ^
+                2)
+  (hno :
+    (HaagerupSchultz.vacuumSpectralMeasure BishopOperators.phaseVacuum
+          (HaagerupSchultz.normalizedLogPower (BishopOperators.normalBishopLift ↑θ - z • 1) 1) ⋯)
+        {a} =
+      0)
+  (x : ↥BishopOperators.LiftedClassicalSpace) :
+  Filter.Tendsto
+    (fun j => (HaagerupSchultz.radialAtLog (↑(BishopOperators.flattenedBishop θ hθ j) - z • 1) a).starProjection x)
+    Filter.atTop (nhds ((HaagerupSchultz.radialAtLog (BishopOperators.normalBishopLift ↑θ - z • 1) a).starProjection x))
+'BishopOperators.bishop_flattened_radialProjection_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.normal_shifted_determinant (a : UnitAddCircle)
+  (τ : OAI.Invariant233.TracialState ↥(BishopOperators.rotationAlgebra a))
+  (hτ :
+    ∀ (A : ↥(BishopOperators.rotationAlgebra a)),
+      τ.toContinuousLinearMap A = OAI.Invariant233.vectorTrace BishopOperators.phaseVacuum ↑A)
+  {R : ℝ} (hR : 0 < R) (z : ℂ) :
+  have U := ⟨BishopOperators.phaseLift (BishopOperators.rotate a) BishopOperators.phaseCoordinate, ⋯⟩;
+  OAI.Invariant233.fugledeKadisonDeterminant τ (↑R • U - (algebraMap ℂ ↥(BishopOperators.rotationAlgebra a)) z) =
+    ENNReal.ofReal (max R ‖z‖)
+'BishopOperators.normal_shifted_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.bishop_paddedBlocks_of_radial_limit (θ : ℝ) (hθ : Irrational θ) (w : ℂ) (R : NNReal)
+  (hrad :
+    ∀ (v : ↥BishopOperators.LiftedClassicalSpace),
+      Filter.Tendsto (fun j => ↑(HaagerupSchultz.radialProjection ⋯ w R) v) Filter.atTop
+        (nhds (↑(HaagerupSchultz.radialProjection ⋯ w R) v)))
+  (z d c : ℂ) (hd : d ≠ 0) (hc : c ≠ 0) :
+  let a := ↑θ;
+  have T := ⟨BishopOperators.phaseLift (BishopOperators.bishop a) BishopOperators.phaseCoordinate, ⋯⟩;
+  have N := BishopOperators.normalBishopElement a;
+  have p := HaagerupSchultz.radialProjection ⋯ w R;
+  have P := HaagerupSchultz.radialProjection ⋯ w R;
+  have A := d • (T - (algebraMap ℂ ↥(BishopOperators.rotationAlgebra a)) z);
+  have B := d • (N - (algebraMap ℂ ↥(BishopOperators.rotationAlgebra a)) z);
+  have τ := BishopOperators.irrationalBishopTrace θ hθ;
+  OAI.Invariant233.fugledeKadisonDeterminant τ (p * A * p + c • (1 - p)) =
+      OAI.Invariant233.fugledeKadisonDeterminant τ (P * B * P + c • (1 - P)) ∧
+    OAI.Invariant233.fugledeKadisonDeterminant τ ((1 - p) * A * (1 - p) + c • p) =
+      OAI.Invariant233.fugledeKadisonDeterminant τ ((1 - P) * B * (1 - P) + c • P)
+'BishopOperators.bishop_paddedBlocks_of_radial_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.radialSubmodule_eq_bot_of_similar_expanding_limit.{u_1} {H : Type u_1} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] {M : VonNeumannAlgebra H} (τ : OAI.Invariant233.TracialState ↥M) (Ω : H)
+  (hτ : ∀ (a : ↥M), τ.toContinuousLinearMap a = OAI.Invariant233.vectorTrace Ω ↑a)
+  (hfaith : ∀ (a : ↥M), ↑a Ω = 0 → a = 0) (B N : ↥M) (C : ℕ → (↥M)ˣ)
+  (hd : OAI.Invariant233.fugledeKadisonDeterminant τ B = OAI.Invariant233.fugledeKadisonDeterminant τ N)
+  (hN : 1 ≤ star ↑N * ↑N) {K : ℝ} (hK : ∀ (j : ℕ), ‖↑(↑(C j) * B * ↑(C j)⁻¹)‖ ≤ K)
+  (hs : ∀ (v : H), Filter.Tendsto (fun j => ↑(↑(C j) * B * ↑(C j)⁻¹) v) Filter.atTop (nhds (↑N v)))
+  (hs' : ∀ (v : H), Filter.Tendsto (fun j => (star ↑(↑(C j) * B * ↑(C j)⁻¹)) v) Filter.atTop (nhds ((star ↑N) v)))
+  (r : NNReal) (hr : ↑r < 1) : HaagerupSchultz.radialSubmodule (↑B) r = ⊥
+'BishopOperators.radialSubmodule_eq_bot_of_similar_expanding_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.bishop_upperHalfPlane_eq_halfDisk (θ : ℝ) (hθ : Irrational θ) :
+  have T := BishopOperators.phaseLift (BishopOperators.bishop ↑θ) BishopOperators.phaseCoordinate;
+  HaagerupSchultz.diskSubspace T HaagerupSchultz.upperHalfPlane =
+    HaagerupSchultz.radialSubmodule
+      (T -
+        (algebraMap ℂ
+            (↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume) →L[ℂ]
+              ↥(MeasureTheory.Lp (↥BishopOperators.ClassicalSpace) 2 MeasureTheory.volume)))
+          (2 * Complex.I))
+      (HaagerupSchultz.normalHalfRadius (Real.exp (-1)))
+'BishopOperators.bishop_upperHalfPlane_eq_halfDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+BishopOperators.irrational_intervalBishop_halfSpace_from_upperHalfPlane (a : ℝ) (ha : Irrational a) :
+  ∃ K,
+    IsClosed ↑K ∧
+      ¬FiniteDimensional ℂ ↥K ∧
+        ¬FiniteDimensional ℂ ↥Kᗮ ∧ HaagerupSchultz.Hyperinvariant (BishopOperators.intervalBishop a) K
+'BishopOperators.irrational_intervalBishop_halfSpace_from_upperHalfPlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BishopOperators.bishop_upperHalfPlane_projection_fields (a : ℝ) (ha : Irrational a) :
+  have P := ↑(HaagerupSchultz.diskProjection ⋯ HaagerupSchultz.upperHalfPlane);
+  ∃ F,
+    (∀ (f : ↥BishopOperators.LiftedClassicalSpace), ↑↑(P f) =ᵐ[MeasureTheory.volume] fun t => (F t) (↑↑f t)) ∧
+      ∀ᵐ (t : UnitAddCircle),
+        IsStarProjection (F t) ∧
+          IsClosed ↑(↑(F t)).range ∧
+            ¬FiniteDimensional ℂ ↥(↑(F t)).range ∧
+              ¬FiniteDimensional ℂ ↥(↑(F t)).rangeᗮ ∧
+                HaagerupSchultz.Hyperinvariant (BishopOperators.bishop ↑a) (↑(F t)).range
+'BishopOperators.bishop_upperHalfPlane_projection_fields' depends on axioms: [propext, Classical.choice, Quot.sound]

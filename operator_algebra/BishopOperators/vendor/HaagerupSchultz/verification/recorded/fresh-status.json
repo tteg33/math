@@ -1,0 +1,6 @@
+{
+  "command": "lake env leanchecker --fresh --verbose HaagerupSchultz",
+  "exit_code": 0,
+  "elapsed_seconds": 536.84,
+  "peak_child_rss_kib": 3563764
+}

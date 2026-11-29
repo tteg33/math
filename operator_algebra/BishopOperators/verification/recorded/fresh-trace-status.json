@@ -1,0 +1,6 @@
+{
+  "command": "lake env leanchecker --fresh --verbose BishopOperators.BishopUpperHalfPlaneDescent",
+  "exit_code": 0,
+  "elapsed_seconds": 701.41,
+  "peak_child_rss_kib": 3921496
+}
