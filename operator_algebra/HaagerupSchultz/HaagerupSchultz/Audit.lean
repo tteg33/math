@@ -1,0 +1,93 @@
+import HaagerupSchultz
+
+/-! The types expose the mathematical hypotheses. The axiom report inspects the proof terms. -/
+
+#check HaagerupSchultz.hyperinvariant_range_iff
+#print axioms HaagerupSchultz.hyperinvariant_range_iff
+#check HaagerupSchultz.projection_mem_of_hyperinvariant
+#print axioms HaagerupSchultz.projection_mem_of_hyperinvariant
+#check HaagerupSchultz.mem_radialVectors_iff
+#print axioms HaagerupSchultz.mem_radialVectors_iff
+#check HaagerupSchultz.radialVectors_isClosed
+#print axioms HaagerupSchultz.radialVectors_isClosed
+#check HaagerupSchultz.radialVectors_eq_iInter
+#print axioms HaagerupSchultz.radialVectors_eq_iInter
+#check HaagerupSchultz.diskSubspace_hyperinvariant
+#print axioms HaagerupSchultz.diskSubspace_hyperinvariant
+#check HaagerupSchultz.spectralCut_of_diskProjection_trace
+#print axioms HaagerupSchultz.spectralCut_of_diskProjection_trace
+#check HaagerupSchultz.spectralCut_of_radialProjection_trace
+#print axioms HaagerupSchultz.spectralCut_of_radialProjection_trace
+#check HaagerupSchultz.upperHalfPlane_mass
+#print axioms HaagerupSchultz.upperHalfPlane_mass
+#check HaagerupSchultz.upperHalfPlane_mass_of_positivePotential
+#print axioms HaagerupSchultz.upperHalfPlane_mass_of_positivePotential
+#check HaagerupSchultz.rotationInvariant_of_radialPotential
+#print axioms HaagerupSchultz.rotationInvariant_of_radialPotential
+#check HaagerupSchultz.radial_projection_of_brown_trace
+#print axioms HaagerupSchultz.radial_projection_of_brown_trace
+#check HaagerupSchultz.TwoDimensional.hasSpectralCut
+#print axioms HaagerupSchultz.TwoDimensional.hasSpectralCut
+#check HaagerupSchultz.TwoDimensional.exists_nontrivial_hyperinvariant
+#print axioms HaagerupSchultz.TwoDimensional.exists_nontrivial_hyperinvariant
+#check HaagerupSchultz.halfTrace_projection_of_cut
+#print axioms HaagerupSchultz.halfTrace_projection_of_cut
+#check HaagerupSchultz.exists_disk_of_half_mass
+#print axioms HaagerupSchultz.exists_disk_of_half_mass
+
+#print HaagerupSchultz.HasRadialTraceOnUpperDisks
+#check HaagerupSchultz.exists_nontrivial_radial_projection
+#print axioms HaagerupSchultz.exists_nontrivial_radial_projection
+#check HaagerupSchultz.mass_upperHalfPlane_eq_iSup_disks
+#print axioms HaagerupSchultz.mass_upperHalfPlane_eq_iSup_disks
+
+#check HaagerupSchultz.isBrownMeasure_unique
+#print axioms HaagerupSchultz.isBrownMeasure_unique
+
+#check HaagerupSchultz.exists_continuity_disk
+#print axioms HaagerupSchultz.exists_continuity_disk
+
+#check HaagerupSchultz.mem_radialVectors_iff_powerFilter_tendsto
+#print axioms HaagerupSchultz.mem_radialVectors_iff_powerFilter_tendsto
+
+#check HaagerupSchultz.radialProjection_trace_le_of_powerFilter_tendsto
+#print axioms HaagerupSchultz.radialProjection_trace_le_of_powerFilter_tendsto
+
+#check HaagerupSchultz.LogResolvent.hasDerivAt_log_of_path
+#print axioms HaagerupSchultz.LogResolvent.hasDerivAt_log_of_path
+
+#check HaagerupSchultz.norm_logGram_pow_add_sub_le
+#print axioms HaagerupSchultz.norm_logGram_pow_add_sub_le
+
+#check HaagerupSchultz.normalized_displacement_tendsto
+#print axioms HaagerupSchultz.normalized_displacement_tendsto
+
+#check HaagerupSchultz.normalizedLogPower_strong_convergence
+#print axioms HaagerupSchultz.normalizedLogPower_strong_convergence
+
+#check HaagerupSchultz.exists_nontrivial_radialSubmodule_of_normalizedLogPower
+#print axioms HaagerupSchultz.exists_nontrivial_radialSubmodule_of_normalizedLogPower
+
+#check HaagerupSchultz.polynomial_determinant_exponential_gain
+#print axioms HaagerupSchultz.polynomial_determinant_exponential_gain
+
+#check HaagerupSchultz.radialProjection_trace_eq_vacuumSpectralMeasure
+#print axioms HaagerupSchultz.radialProjection_trace_eq_vacuumSpectralMeasure
+
+#check HaagerupSchultz.stopLoss_eq_of_moments
+#print axioms HaagerupSchultz.stopLoss_eq_of_moments
+
+#check HaagerupSchultz.map_eq_of_stopLoss_eq
+#print axioms HaagerupSchultz.map_eq_of_stopLoss_eq
+
+#check HaagerupSchultz.norm_drift_similar_eq
+#print axioms HaagerupSchultz.norm_drift_similar_eq
+
+#check HaagerupSchultz.normalizedLogPower_one_dist_sq_le
+#print axioms HaagerupSchultz.normalizedLogPower_one_dist_sq_le
+
+#check HaagerupSchultz.radialAtLog_projection_tendsto_strong
+#print axioms HaagerupSchultz.radialAtLog_projection_tendsto_strong
+
+#check HaagerupSchultz.normal_lower_padded_expansive
+#print axioms HaagerupSchultz.normal_lower_padded_expansive
