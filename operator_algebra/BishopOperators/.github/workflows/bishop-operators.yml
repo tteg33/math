@@ -1,0 +1,109 @@
+name: Bishop Operators
+
+on:
+  pull_request:
+    paths:
+      - 'operator_algebra/BishopOperators/**'
+      - '.github/workflows/bishop-operators.yml'
+  push:
+    branches: [main]
+    tags: ['bishop-v*']
+    paths:
+      - 'operator_algebra/BishopOperators/**'
+      - '.github/workflows/bishop-operators.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    outputs:
+      release-artifact: ${{ steps.assets.outputs.artifact-id }}
+      commit: ${{ steps.package.outputs.commit }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Install elan
+        run: |
+          curl --proto '=https' --tlsv1.2 -fsSL --retry 3 https://elan.lean-lang.org/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build, audit and replay
+        working-directory: operator_algebra/BishopOperators
+        shell: bash
+        run: |
+          args=(--cache)
+          if [[ "$GITHUB_REF" == refs/tags/bishop-v* ]]; then
+            args+=(--fresh-trace)
+          fi
+          python3 verify.py "${args[@]}"
+
+      - name: Save verification logs
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: bishop-verification-${{ github.run_attempt }}
+          path: operator_algebra/BishopOperators/verification/run/
+
+      - name: Package the verified tag
+        id: package
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/bishop-v') && !github.event.deleted
+        shell: bash
+        run: |
+          stage="$RUNNER_TEMP/bishop-package"
+          dist="$RUNNER_TEMP/bishop-dist"
+          mkdir -p "$stage" "$dist"
+          git archive --format=tar --prefix=BishopOperators/ HEAD:operator_algebra/BishopOperators | tar -x -C "$stage"
+          cp -R operator_algebra/BishopOperators/verification/run "$stage/BishopOperators/verification/"
+          (
+            cd "$stage/BishopOperators"
+            find . -type f ! -path './SHA256SUMS' -printf '%P\0' |
+              LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS
+            sha256sum --check --quiet SHA256SUMS
+          )
+          (cd "$stage" && zip -qr "$dist/BishopOperators.zip" BishopOperators)
+          (cd "$dist" && sha256sum BishopOperators.zip > BishopOperators.zip.sha256)
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Store release assets
+        id: assets
+        if: steps.package.outcome == 'success'
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: bishop-release-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/bishop-dist/
+          if-no-files-found: error
+
+  publish:
+    needs: verify
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/bishop-v') && !github.event.deleted
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Download verified assets
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          artifact-ids: ${{ needs.verify.outputs.release-artifact }}
+          merge-multiple: true
+          path: dist
+
+      - name: Publish the tagged release
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERIFIED_COMMIT: ${{ needs.verify.outputs.commit }}
+        run: |
+          sha256sum --check BishopOperators.zip.sha256
+          tag_commit=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_REF_NAME" --jq '.sha')
+          test "$tag_commit" = "$VERIFIED_COMMIT"
+          gh release create "$GITHUB_REF_NAME" BishopOperators.zip BishopOperators.zip.sha256 \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --latest=false \
+            --title "BishopOperators $GITHUB_REF_NAME" \
+            --notes "Lean sources and verification logs for commit $VERIFIED_COMMIT."
