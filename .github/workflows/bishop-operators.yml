@@ -4,12 +4,14 @@ on:
   pull_request:
     paths:
       - 'operator_algebra/BishopOperators/**'
+      - 'operator_algebra/HaagerupSchultz/**'
       - '.github/workflows/bishop-operators.yml'
   push:
     branches: [main]
     tags: ['bishop-v*']
     paths:
       - 'operator_algebra/BishopOperators/**'
+      - 'operator_algebra/HaagerupSchultz/**'
       - '.github/workflows/bishop-operators.yml'
   workflow_dispatch:
 
