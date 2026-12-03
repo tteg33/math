@@ -1,0 +1,41 @@
+Verification of the revised D_NP source distribution
+
+Base commit in the original tteg33/D_NP repository: 295f26ebe1c017d749880317a53c60ecc7b33a0c
+Local clean build and project kernel replay passed on 2026-11-27 (UTC).
+Toolchain: Lean 4.24.0 on x86_64 Linux
+mathlib: f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+SHA-256 of library module sources, as printed by verify.py:
+67c5abacda4851fdce5784ea2ff374494c0591ca1dd3930b541292afbfb38f36
+
+Build boundary
+
+The checkout used for this run began with zero project .olean files. All 230
+project targets (229 library sources and the umbrella) were rebuilt from source.
+All external dependency repositories matched the pinned manifest revisions. Their
+existing compiled cache was used. The independent review files are checked separately.
+
+Checks completed
+
+* python3 verify.py --strict --extras -j 4: clean Lake build, axiom audit,
+  strict re-elaboration of all 229 modules, reference evaluator and review entries.
+* python3 tests/test_preflight.py: 15 checks passed.
+* bash verification/replay.sh project: kernel replay using lean4checker v4.24.0,
+  commit da26eb05e9959402afcb9bd6dfe5dc4f700f70d6. The driver selected 10290
+  project declarations and checked 10213 safe, total declarations, including
+  all 7145 theorems. The upstream replay function skips 77 unsafe or partial
+  declarations. The external base contained 4909 modules and zero project
+  declarations before replay.
+* lake env lean -DautoImplicit=false review/CertificateTransducer.lean: checked the
+  clocked binary-word characterization and the combined scanner and machine bound.
+* Standalone distributions: generated each archive twice, compared its bytes,
+  built it from a fresh extraction and checked its stated theorem and axioms.
+  Rank37 built 20 project targets; HAB63 built 81.
+
+The transitive axiom audit allowed propext, Classical.choice and Quot.sound.
+Only these three axioms were reported. Reports in verification/logs/ give
+the command output from the recorded run.
+
+These checks ran in the development environment. Independent review of the
+mathematical statements and an independent build are pending. The full replay
+of external dependencies is available via bash verification/replay.sh fresh.
+The recorded kernel pass here is the project-level run.
